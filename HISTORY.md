@@ -168,3 +168,41 @@ IG followers **1,002** (97 on 11-15). YouTube subs 40 (32). W% = avg watched %. 
 | 61 | SPOT IT v3 PHYSICS windsocks + badge (<9 h) | 10:00 | 2,689 | 125 | 6 | 20 | 6 | 0 | 0 | 0 | – |
 
 Slot medians (SPOT IT v3, Nos. 35–60): 13:00 **99k** · 15:00 19k · 18:00 7.0k · 10:00 5.8k. Skip rate Nos. 35–54 avg 36% → Nos. 56–60 avg 46%; median plays 10.8k → 3.7k.
+
+## Metrics (week of 2026-11-22 → 11-29, pulled 2026-11-29 via vidIQ; lifetime totals)
+IG followers **1,758** (1,002 on 11-22). YouTube subs 43 (40). Badge = red "ONLY X% CAN FIND IT" pill. 🔥 HARDER from No. 78.
+No. 63 swings was HELD (draft, not posted). No. 87 fishtanks (10:00 today) had <9 h: 2,356 plays, 88%, 24.5% skip. No. 88 not in the data yet.
+YouTube per-Short: 60 videos, 49,263 views in 11-15 → 11-29 (median ~990, best 2.1k), avg view % 75–230; not broken out per reel (flat).
+
+| No. | Object — rule | Slot IST | Badge | IG plays | W% | Skip % | Likes | Comm. | Shares | Saves |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 61 | windsocks — PHYSICS | 10:00 | 5% | 61,526 | 135 | 33.7 | 139 | 24 | 9 | 9 |
+| 62 | gates — up/down | 13:00 | 35% | 2,258 | 117 | 35.9 | 12 | 5 | 0 | 4 |
+| 64 | wipers — never turns back | 18:00 | 9% | 7,013 | 157 | 37.5 | 25 | 8 | 1 | 3 |
+| 65 | toast — flips | 10:00 | 25% | 4,823 | 90 | 40.4 | 38 | 17 | 17 | 2 |
+| 66 | turbines — wrong way | 13:00 | 11% | 7,649 | 113 | 43.1 | 58 | 30 | 8 | 5 |
+| 67 | pedal bins — odd lid | 15:00 | 12% | 56,997 | 125 | 33.5 | 109 | 11 | 18 | 11 |
+| 68 | washing machines — never stops | 18:00 | 8% | 41,495 | 134 | 39.4 | 266 | 188 | 29 | 13 |
+| 69 | taps — PHYSICS | 10:00 | 4% | 10,418 | 102 | 37.6 | 75 | 30 | 12 | 9 |
+| 70 | plungers — inside out | 13:00 | 24% | 5,719 | 87 | 35.1 | 30 | 23 | 1 | 2 |
+| 71 | Ferris wheels — wrong way | 10:00 | 22% | 4,539 | 101 | 45.2 | 38 | 17 | 2 | 0 |
+| 72 | cuckoo clocks — twice | 13:00 | 12% | 1,461 | 123 | 44.0 | 7 | 6 | 1 | 1 |
+| 73 | rocking chairs — never stops | 15:00 | 18% | 77,012 | 146 | 35.5 | 155 | 33 | 19 | 15 |
+| 74 | bottle flips — lands wrong | 18:00 | 9% | 26,477 | 115 | 36.7 | 69 | 22 | 7 | 3 |
+| 75 | chimneys — PHYSICS | 10:00 | 24% | 3,091 | 71 | 39.3 | 36 | 7 | 0 | 0 |
+| 76 | books — wrong way | 13:00 | 21% | 2,993 | 69 | 41.8 | 28 | 13 | 2 | 2 |
+| 77 | tulips — inside out | 15:00 | 22% | 7,092 | 84 | 38.0 | 32 | 13 | 0 | 2 |
+| 78 | taxi wipers — past its stop | 18:00 | 5% | 56,325 | 152 | 37.4 | 103 | 29 | 8 | 13 |
+| 79 | garage doors — wrong way | 10:00 | 4% | 291,349 | 242 | 32.5 | 2,047 | 98 | 32 | 68 |
+| 80 | staplers — twice | 13:00 | 3% | 101,782 | 201 | 33.5 | 373 | 81 | 13 | 28 |
+| 81 | drinking birds — stops | 15:00 | 4% | 3,536 | 172 | 43.8 | 3 | 6 | 0 | 0 |
+| 82 | sprinklers — PHYSICS | 18:00 | 5% | 18,797 | 120 | 38.4 | 43 | 6 | 1 | 2 |
+| 83 | records — wrong way | 10:00 | 4% | 123,667 | 291 | 37.2 | 275 | 43 | 18 | 39 |
+| 84 | toasters — flips | 13:00 | 3% | 3,399 | 126 | 42.7 | 17 | 6 | 2 | 3 |
+| 85 | car-park barriers — over the top | 15:00 | 5% | 30,015 | 132 | 35.2 | 66 | 5 | 1 | 4 |
+| 86 | jack-in-the-boxes — twice | 18:00 | 6% | 23,073 | 179 | 37.2 | 142 | 26 | 2 | 6 |
+
+Medians: Nos. 61–77 **7.1k** (111% watched, 38.5% skip) · HARDER Nos. 78–86 **30.0k** (179% watched, 37.5% skip). Slots: 10:00 10.4k · 13:00 **3.4k** (worst; was best last week) · 15:00 30.0k · 18:00 24.8k.
+Skip ≤ 37.5% → every reel ≥ 7k; skip ≥ 42% → every reel ≤ 7.6k.
+Refreshed (lifetime, 11-29): No. 47 7,488 · 48 7,900 · 49 98,036 · 50 19,836 · 51 9,151 · 52 4,150 · 53 6,787 · 54 21,436 · 55 4,460 · 56 4,380 · 57 3,877 · 58 10,704 · 59 9,208 · 60 12,984.
+Story reels on IG (60 s "What If"): Eiffel bones 2,590 (27%, 44% skip) · ulcer bacteria 888 · Roy Sullivan 821 · emus 685 · Phineas Gage 649 · lighthouse 654 · meteorite 598 · Mike the rooster 289 — all 6–10% watched, 62–79% skip.

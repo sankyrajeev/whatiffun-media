@@ -101,10 +101,10 @@ differences (a touch shorter / heavier / slower) that nobody can verify, so nobo
    order-of-operations puzzle use 25–40%; go below 15% only with two or more traps stacked (e.g. order of operations
    + a hidden count change in the last line). The badge must be believable when people check the comments.
 
-**Data (weekly review 2026-11-22, tables at the bottom of HISTORY.md):** SPOT IT is the page — No. 43 fans 2.79M
-plays (889 comments, 2,744 shares), No. 37 doors 158k, No. 45 pancakes 132k, No. 41 hammers 113k, No. 49 umbrellas
-86k; but most puzzles since 2026-11-20 sit at 3k–9k. Followers 97 → 1,002 this week. Read "What the numbers say"
-(the motion-contrast rule and the 13:00 slot) before making a puzzle.
+**Data (weekly review 2026-11-29, tables at the bottom of HISTORY.md):** the 🔥 HARDER puzzles (No. 78 on) are the
+best week yet — median 30k IG plays vs 7k for Nos. 61–77; No. 79 garage doors 291k, No. 83 records 124k, No. 80
+staplers 102k. Followers 1,002 → 1,758. Read "What the numbers say" (skip rate, object families, no fixed best slot)
+before making a puzzle.
 **Slot plan from 2026-11-18: ALL FOUR slots = SPOT IT puzzles (see 🧩 ALL PUZZLES).** (Before: 10:00, 13:00, 18:00 puzzles; 15:00 satisfying.) The 18:00 race/demo slot hit the switch rule (two under 5k: No. 22 1.9k, No. 27 337). Three
 puzzles a day must differ from each other in object family, kind of difference AND arrangement.
 
@@ -288,7 +288,45 @@ HISTORY.md rows and make something with a different object, material and action 
    Ladders of one setting, gliding, tactile materials (glass, brass, walnut, jelly-like gloss), rich
    lighting. The 2D kit look (flat dots on black) is no longer acceptable for this slot.
 
-**What the numbers say (weekly review 2026-11-22, Nos. 33–61; full table in HISTORY.md "Metrics (week of 2026-11-15 → 11-22)"):**
+**What the numbers say (weekly review 2026-11-29, Nos. 61–87; full table in HISTORY.md "Metrics (week of 2026-11-22 → 11-29)"):**
+- **HARDER won, clearly.** Nos. 78–86 (badge 3–6%, rare short rule break + decoys): median **30.0k** IG plays, avg
+  **179% watched**, 652k plays from 9 reels. Nos. 61–77 (mostly easy, badges 8–35%): median **7.1k**, 111% watched.
+  Hits: No. 79 garage doors (wrong way) **291k, 242% watched, 2,047 likes, 98 comments, 68 saves**; No. 83 records
+  (wrong way) 124k, 291% watched; No. 80 staplers (twice) 102k; No. 73 rocking chairs (never stops) 77k; No. 67 pedal
+  bins 57k; No. 78 taxi wipers 56k; No. 68 washing machines 41k with **188 comments** (most this week). Followers
+  1,002 → **1,758** (+75%). ~0.97M IG plays on this week's puzzles. Skip rate back to ~37% (from 46% on 11-20/21).
+- **The first-second skip decides it.** Every reel with skip ≤ 37.5% did ≥ 7k; every reel with skip ≥ 42% did ≤ 7.6k
+  (Nos. 66, 71, 72, 76, 81, 84). Watched % no longer separates hits from flops (No. 81 drinking birds: 172% watched but
+  44% skip → 3.5k). So the OPENING FRAME + headline is what to optimise: a big, instantly familiar object that fills
+  its cell, already moving, and a headline anyone gets in one second.
+- **Object family matters more than slot or rule.** Winners are big, chunky, everyday MECHANICAL things with a
+  whole-object swing or spin: garage doors, records, staplers, rocking chairs, pedal bins, washing machines, car-park
+  barriers, wipers. Flops are fiddly or less familiar: toasters/toast (No. 53 6.8k, No. 65 4.8k, No. 84 3.4k — three
+  flops, so RETIRED), drinking birds (3.5k), cuckoo clocks (1.5k), books (3.0k), toll gates (2.3k), chimneys (3.1k).
+- **No fixed best slot any more.** Last week 13:00 had a 99k median; this week it was the WORST (3.4k: 10:00 10.4k,
+  15:00 30.0k, 18:00 24.8k). The 11-22 "strongest idea at 13:00" rule is dropped; the idea, not the hour, decides.
+- **Rule types:** WRONG WAY (garages, records) and TWICE (staplers, jack-in-the-boxes) and NEVER STOPS (rockers,
+  washers) are the winners again. BREAKS PHYSICS is mid (windsock 62k, sprinklers 19k, taps 10k, chimneys 3.1k).
+  Inside out did badly this week (plungers 5.7k, tulips 7.1k). Flips: toast 4.8k, toasters 3.4k.
+- **Story reels on Instagram are dead weight:** 7 "What If" stories (Nov 22–28) got 289–888 plays, 6–10% watched,
+  62–79% skip (Eiffel bones 2.6k was the best). They don't fit what IG followers came for and their skip rate may
+  weigh on the account. Recommended to the owner: keep stories off Instagram (YouTube only, or stop).
+- **YouTube is still flat:** 60 videos got 49k views in 14 days (median ~1k each), subs 40 → 43. Not worth extra
+  work; keep cross-posting as-is.
+- Title score still doesn't predict views.
+**Changes for the week of 2026-11-30:**
+1. **Keep 🔥 HARDER exactly as written** (badge 2–12%, rare ≤ 0.6 s break, 3–6 decoys, 60–80 objects). Keep 4 a day
+   (median is far above the 5k cut-off).
+2. **Opening-frame check in the review gate:** the fresh reviewer also answers "from frame 1 alone, can you tell in
+   one second what the objects are and what the question is?" If not, enlarge the objects or change the family.
+   Pick chunky everyday mechanical families first: e.g. revolving doors, letterbox flaps, piano keys, swing-arm desk
+   lamps, ceiling fans, light switches, car boots/bonnets, drawbridges, lift doors, folding chairs, turnstiles,
+   seesaws, roller shutters, cash-drawer tills, car-wash brushes, dartboards spinning. Retired: toasters/toast;
+   avoid cuckoo clocks, drinking birds, books.
+3. **Re-use the three winning rule types** (wrong way, twice, never stops) for at least 3 of the 4 daily puzzles;
+   the 4th can try something new. BREAKS PHYSICS stays at most once a day.
+
+**Previous review (2026-11-22, Nos. 33–61), kept for context:**
 - **The page broke out.** IG followers 97 → **1,002** in a week; ~3.5M IG plays on this week's reels. No. 43 fans
   ("WHICH FAN / NEVER STOPS?", 68 objects, 18:00) did **2.79M plays, 200% watched, 10.5k likes, 889 comments,
   2,744 shares, 1,833 saves**. Other hits: No. 37 doors 158k, No. 45 pancakes 132k, No. 41 hammers 113k, No. 49
@@ -312,13 +350,13 @@ HISTORY.md rows and make something with a different object, material and action 
   near zero (No. 45 45 views, No. 57 30 views) — likely held/limited by YouTube, worth a look in Studio. Long-form
   (10-min physics ASMR, 49 views) and story videos are too new to judge.
 - Title score still doesn't predict views; watch % is >100% on most puzzles, so the first-second skip is the signal.
-**Changes for the week of 2026-11-23:**
+**Changes for the week of 2026-11-23 (still in force unless the 11-30 list above overrides):**
 1. **Motion-contrast rule for every SPOT IT**: the odd one must differ in a big, whole-object motion (moving vs
    still, opposite direction, double vs single, flips vs doesn't, shape inverts). No differences you must read
    (digits, letters, faces) or hear (sound-only) or that are small in the cell. Re-use the WINNING rule types
    (never stops, wrong way, twice, never flips, inside out) on new everyday objects (e.g. windmills, washing
    machines, rocking chairs, ferris wheels, garage doors, wipers, swing bins, toasters-that-flip-not-pop).
-2. **Put the week's strongest idea at 13:00**; use 10:00 for the riskier ones (BREAKS PHYSICS, new rule types).
+2. ~~Put the week's strongest idea at 13:00~~ (DROPPED 2026-11-29: 13:00 was the worst slot that week).
 3. **BREAKS PHYSICS at most once a day (not every third)**, and its headline names the object
    ("WHICH BALLOON / BREAKS PHYSICS?", not "WHICH ONE"). Keep the badge (owner's rule) but watch the skip rate:
    if 4 puzzles/day keep a median under 5k at 24 h next week, the next review cuts to 3 puzzles a day (drop 10:00).
