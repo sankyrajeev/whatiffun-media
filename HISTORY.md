@@ -203,6 +203,6 @@ YouTube per-Short: 60 videos, 49,263 views in 11-15 → 11-29 (median ~990, best
 | 86 | jack-in-the-boxes — twice | 18:00 | 6% | 23,073 | 179 | 37.2 | 142 | 26 | 2 | 6 |
 
 Medians: Nos. 61–77 **7.1k** (111% watched, 38.5% skip) · HARDER Nos. 78–86 **30.0k** (179% watched, 37.5% skip). Slots: 10:00 10.4k · 13:00 **3.4k** (worst; was best last week) · 15:00 30.0k · 18:00 24.8k.
-Skip ≤ 37.5% → every reel ≥ 7k; skip ≥ 42% → every reel ≤ 7.6k.
+All 7 reels over 50k had skip ≤ 37.5%; every reel with skip ≥ 42% did ≤ 7.6k.
 Refreshed (lifetime, 11-29): No. 47 7,488 · 48 7,900 · 49 98,036 · 50 19,836 · 51 9,151 · 52 4,150 · 53 6,787 · 54 21,436 · 55 4,460 · 56 4,380 · 57 3,877 · 58 10,704 · 59 9,208 · 60 12,984.
 Story reels on IG (60 s "What If"): Eiffel bones 2,590 (27%, 44% skip) · ulcer bacteria 888 · Roy Sullivan 821 · emus 685 · Phineas Gage 649 · lighthouse 654 · meteorite 598 · Mike the rooster 289 — all 6–10% watched, 62–79% skip.

@@ -295,7 +295,7 @@ HISTORY.md rows and make something with a different object, material and action 
   (wrong way) 124k, 291% watched; No. 80 staplers (twice) 102k; No. 73 rocking chairs (never stops) 77k; No. 67 pedal
   bins 57k; No. 78 taxi wipers 56k; No. 68 washing machines 41k with **188 comments** (most this week). Followers
   1,002 → **1,758** (+75%). ~0.97M IG plays on this week's puzzles. Skip rate back to ~37% (from 46% on 11-20/21).
-- **The first-second skip decides it.** Every reel with skip ≤ 37.5% did ≥ 7k; every reel with skip ≥ 42% did ≤ 7.6k
+- **The first-second skip decides it.** All 7 reels over 50k had skip ≤ 37.5%; every reel with skip ≥ 42% did ≤ 7.6k
   (Nos. 66, 71, 72, 76, 81, 84). Watched % no longer separates hits from flops (No. 81 drinking birds: 172% watched but
   44% skip → 3.5k). So the OPENING FRAME + headline is what to optimise: a big, instantly familiar object that fills
   its cell, already moving, and a headline anyone gets in one second.
