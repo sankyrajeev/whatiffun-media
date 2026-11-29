@@ -1,0 +1,326 @@
+{
+ "title": "What if a hundred people vanished and left one word behind?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more mysteries"
+ ],
+ "thumb": {
+  "l1": "100 PEOPLE GONE",
+  "l2": "ONE WORD LEFT",
+  "img": "fort-carved.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "100 people vanished",
+   "l2": "and left one word?",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "smiley-head.png",
+     "in_at": 3,
+     "dim_at": 5,
+     "grid": {
+      "n": 100,
+      "cols": 20,
+      "h": 0.11
+     }
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "kicker": "ONE WORD",
+   "l1": "Carved in wood.",
+   "l2": "Then silence.",
+   "l2_at": 10,
+   "art": [
+    {
+     "img": "fort-carved.png",
+     "h": 0.98,
+     "amp": 0.008,
+     "per": 2.8
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "kicker": "THE YEAR",
+   "l1": "More than 100",
+   "l2": "English settlers",
+   "l2_at": 18,
+   "num": "1587",
+   "num_at": 13,
+   "art": [
+    {
+     "img": "ship.png",
+     "h": 0.8,
+     "amp": 0.02,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 23,
+   "kicker": "ROANOKE ISLAND",
+   "l1": "Men, women, kids.",
+   "l2": "North Carolina.",
+   "l2_at": 31,
+   "art": [
+    {
+     "img": "settlers-baby.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 33,
+   "kicker": "THAT AUGUST",
+   "l1": "A baby girl:",
+   "l2": "Virginia Dare.",
+   "l2_at": 41,
+   "num": "1st in America",
+   "num_at": 44,
+   "art": [
+    {
+     "img": "settlers-baby.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 51,
+   "kicker": "HER GRANDFATHER",
+   "l1": "Governor John White",
+   "l2": "sails for supplies.",
+   "l2_at": 57,
+   "art": [
+    {
+     "img": "ship.png",
+     "h": 0.8,
+     "amp": 0.025,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 63,
+   "kicker": "WAR WITH SPAIN",
+   "l1": "He's stuck",
+   "l2": "in England.",
+   "l2_at": 73,
+   "num": "3 years",
+   "num_at": 76,
+   "art": [
+    {
+     "img": "wave-big.png",
+     "h": 0.75,
+     "amp": 0.03,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 78,
+   "kicker": "AUGUST 1590",
+   "l1": "He comes back",
+   "l2": "on her 3rd birthday.",
+   "l2_at": 85,
+   "art": [
+    {
+     "img": "ship.png",
+     "h": 0.8,
+     "enter": "rise",
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 93,
+   "kicker": "NOBODY THERE",
+   "l1": "Not one person.",
+   "l2": "No sign of a fight.",
+   "l2_at": 96,
+   "art": [
+    {
+     "img": "fort-empty.png",
+     "h": 0.95,
+     "amp": 0.006,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 101,
+   "kicker": "WHAT HE FOUND",
+   "l1": "Torn books.",
+   "l2": "Rusted armour.",
+   "l2_at": 105,
+   "art": [
+    {
+     "img": "governor-shocked-book.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "kicker": "ONE WORD",
+   "l1": "Carved into",
+   "l2": "a wooden post.",
+   "l2_at": 112,
+   "num": "CROATOAN",
+   "num_at": 116,
+   "art": [
+    {
+     "img": "fort-empty.png",
+     "h": 0.9,
+     "out_at": 115,
+     "move": "none"
+    },
+    {
+     "img": "post-croatoan.png",
+     "h": 0.98,
+     "in_at": 115,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 117,
+   "kicker": "AND ON A TREE",
+   "l1": "Three letters",
+   "l2": "cut into the bark.",
+   "l2_at": 123,
+   "num": "C \u00b7 R \u00b7 O",
+   "num_at": 119,
+   "art": [
+    {
+     "img": "post-croatoan.png",
+     "h": 0.92,
+     "x": -0.3,
+     "move": "none",
+     "dim_at": 119
+    },
+    {
+     "img": "tree-cro.png",
+     "h": 0.9,
+     "x": 0.3,
+     "in_at": 118,
+     "amp": 0.01,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 127,
+   "kicker": "CROATOAN WAS",
+   "l1": "an island",
+   "l2": "to the south.",
+   "l2_at": 133,
+   "num": "50 miles",
+   "num_at": 132,
+   "art": [
+    {
+     "img": "ship.png",
+     "h": 0.75,
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 135,
+   "kicker": "THEN",
+   "l1": "A storm drove him",
+   "l2": "back to England.",
+   "l2_at": 145,
+   "art": [
+    {
+     "img": "wave-big.png",
+     "h": 0.8,
+     "x": -0.2,
+     "amp": 0.03,
+     "per": 1.4
+    },
+    {
+     "img": "ship.png",
+     "h": 0.55,
+     "x": 0.3,
+     "in_at": 143,
+     "amp": 0.06,
+     "per": 1.0
+    }
+   ]
+  },
+  {
+   "at": 149,
+   "kicker": "FOREVER",
+   "l1": "He never saw",
+   "l2": "his family again.",
+   "l2_at": 151,
+   "art": [
+    {
+     "img": "governor-shocked-book.png",
+     "h": 0.85,
+     "x": -0.38,
+     "amp": 0.01,
+     "per": 1.6
+    },
+    {
+     "img": "settlers-baby.png",
+     "h": 0.8,
+     "x": 0.38,
+     "dim_at": 153,
+     "move": "none"
+    }
+   ]
+  },
+  {
+   "at": 155,
+   "kicker": "400 YEARS LATER",
+   "l1": "Archaeologists",
+   "l2": "are still digging.",
+   "l2_at": 160,
+   "art": [
+    {
+     "img": "fort-carved.png",
+     "h": 0.95,
+     "amp": 0.008,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 164,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "mysteries.",
+   "art": [
+    {
+     "img": "post-croatoan.png",
+     "h": 0.98,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  }
+ ]
+}

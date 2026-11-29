@@ -28,3 +28,6 @@ Generic stick figures and props (prepped or raw PNGs with transparency) that any
 - farmer-axe-shock.png — 1940s stick-figure farmer (straw hat, overalls) with raised axe, shocked, a headless rooster walking off (raw, headless-mike).
 - sideshow-tent-crowd.png — red/cream striped carnival sideshow tent with amazed stick-figure crowd, one holding a coin (raw, headless-mike).
 - coin-25c.png, glass-syringe.png — drawn in code (story/headless-mike/tools/draw_art.py).
+- settlers-1580s-baby.png — five smiling 1580s English settlers (hats, bonnets) by a log cabin, mother holding a swaddled baby (raw, roanoke 2026-11-29).
+- elizabethan-governor-torn-book.png — shocked Elizabethan gentleman (ruff, tall feathered hat, cape) holding a torn book, rusty breastplate at his feet (raw, roanoke).
+- palisade-fort-empty.png — empty log palisade fort with a tree; blank stripped patches on one post and the tree trunk for carving text in code (raw, roanoke; see story/roanoke/tools/carve.py).
