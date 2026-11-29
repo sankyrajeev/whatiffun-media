@@ -1,4 +1,0 @@
-story/roanoke/art/raw/settlers-baby.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/4acecd73-63dc-4df7-8667-f1e0e809b0a8.png
-story/roanoke/art/raw/governor-shocked-book.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/24a76b01-f2a2-4e79-8d0f-e18082521f7a.png
-story/roanoke/art/raw/fort-empty.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/5628f3d3-070f-4cfe-92aa-bbd19ca2fe17.png
-story/roanoke/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/92e48ab9-d619-4964-8bc7-deca33167b3f.mp3
