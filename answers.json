@@ -238,5 +238,9 @@
   "89": {
     "answer": "F7",
     "what": "the ceiling fan that spins backwards: every other fan turns clockwise (a few slow down and pick up again), while twice a loop F7 swings about half a turn anticlockwise before carrying on"
+  },
+  "90": {
+    "answer": "E8",
+    "what": "the seesaw that never stops: every other seesaw thumps down on its tyre and rests for about a second before tipping back (a few bounce twice first), while E8 touches down and swings straight back, all loop long"
   }
 }
