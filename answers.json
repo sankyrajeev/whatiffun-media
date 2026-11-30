@@ -246,5 +246,9 @@
   "91": {
     "answer": "G3",
     "what": "the lift that opens twice: every other lift opens, holds, shuts and rests (a few doors bounce a little way open on their rubber edge and shut again), while twice a loop G3 shuts and immediately slides fully open again for a split second"
+  },
+  "92": {
+    "answer": "C8",
+    "what": "the prize wheel that spins backwards: every other wheel turns clockwise (a few slow almost to a stop and pick up again), while twice a loop C8 swings about half a turn anticlockwise, its flapper flipping to the other side"
   }
 }
