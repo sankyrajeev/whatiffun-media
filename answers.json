@@ -250,5 +250,9 @@
   "92": {
     "answer": "C8",
     "what": "the prize wheel that spins backwards: every other wheel turns clockwise (a few slow almost to a stop and pick up again), while twice a loop C8 swings about half a turn anticlockwise, its flapper flipping to the other side"
+  },
+  "93": {
+    "answer": "F3",
+    "what": "the rocking horse that never stops: every other horse rocks, settles level and rests for a second or so before it rocks again (a few start up or settle at the same moment), while F3 never rests: twice a loop, just as its swing dies down, it surges straight back to a full rock"
   }
 }
