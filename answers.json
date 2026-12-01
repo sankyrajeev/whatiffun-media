@@ -262,5 +262,9 @@
   "95": {
     "answer": "B9",
     "what": "the car boot that slams twice: every other car opens its boot, holds it and slams it shut once (a few lids bounce a little way up and drop again), while twice a loop B9 slams, flies fully open again and slams a second time"
+  },
+  "96": {
+    "answer": "E8",
+    "what": "the revolving door that turns the wrong way: every other door is pushed and coasts the same way (front wings sweeping left to right; a few hit their stop and rock back a few degrees), while twice a loop E8 sweeps about 75 degrees the WRONG way in 0.6 s and is then pushed on forwards"
   }
 }
