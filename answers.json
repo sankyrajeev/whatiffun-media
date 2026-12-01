@@ -266,5 +266,9 @@
   "96": {
     "answer": "E8",
     "what": "the revolving door that turns the wrong way: every other door is pushed and coasts the same way (front wings sweeping left to right; a few hit their stop and rock back a few degrees), while twice a loop E8 sweeps about 75 degrees the WRONG way in 0.6 s and is then pushed on forwards"
+  },
+  "97": {
+    "answer": "B7",
+    "what": "the punching bag that never stops: every other bag is punched, swings, dies down and hangs still for a second or so before the next punch (a few are punched or settle at the same moment), while B7 never hangs still: twice a loop, just as its swing dies down, it surges straight back to a full swing with no glove touching it"
   }
 }
