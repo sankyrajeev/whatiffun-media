@@ -282,5 +282,9 @@
   "100": {
     "answer": "C7",
     "what": "the fridge that opens the wrong side: every other fridge door is hinged on the left and swings open to the left (a few just peek open for a moment), while twice a loop C7's door swings open from the RIGHT side, the handle side, for half a second and snaps shut"
+  },
+  "101": {
+    "answer": "G3",
+    "what": "the office chair that never stops: every other chair gets a push (a swoosh and a little hop), spins, slows down and sits still for a moment, while G3 never sits still: twice a loop, just as its spin dies to a slow creep, it speeds straight back up with nobody pushing it"
   }
 }
