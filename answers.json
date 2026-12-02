@@ -278,5 +278,9 @@
   "99": {
     "answer": "E9",
     "what": "the mousetrap that snaps twice: every other trap snaps once (a few bars bounce high and drop back), then gets slowly reset, while twice a loop E9 snaps, its bar flies straight back to the set side and snaps a second time"
+  },
+  "100": {
+    "answer": "C7",
+    "what": "the fridge that opens the wrong side: every other fridge door is hinged on the left and swings open to the left (a few just peek open for a moment), while twice a loop C7's door swings open from the RIGHT side, the handle side, for half a second and snaps shut"
   }
 }
