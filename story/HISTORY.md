@@ -23,3 +23,4 @@
 | 2026-11-30 | B | — | (skipped) | — | — | — (A also skipped, no 9:16 today) | 0 | Skipped: vidIQ credits 469, reserve for puzzle titles 440 (22 days × 20 until renewal 2026-12-21), so 29 spare < 110. No Instagram story at 20:30 (neither A nor B made one). |
 | 2026-12-01 | A | — | (skipped) | — | — | — | 0 | Skipped: vidIQ credits 454, reserve for puzzle titles 400 (20 days × 20 until renewal 2026-12-21), so 54 spare < 110. |
 | 2026-12-01 | B | — | (skipped) | — | — | — (A also skipped, no 9:16 today) | 0 | Skipped: vidIQ credits 449, reserve for puzzle titles 400 (20 days × 20 until renewal 2026-12-21), so 49 spare < 110. No Instagram story at 20:30 (neither A nor B made one). |
+| 2026-12-02 | A | — | (skipped) | — | — | — | 0 | Skipped: vidIQ credits 434, reserve for puzzle titles 380 (19 days × 20 until renewal 2026-12-21), so 54 spare < 110. |
