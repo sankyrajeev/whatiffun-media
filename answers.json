@@ -274,5 +274,9 @@
   "98": {
     "answer": "F8",
     "what": "the shop shutter that goes through the floor: every other shutter rolls down, clangs onto the pavement (a few bounce a little) and rolls back up, while twice a loop F8 doesn't stop at the ground — it slides straight down through the pavement over the shop below for half a second, then pops back up"
+  },
+  "99": {
+    "answer": "E9",
+    "what": "the mousetrap that snaps twice: every other trap snaps once (a few bars bounce high and drop back), then gets slowly reset, while twice a loop E9 snaps, its bar flies straight back to the set side and snaps a second time"
   }
 }
