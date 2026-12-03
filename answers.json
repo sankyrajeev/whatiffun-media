@@ -302,5 +302,9 @@
   "105": {
     "answer": "B7",
     "what": "the microwave that never stops: every other microwave runs (window lit, the mug circling on the plate), dings, goes DARK and rests until its start button flashes, while B7 never goes dark: twice a loop, just as its run ends, its light dims and the plate slows, then it brightens and speeds straight back up with no button press"
+  },
+  "106": {
+    "answer": "C3",
+    "what": "the piggy bank that spits it back out: every other pig swallows each coin that drops into its slot (a few coins clink off a pig's back and bounce before dropping in), while twice a loop C3's coin goes all the way into the slot and 0.3 s later pops back UP out of the slot and drops in again"
   }
 }
