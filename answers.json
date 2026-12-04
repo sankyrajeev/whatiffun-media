@@ -310,5 +310,9 @@
   "107": {
     "answer": "E8",
     "what": "the cash drawer that opens twice: every other register's drawer springs out with a bell, hangs open and is pushed shut (a few bounce back out a little and close again), while twice a loop E8's drawer springs out, snaps shut and springs fully out AGAIN"
+  },
+  "108": {
+    "answer": "F3",
+    "what": "the drawbridge that lifts the wrong way: every other bridge lifts its deck from the tower end (the far tip rises; a few do a quick half-second lift), while twice a loop F3's deck hinges at the FAR bank and its tower end rises, leaning back over its own tower"
   }
 }
