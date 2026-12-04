@@ -314,5 +314,9 @@
   "108": {
     "answer": "F3",
     "what": "the drawbridge that lifts the wrong way: every other bridge lifts its deck from the tower end (the far tip rises; a few do a quick half-second lift), while twice a loop F3's deck hinges at the FAR bank and its tower end rises, leaning back over its own tower"
+  },
+  "109": {
+    "answer": "C8",
+    "what": "the spinning top that never falls: every other top spins, slows, wobbles wider and wider and topples onto its side before being launched again (some wobble wide and fall at the very same moment), while twice a loop C8 wobbles wide exactly like a top about to fall, then straightens up and speeds back up, never touching the mat"
   }
 }
