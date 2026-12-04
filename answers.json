@@ -306,5 +306,9 @@
   "106": {
     "answer": "C3",
     "what": "the piggy bank that spits it back out: every other pig swallows each coin that drops into its slot (a few coins clink off a pig's back and bounce before dropping in), while twice a loop C3's coin goes all the way into the slot and 0.3 s later pops back UP out of the slot and drops in again"
+  },
+  "107": {
+    "answer": "E8",
+    "what": "the cash drawer that opens twice: every other register's drawer springs out with a bell, hangs open and is pushed shut (a few bounce back out a little and close again), while twice a loop E8's drawer springs out, snaps shut and springs fully out AGAIN"
   }
 }
