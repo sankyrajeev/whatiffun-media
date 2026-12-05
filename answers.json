@@ -330,5 +330,9 @@
   "112": {
     "answer": "C8",
     "what": "the laptop that opens twice: every other laptop swings its lid open once, stays open, then shuts (some lids bounce back up a little as they shut), while twice a loop C8 flips open, slams shut and flips open again in half a second"
+  },
+  "113": {
+    "answer": "F7",
+    "what": "the windmill that never stops: every other windmill is caught by a gust, spins, slows down and coasts to a full stop (some stopping at the very same moment), while twice a loop F7 slows to a crawl like a mill about to stop - then spins back up with no gust at all, never standing still"
   }
 }
