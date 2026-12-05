@@ -322,5 +322,9 @@
   "110": {
     "answer": "D8",
     "what": "the claw machine that lets you win: every other claw grabs a teddy and drops it on the way back (some right at the chute's rim, where it bounces back onto the pile), while twice a loop D8's claw carries its teddy all the way and drops it INTO the prize chute"
+  },
+  "111": {
+    "answer": "B6",
+    "what": "the hamster that runs backwards: every other hamster sprints forwards (its wheel turning clockwise), then stops dead, gets carried up the back of its wheel and swings back down (some swinging back at the very same moment), while twice a loop B6 keeps running facing right but its legs go the other way and its wheel spins hard the WRONG way"
   }
 }
