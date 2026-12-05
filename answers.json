@@ -326,5 +326,9 @@
   "111": {
     "answer": "B6",
     "what": "the hamster that runs backwards: every other hamster sprints forwards (its wheel turning clockwise), then stops dead, gets carried up the back of its wheel and swings back down (some swinging back at the very same moment), while twice a loop B6 keeps running facing right but its legs go the other way and its wheel spins hard the WRONG way"
+  },
+  "112": {
+    "answer": "C8",
+    "what": "the laptop that opens twice: every other laptop swings its lid open once, stays open, then shuts (some lids bounce back up a little as they shut), while twice a loop C8 flips open, slams shut and flips open again in half a second"
   }
 }
