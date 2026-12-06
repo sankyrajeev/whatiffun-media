@@ -2,7 +2,7 @@
 
 This repo hosts the videos for **@whatiffun** (Instagram Reels + YouTube Shorts; public raw links are what
 Metricool posts from) and the code + rules for making them. FOUR reels a day from 2026-11-13 (owner's
-call): 10:00, 13:00, 15:00 and 18:00 IST (Metricool's best-time data: 10:00 is our audience's peak, 18:00 beats 19:30).
+call): 10:00, 13:00, 15:00 and 18:00 IST. (Weekly review 2026-12-06 recommends cutting to three — the owner decides.)
 
 ## CURRENT PLAN (2026-11-10) — read this first; it overrides older sections where they conflict
 The owner: "You are free to make decisions and constantly upgrade." Decide, ship, measure, improve.
@@ -60,7 +60,7 @@ puzzles had drifted easy: badges for Nos. 70–77 were mostly 18–24%.
 puzzles. It's getting us amazing reach").** ALL FOUR daily slots — 10:00, 13:00, 15:00 and 18:00 — are SPOT IT v3
 puzzles. The 15:00 "satisfying chain reaction" format is RETIRED (its last reel was No. 46 wrecking-ball), and
 balls / marbles / beads / glass spheres are BANNED as objects in every reel. This overrides the 15:00, RACE, demo and
-"balls allowed" sections below. Four puzzles a day must each differ in object family, rule type AND arrangement
+"balls allowed" sections below. The day's puzzles must each differ in object family, rule type AND arrangement
 from the other three that day and from the last four SPOT IT rows (puzzle fatigue is the main risk now).
 
 **🧩 SPOT IT v3 (owner, 2026-11-15 16:00: "your puzzle videos are getting horrible", sent the reference "WHO EXITS
@@ -101,10 +101,11 @@ differences (a touch shorter / heavier / slower) that nobody can verify, so nobo
    order-of-operations puzzle use 25–40%; go below 15% only with two or more traps stacked (e.g. order of operations
    + a hidden count change in the last line). The badge must be believable when people check the comments.
 
-**Data (weekly review 2026-11-29, tables at the bottom of HISTORY.md):** the 🔥 HARDER puzzles (No. 78 on) are the
-best week yet — median 30k IG plays vs 7k for Nos. 61–77; No. 79 garage doors 291k, No. 83 records 124k, No. 80
-staplers 102k. Followers 1,002 → 1,758. Read "What the numbers say" (skip rate, object families, no fixed best slot)
-before making a puzzle.
+**🔁 SAMENESS (weekly review 2026-12-06) — read "What the numbers say (2026-12-06)" before making a puzzle.** Same
+rules as the 50k–290k week, but plays fell 7× (median 37k → 5k) and skip rose 38% → 45%, most likely because every puzzle now looks
+and reads like yesterday's (same palette, same three rule types on a fixed daily rota, "NEVER STOPS" six times).
+From 2026-12-07: no rule-type quota, rule types capped, NEVER STOPS rested, one accent colour per
+puzzle that differs from the day's others, no object family repeated within 14 days. Details in the changes list.
 **Slot plan from 2026-11-18: ALL FOUR slots = SPOT IT puzzles (see 🧩 ALL PUZZLES).** (Before: 10:00, 13:00, 18:00 puzzles; 15:00 satisfying.) The 18:00 race/demo slot hit the switch rule (two under 5k: No. 22 1.9k, No. 27 337). Three
 puzzles a day must differ from each other in object family, kind of difference AND arrangement.
 
@@ -288,7 +289,48 @@ HISTORY.md rows and make something with a different object, material and action 
    Ladders of one setting, gliding, tactile materials (glass, brass, walnut, jelly-like gloss), rich
    lighting. The 2D kit look (flat dots on black) is no longer acceptable for this slot.
 
-**What the numbers say (weekly review 2026-11-29, Nos. 61–87; full table in HISTORY.md "Metrics (week of 2026-11-22 → 11-29)"):**
+**What the numbers say (weekly review 2026-12-06, Nos. 87–114; full table in HISTORY.md "Metrics (week of 2026-11-29 → 12-06)"):**
+- **A big drop with the same rules.** Nos. 91–110 (at least 2 days old): median **5.3k** IG plays, 45% skip. The week
+  before (Nos. 78–90): median **37.4k**, 38% skip. All of Nos. 91–114 together got 136k plays; Nos. 78–90 got 902k.
+  Daily account reach fell 144k → 66k; followers still grew 1,758 → **2,164**, but only 0–33 a day since 12-01.
+- **Only one hit: No. 108 drawbridges (wrong way, 13:00) 49.7k, 219% watched, 35.7% skip.** Next: No. 94 bridges (up
+  vs down) 14.0k, No. 98 shop shutters 8.4k, No. 109 spinning tops 7.3k (37 comments). Both bridges were the best
+  two: one big, familiar STRUCTURE per cell with a huge whole-object lift. Last week's hits keep growing (No. 79
+  garage doors 295k, No. 83 records 155k, No. 89 fans 133k, No. 80 staplers 111k).
+- **Worst:** No. 114 swings 0.8k, No. 113 windmills 0.9k, No. 111 hamster wheels 1.0k, No. 106 piggy banks 1.0k,
+  No. 99 mousetraps 1.0k, No. 105 microwaves 1.1k, No. 100 fridges 1.3k. Skip ≥ 46% → median 1.3k; skip < 38% →
+  median 49.7k. The first second still decides everything.
+- **Most likely cause: sameness, not quality.** Frame 1 of a 290k hit and of a 900-play flop are the same picture: same warm black,
+  same cream/amber objects in a 7×9 grid, same red badge, same "WHICH X / NEVER STOPS?" headline. The 11-30 rule "3 of
+  4 puzzles use wrong way / twice / never stops" became a fixed daily rota (10:00 twice, 13:00 wrong way, 15:00 never
+  stops), so a follower saw nearly the same reel every day. NEVER STOPS ran 6 times (median **2.1k**, the worst);
+  twice ×5 4.5k; wrong way ×6 5.2k (incl. the 50k hit). Families repeated within a week (lifts No. 91 → No. 116,
+  prize wheels No. 92 → No. 115, bridges No. 94 → No. 108; the drawbridge re-run did better, the others didn't).
+- **Slots:** 10:00 was the worst this week (median **1.6k**; 13:00 5.2k, 18:00 4.4k, 15:00 2.1k). Last week's
+  slot order was different again, so the hour still isn't the lever — but four near-identical puzzles a day is too
+  many for 2k followers. The 11-22 review's rule ("4/day median under 5k → cut to 3, drop 10:00") has triggered.
+- **YouTube is flat** (~1k per Short; best No. 103 toilets 11.5k, which flopped on IG); 15 story videos got 1–10 views
+  each on YouTube. Subs 43 → 46. Keep cross-posting, nothing more.
+- Title score still doesn't predict views. No reel posted this week was a non-puzzle (stories skipped on credits).
+**Changes for the week of 2026-12-07:**
+1. **Recommended to the owner: 3 puzzles a day (13:00, 15:00, 18:00), pausing 10:00** (the 11-22 trigger fired; 10:00
+   was this week's worst slot). The review did not switch the 10:00 task off — that is the owner's call. Until he
+   does, all four slots run and changes 2–3 apply to every slot, including 10:00.
+2. **Break the rota.** The "3 of 4 use the winning rule types" quota is DROPPED. Per day: three DIFFERENT rule types.
+   Per week: no rule type more than 3 times. **NEVER STOPS / NEVER FALLS is rested until the next review.** Use the
+   rest of the list: wrong way, twice, up vs down, over the top, inside out, passes through, wrong side, starts early /
+   moves while all are still, lands wrong, swaps places, BREAKS PHYSICS (≤ once a day). The headline's line 2 must not
+   repeat the line 2 of any of the last 6 puzzles.
+3. **A different-looking frame 1 every time.** Each puzzle picks ONE accent colour (teal, red, cobalt, green, pink,
+   orange… allowed by SPOT IT v3 rule 3) different from that day's other puzzles and from the previous puzzle; the
+   accent colours line 2 of the headline and the moving parts. Favour big familiar STRUCTURES with a huge whole-object
+   motion (drawbridges, garage doors, swing bridges, cranes, railway crossings, lift bridges, car-park ramps, stadium
+   roofs, revolving restaurant tops, level-crossing gates, hangar doors, cable cars). **No object family that appears
+   in the last 14 days of HISTORY.md**, except a deliberate re-run of a 50k+ hit with a new rule and arrangement (at
+   most one a week, say so in the row). The review gate's frame-1 check adds: "does this look different from
+   yesterday's puzzles?" — show the reviewer frame 1 of the previous two puzzles too.
+
+**Previous review (2026-11-29, Nos. 61–87), kept for context (its change 3, the winning-types quota, is DROPPED):**
 - **HARDER won, clearly.** Nos. 78–86 (badge 3–6%, rare short rule break + decoys): median **30.0k** IG plays, avg
   **179% watched**, 652k plays from 9 reels. Nos. 61–77 (mostly easy, badges 8–35%): median **7.1k**, 111% watched.
   Hits: No. 79 garage doors (wrong way) **291k, 242% watched, 2,047 likes, 98 comments, 68 saves**; No. 83 records

@@ -234,3 +234,46 @@ Medians: Nos. 61–77 **7.1k** (111% watched, 38.5% skip) · HARDER Nos. 78–86
 All 7 reels over 50k had skip ≤ 37.5%; every reel with skip ≥ 42% did ≤ 7.6k.
 Refreshed (lifetime, 11-29): No. 47 7,488 · 48 7,900 · 49 98,036 · 50 19,836 · 51 9,151 · 52 4,150 · 53 6,787 · 54 21,436 · 55 4,460 · 56 4,380 · 57 3,877 · 58 10,704 · 59 9,208 · 60 12,984.
 Story reels on IG (60 s "What If"): Eiffel bones 2,590 (27%, 44% skip) · ulcer bacteria 888 · Roy Sullivan 821 · emus 685 · Phineas Gage 649 · lighthouse 654 · meteorite 598 · Mike the rooster 289 — all 6–10% watched, 62–79% skip.
+
+## Metrics (week of 2026-11-29 → 12-06, pulled 2026-12-06 ~10:45 IST via vidIQ; lifetime totals)
+IG followers **2,164** (1,758 on 11-29; +303 gained, −28 lost in 7 days, but only 0–33 a day since 12-01). YouTube subs **46** (43).
+Daily IG account reach fell 144k (11-29) → 66k (12-04). Nos. 96 revolving doors and 107 tills were HELD (drafts, not posted).
+Nos. 111–114 are < 1 day old and No. 115 is ~2 h old (not comparable yet). No stories on IG since 11-29 (all skipped on credits).
+
+| No. | Object — rule | Slot IST | Badge | IG plays | W% | Skip % | Likes | Comm. | Shares | Saves |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 87 | goldfish tanks — through the glass | 10:00 | 4% | 9,272 | 124 | 41.6 | 41 | 16 | 2 | 13 |
+| 88 | parachutes — inside out | 13:00 | 5% | 23,642 | 146 | 35.4 | 54 | 13 | 1 | 8 |
+| 89 | ceiling fans — wrong way | 15:00 | 4% | 132,790 | 258 | 35.1 | 286 | 39 | 39 | 39 |
+| 90 | seesaws — never stops | 18:00 | 3% | 5,015 | 155 | 40.2 | 24 | 7 | 1 | 6 |
+| 91 | hotel lifts — twice | 10:00 | 4% | 5,339 | 112 | 48.7 | 22 | 12 | 1 | 0 |
+| 92 | prize wheels — wrong way | 13:00 | 5% | 5,246 | 175 | 48.3 | 20 | 6 | 1 | 0 |
+| 93 | rocking horses — never stops | 15:00 | 4% | 6,518 | 160 | 39.5 | 24 | 4 | 1 | 3 |
+| 94 | bridges — up vs down | 18:00 | 3% | 14,049 | 185 | 41.1 | 61 | 15 | 13 | 7 |
+| 95 | car boots — twice | 10:00 | 4% | 6,524 | 171 | 36.3 | 32 | 8 | 7 | 8 |
+| 97 | punching bags — never stops | 15:00 | 4% | 2,091 | 123 | 41.8 | 5 | 4 | 1 | 1 |
+| 98 | shop shutters — through the floor | 18:00 | 3% | 8,380 | 152 | 45.1 | 40 | 7 | 3 | 2 |
+| 99 | mousetraps — twice | 10:00 | 4% | 1,007 | 99 | 49.2 | 3 | 5 | 0 | 1 |
+| 100 | fridges — wrong side | 13:00 | 7% | 1,335 | 177 | 51.4 | 7 | 4 | 2 | 2 |
+| 101 | office chairs — never stops | 15:00 | 5% | 2,134 | 137 | 43.4 | 10 | 6 | 0 | 1 |
+| 102 | snow globes — PHYSICS | 18:00 | 3% | 3,212 | 103 | 57.6 | 9 | 4 | 2 | 5 |
+| 103 | toilets — twice | 10:00 | 4% | 1,551 | 141 | 44.0 | 6 | 6 | 0 | 2 |
+| 104 | dump trucks — wrong way | 13:00 | 5% | 6,802 | 168 | 39.7 | 20 | 9 | 1 | 3 |
+| 105 | microwaves — never stops | 15:00 | 4% | 1,126 | 159 | 48.0 | 4 | 5 | 0 | 0 |
+| 106 | piggy banks — spits it out | 18:00 | 3% | 986 | 168 | 48.9 | 5 | 3 | 0 | 2 |
+| 108 | drawbridges — wrong way | 13:00 | 8% | 49,738 | 219 | 35.7 | 152 | 19 | 11 | 15 |
+| 109 | spinning tops — never falls | 15:00 | 4% | 7,319 | 145 | 42.6 | 41 | 37 | 3 | 1 |
+| 110 | claw machines — lets you win | 18:00 | 3% | 5,576 | 128 | 52.5 | 24 | 7 | 0 | 2 |
+| 111 | hamster wheels — wrong way | 10:00 | 4% | 974 | 184 | 47.2 | 4 | 2 | 1 | 1 |
+| 112 | laptops — twice | 13:00 | 5% | 4,488 | 97 | 49.9 | 26 | 7 | 0 | 0 |
+| 113 | windmills — never stops | 15:00 | 4% | 929 | 201 | 51.8 | 1 | 3 | 0 | 1 |
+| 114 | swings — over the top | 18:00 | 4% | 778 | 104 | 44.0 | 9 | 5 | 0 | 1 |
+
+Refreshed (lifetime, 12-06): No. 78 63,384 · 79 294,612 · 80 110,560 · 81 3,909 · 82 20,846 · 83 154,902 · 84 3,901 · 85 37,435 · 86 41,291.
+
+Medians: Nos. 78–90 **37.4k** (180% watched, 37.8% skip) · Nos. 91–110 (≥ 2 days old) **5.3k** (151% watched, 45.2% skip). Total IG plays Nos. 91–114: 136k (vs 902k for Nos. 78–90).
+Slots (Nos. 91–114): 10:00 **1.6k** · 13:00 5.2k · 15:00 2.1k · 18:00 4.4k.
+Rule types (Nos. 91–114): wrong way/side ×6 median 5.2k (one 50k hit) · twice ×5 4.5k · **never stops ×6 2.1k (worst)** · one-offs (up vs down, through the floor, physics, spits out, lets you win, over the top) 4.4k.
+Skip bands (Nos. 78–114): skip < 38% → median 49.7k (11 reels) · 38–42% → 6.8k · 42–46% → 3.9k · ≥ 46% → 1.3k (11 reels).
+Opening frames: hits (garages, records, fans, drawbridges) and flops (snow globes, windmills, swings, microwaves) use the SAME layout, palette, badge and headline style — the frame design didn't change on 11-30; what changed is that every puzzle now looks like the one before it.
+YouTube Shorts (11-22 → 12-05): ~1,000 views each, flat (best: No. 103 toilets 11.5k, No. 80 staplers 5.4k); 15 stories on YT got 1–10 views each.
