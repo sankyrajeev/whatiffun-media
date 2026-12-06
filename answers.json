@@ -346,5 +346,9 @@
   "116": {
     "answer": "B7",
     "what": "the lift that shuts twice: every other lift opens, holds and shuts once (some doors bounce a little as they shut), while twice a loop B7 shuts, springs wide open again and shuts a second time in about half a second"
+  },
+  "117": {
+    "answer": "C8",
+    "what": "the crane that drops its load: every other crane hoists, carries and gently lowers its crate on the hook (some lower fast and bounce on the cable, some set down at the very same moment), while twice a loop C8's crate slips out of its slings just as it starts lowering, falls free, bounces and tips over, and the empty hook comes down after it"
   }
 }
