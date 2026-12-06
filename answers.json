@@ -342,5 +342,9 @@
   "115": {
     "answer": "G7",
     "what": "the prize wheel that spins the wrong way: every other wheel is spun clockwise, clicks over its pegs, slows, stops and gets kicked back a little by its flapper (some rocking back at the very same moment), while twice a loop G7, in the middle of a spin, whirls ANTICLOCKWISE for half a second, its flapper flicking the other way, then carries on clockwise"
+  },
+  "116": {
+    "answer": "B7",
+    "what": "the lift that shuts twice: every other lift opens, holds and shuts once (some doors bounce a little as they shut), while twice a loop B7 shuts, springs wide open again and shuts a second time in about half a second"
   }
 }
