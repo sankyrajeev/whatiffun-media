@@ -358,5 +358,9 @@
   "119": {
     "answer": "G6",
     "what": "the hot-air balloon that sinks when it burns: every other balloon rises every time its burner flares (some drop fast with the burner OFF, which is just venting), while twice a loop G6's flame flares and it drops instead of rising — hot air pushing it down breaks physics"
+  },
+  "120": {
+    "answer": "F7",
+    "what": "the lighthouse that spins backwards: every other lamp's beam sweeps across the front from left to right (some stall mid-sweep, some whip round fast), while twice a loop F7's beam sweeps across the front from right to left for about half a second"
   }
 }
