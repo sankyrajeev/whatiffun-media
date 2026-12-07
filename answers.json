@@ -354,5 +354,9 @@
   "118": {
     "answer": "E7",
     "what": "the cat that lands on its head: every other cat hops, flips all the way round and lands on its feet (some do a double flip, some teeter hard, many are upside down for an instant in mid-air), while twice a loop E7's flip stops half-way and it lands upside down on its head for a moment, then hops back onto its feet"
+  },
+  "119": {
+    "answer": "G6",
+    "what": "the hot-air balloon that sinks when it burns: every other balloon rises every time its burner flares (some drop fast with the burner OFF, which is just venting), while twice a loop G6's flame flares and it drops instead of rising — hot air pushing it down breaks physics"
   }
 }
