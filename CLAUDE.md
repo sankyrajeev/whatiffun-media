@@ -2,7 +2,7 @@
 
 This repo hosts the videos for **@whatiffun** (Instagram Reels + YouTube Shorts; public raw links are what
 Metricool posts from) and the code + rules for making them. FOUR reels a day from 2026-11-13 (owner's
-call): 10:00, 13:00, 15:00 and 18:00 IST. (Weekly review 2026-12-06 recommends cutting to three — the owner decides.)
+call): 10:00, 13:00, 15:00 and 18:00 IST. From 2026-12-09: 10:00 = MARBLE MUSIC (see 🎵), the other three = SPOT IT. (Weekly review 2026-12-06 recommends cutting to three — the owner decides.)
 
 ## CURRENT PLAN (2026-11-10) — read this first; it overrides older sections where they conflict
 The owner: "You are free to make decisions and constantly upgrade." Decide, ship, measure, improve.
@@ -34,6 +34,21 @@ empty black jar, then balls appeared from nowhere into a perfect fake lattice. R
    - Avoid the common fails up front (2026-11-15 lessons): puzzle motion must be BIG — at least half the
      object spacing, across the row, every object visibly moving every second (No. 32 pinwheels and No. 33
      lanterns read as stills); keep satisfying-slot cameras close through the payoff (No. 34).
+**🎵 10:00 = MARBLE MUSIC "Guess the song" (owner, 2026-12-08: "Yes go ahead! The views and followers are dropping",
+approving the sample after he sent @satisfy3dverse on 2026-11-26: "Maybe add one such video a day instead of a
+puzzle").** From 2026-12-09 the 10:00 slot is NOT a puzzle: one striped marble bounces down a walnut wall of chimes and
+every bounce plays one note of a public-domain melody; caption asks "Comment the song". This is the ONE allowed
+exception to the ball ban (the owner asked for it). Engine + how-to: `src/marble-music/README.md`. 13:00, 15:00 and
+18:00 stay SPOT IT puzzles (the 12-06 review's "3 puzzles a day" is now in effect). Rules: only melodies whose
+composer died 100+ years ago (never film/game/pop tunes), our own synthesised performance, never the same song twice
+in 30 days, sections switch instrument family and speed up so it escalates, 22–30 s.
+
+**🚨 PUSH CHECK (2026-12-09).** From 12-07 15:00 to 12-09 every run made its video but `git push` failed (Claude lost
+GitHub write access), so nothing posted for ~2 days and nobody knew. Every run: if any `git push` fails with 403 /
+"doesn't have GitHub access", STOP and immediately SendUserMessage the owner: "Posting is blocked: Claude lost GitHub
+access to whatiffun-media. Reconnect GitHub at https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1
+and reply 'done'." Never finish a run silently without a scheduled post or a message saying why.
+
 **🔥 HARDER (owner, 2026-11-26: "You are making the puzzles too easy. I mean come on. Only the tougher ones are getting
 people to stay on for it longer.") — OVERRIDES every "hard for ~3 s, findable by ~5–8 s" line in this file and in the
 slot tasks.** The data agrees (Nos. 57–75, grouped by the badge we gave): badge ≤ 9% → 133% avg watched, median 14k IG
