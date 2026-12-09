@@ -374,5 +374,9 @@
   "123": {
     "answer": "F4",
     "what": "the cable car that loops the loop: every other cabin glides from pylon to pylon and swings on its hanger when it starts and stops (some brake hard and swing up almost sideways), while twice a loop F4's cabin swings all the way over its own cable in a full circle as it pulls in"
+  },
+  "124": {
+    "answer": "B7",
+    "what": "the bucket that tips twice: every other bucket fills up, tips over once, dumps its water and swings back upright (some rebound hard the other way, some lurch half-over and fall back without pouring), while twice a loop B7 dumps its water, swings back upright and immediately tips right over again, empty"
   }
 }
