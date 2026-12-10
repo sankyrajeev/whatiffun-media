@@ -390,5 +390,9 @@
   "127": {
     "answer": "C8",
     "what": "the frog that jumps backwards: every other frog turns around to face the other lily pad before it leaps (some leap extra high, some glance back and forth first), while twice a loop C8 skips the turn and leaps tail-first, legs kicking the wrong way"
+  },
+  "128": {
+    "answer": "E8",
+    "what": "the car that runs the red light: every other car rolls up, stops at the white line while its light is red and pulls away on green (some cruise straight through on green), while twice a loop the car in E8 drives straight over the line and through the crossing while its light is still red"
   }
 }
