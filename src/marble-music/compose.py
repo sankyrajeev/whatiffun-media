@@ -102,13 +102,13 @@ def frame(fi):
     with surf as c:
         top = max(0, min(top, len(IDLE) - H))
         c.drawImage(sk(IDLE[top:top + H]), 0, 0)
-        # lit pads (struck in the last 0.7 s)
+        # lit pads (flash on strike, then a soft ember)
         for k, h in enumerate(HITS):
             dt = t - h["t"]
-            if 0 <= dt < 0.7:
+            if 0 <= dt:                    # struck pads flash, then keep a soft ember so the played path stays visible
                 img, sx, sy = SPR[k]
                 if sy + img.height() < top or sy > top + H: continue
-                a = math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6)
+                a = max(math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6), 0.28)
                 p = skia.Paint(); p.setAlphaf(min(1, a))
                 c.drawImage(img, sx, sy - top, SAMP, p)
         # marble shadow on the wall, then the marble
