@@ -55,7 +55,7 @@ SONGS.update({
                    "final": (50, "tube")},
     "turkish-march": {"title": "Rondo alla Turca (Turkish March)", "composer": "Wolfgang Amadeus Mozart (1783)",
                       "sections": [(170, "glass", 0, TURKISH), (190, "wood", 0, TURKISH), (215, "saucer", 0, TURKISH),
-                                   (240, "tube", 0, TURKISH)], "final": (57, "tube")},
+                                   (220, "tube", 0, TURKISH)], "final": (57, "tube")},
     "jingle-bells": {"title": "Jingle Bells", "composer": "James Lord Pierpont (1857)",
                      "sections": [(170, "tube", 0, JINGLE_1), (190, "glass", 0, JINGLE_2), (215, "saucer", 0, JINGLE_1)],
                      "final": (55, "tube")},
