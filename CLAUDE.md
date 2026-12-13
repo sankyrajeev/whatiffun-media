@@ -116,7 +116,7 @@ differences (a touch shorter / heavier / slower) that nobody can verify, so nobo
    order-of-operations puzzle use 25–40%; go below 15% only with two or more traps stacked (e.g. order of operations
    + a hidden count change in the last line). The badge must be believable when people check the comments.
 
-**🔁 SAMENESS (weekly review 2026-12-06) — read "What the numbers say (2026-12-06)" before making a puzzle.** Same
+**🔁 SAMENESS (weekly review 2026-12-06; updated 2026-12-13) — read "What the numbers say (2026-12-13)" before making a puzzle.** Same
 rules as the 50k–290k week, but plays fell 7× (median 37k → 5k) and skip rose 38% → 45%, most likely because every puzzle now looks
 and reads like yesterday's (same palette, same three rule types on a fixed daily rota, "NEVER STOPS" six times).
 From 2026-12-07: no rule-type quota, rule types capped, NEVER STOPS rested, one accent colour per
@@ -304,46 +304,54 @@ HISTORY.md rows and make something with a different object, material and action 
    Ladders of one setting, gliding, tactile materials (glass, brass, walnut, jelly-like gloss), rich
    lighting. The 2D kit look (flat dots on black) is no longer acceptable for this slot.
 
-**What the numbers say (weekly review 2026-12-06, Nos. 87–114; full table in HISTORY.md "Metrics (week of 2026-11-29 → 12-06)"):**
-- **A big drop with the same rules.** Nos. 91–110 (at least 2 days old): median **5.3k** IG plays, 45% skip. The week
-  before (Nos. 78–90): median **37.4k**, 38% skip. All of Nos. 91–114 together got 136k plays; Nos. 78–90 got 902k.
-  Daily account reach fell 144k → 66k; followers still grew 1,758 → **2,164**, but only 0–33 a day since 12-01.
-- **Only one hit: No. 108 drawbridges (wrong way, 13:00) 49.7k, 219% watched, 35.7% skip.** Next: No. 94 bridges (up
-  vs down) 14.0k, No. 98 shop shutters 8.4k, No. 109 spinning tops 7.3k (37 comments). Both bridges were the best
-  two: one big, familiar STRUCTURE per cell with a huge whole-object lift. Last week's hits keep growing (No. 79
-  garage doors 295k, No. 83 records 155k, No. 89 fans 133k, No. 80 staplers 111k).
-- **Worst:** No. 114 swings 0.8k, No. 113 windmills 0.9k, No. 111 hamster wheels 1.0k, No. 106 piggy banks 1.0k,
-  No. 99 mousetraps 1.0k, No. 105 microwaves 1.1k, No. 100 fridges 1.3k. Skip ≥ 46% → median 1.3k; skip < 38% →
-  median 49.7k. The first second still decides everything.
-- **Most likely cause: sameness, not quality.** Frame 1 of a 290k hit and of a 900-play flop are the same picture: same warm black,
-  same cream/amber objects in a 7×9 grid, same red badge, same "WHICH X / NEVER STOPS?" headline. The 11-30 rule "3 of
-  4 puzzles use wrong way / twice / never stops" became a fixed daily rota (10:00 twice, 13:00 wrong way, 15:00 never
-  stops), so a follower saw nearly the same reel every day. NEVER STOPS ran 6 times (median **2.1k**, the worst);
-  twice ×5 4.5k; wrong way ×6 5.2k (incl. the 50k hit). Families repeated within a week (lifts No. 91 → No. 116,
-  prize wheels No. 92 → No. 115, bridges No. 94 → No. 108; the drawbridge re-run did better, the others didn't).
-- **Slots:** 10:00 was the worst this week (median **1.6k**; 13:00 5.2k, 18:00 4.4k, 15:00 2.1k). Last week's
-  slot order was different again, so the hour still isn't the lever — but four near-identical puzzles a day is too
-  many for 2k followers. The 11-22 review's rule ("4/day median under 5k → cut to 3, drop 10:00") has triggered.
-- **YouTube is flat** (~1k per Short; best No. 103 toilets 11.5k, which flopped on IG); 15 story videos got 1–10 views
-  each on YouTube. Subs 43 → 46. Keep cross-posting, nothing more.
-- Title score still doesn't predict views. No reel posted this week was a non-puzzle (stories skipped on credits).
-**Changes for the week of 2026-12-07:**
-1. **Recommended to the owner: 3 puzzles a day (13:00, 15:00, 18:00), pausing 10:00** (the 11-22 trigger fired; 10:00
-   was this week's worst slot). The review did not switch the 10:00 task off — that is the owner's call. Until he
-   does, all four slots run and changes 2–3 apply to every slot, including 10:00.
-2. **Break the rota.** The "3 of 4 use the winning rule types" quota is DROPPED. Per day: three DIFFERENT rule types.
-   Per week: no rule type more than 3 times. **NEVER STOPS / NEVER FALLS is rested until the next review.** Use the
-   rest of the list: wrong way, twice, up vs down, over the top, inside out, passes through, wrong side, starts early /
-   moves while all are still, lands wrong, swaps places, BREAKS PHYSICS (≤ once a day). The headline's line 2 must not
-   repeat the line 2 of any of the last 6 puzzles.
-3. **A different-looking frame 1 every time.** Each puzzle picks ONE accent colour (teal, red, cobalt, green, pink,
-   orange… allowed by SPOT IT v3 rule 3) different from that day's other puzzles and from the previous puzzle; the
-   accent colours line 2 of the headline and the moving parts. Favour big familiar STRUCTURES with a huge whole-object
-   motion (drawbridges, garage doors, swing bridges, cranes, railway crossings, lift bridges, car-park ramps, stadium
-   roofs, revolving restaurant tops, level-crossing gates, hangar doors, cable cars). **No object family that appears
-   in the last 14 days of HISTORY.md**, except a deliberate re-run of a 50k+ hit with a new rule and arrangement (at
-   most one a week, say so in the row). The review gate's frame-1 check adds: "does this look different from
-   yesterday's puzzles?" — show the reviewer frame 1 of the previous two puzzles too.
+**What the numbers say (weekly review 2026-12-13, Nos. 115–137; full table in HISTORY.md "Metrics (week of 2026-12-06 → 12-13)"):**
+- **Puzzles recovered, but it's all-or-nothing.** Puzzles Nos. 115–135 got **271k** IG plays (Nos. 91–114: 136k).
+  Median is still 4.2k because the week split in two: 6 hits of 12k–95k and 10 flops under 5k (5 under 2k).
+  Hits: **No. 118 cats (lands on its head) 95.4k**, 192% watched, 35.2% skip, 47 comments; No. 128 cars (runs the red
+  light) 49.3k, 251% watched; No. 130 rubber ducks (sinks) 36.2k; No. 127 frogs (jumps backwards) 29.4k; No. 115 prize
+  wheels 14.4k; No. 126 rockets (lands upside down) 13.5k, **42 comments**; No. 120 lighthouses 12.3k.
+- **Worst:** No. 124 buckets 0.7k, No. 123 cable cars 0.7k, No. 135 curtains 0.9k, No. 131 diggers 1.1k, No. 117
+  cranes 1.9k, No. 119 balloons 2.2k, No. 134 penguins 2.4k, No. 132 fireworks 2.7k.
+- **The skip rule held again:** every puzzle with skip ≤ 38.3% did ≥ 12k; every one with skip ≥ 45% did ≤ 4.9k.
+- **What the hits share: a CHARACTER or a VEHICLE doing one thing everybody knows** — a cat landing on its feet, cars
+  stopping at a red light, ducks floating, frogs leaping forwards, rockets landing upright. The rule break is then
+  "obvious once seen" with no explaining. The "big STRUCTURES" push from last week mostly flopped (cable cars 0.7k,
+  lift bridges 3.4k, cranes 1.9k, diggers 1.1k; lighthouses 12.3k was the exception). Fiddly or abstract families
+  (buckets, curtains, fireworks) flopped too.
+- **Rule types:** lands wrong ×2 (95k, 13.5k), moves while all are still ×1 (49k), up vs down ×1 (36k), wrong way ×3
+  (median 14k) won. **Twice ×3 median 2.7k** (4.9k, 2.7k, 0.7k) and **breaks physics ×2** (2.2k, 2.4k) were weak;
+  over the top 0.7k, drops it 1.9k, dumps on itself 1.1k, opens the wrong way 0.9k.
+- **MARBLE MUSIC (10:00, owner's format) sits at the test-pool ceiling:** Nos. 121/125/129/133 = 1,454–1,554 plays
+  each, only **23–29% watched (about 6.5 s of 25 s)**, 46–51% skip, 1–3 comments, 0 shares. Viewers leave before the
+  tune is recognisable. Bright spots: on YouTube they get the most likes and 4 of the 7 new subs, and No. 137 (Turkish
+  March) opened with 28% skip in its first hour. One week isn't enough to drop the owner's format — fix it (change 2).
+- **Slots:** puzzles at 18:00 median 26k, 13:00 8.6k, 15:00 **1.1k** (worst). It moves every week; the idea decides.
+- **Followers 2,164 → 2,269 (+105**, vs +303 the week before; 0 on 12-11). Daily reach 69k → 22k by 12-11. ~6 slots
+  were lost 12-07 15:00 → 12-09 to the GitHub push failure. One puzzle (No. 136 boats) was held by the gate.
+- **YouTube is flat:** ~1k per Short (best this window No. 109 tops 3.0k); subs 46 → 53. Keep cross-posting.
+- Title score still predicts nothing (every title scored 98–99; they ranged 0.7k–95k).
+**Changes for the week of 2026-12-14:**
+1. **Puzzle families: characters and vehicles first.** At least 2 of each day's 3 puzzles star an ANIMAL/CHARACTER or a
+   VEHICLE doing one action everyone already knows the right way: e.g. dogs fetching, owls turning heads, sheep
+   jumping a fence, chickens laying, kangaroos hopping, seals balancing, bees landing on flowers, penguins diving (not
+   the No. 134 slide), trains at a level crossing, buses at stops, planes landing, boats docking, bikes at a crossing,
+   lifts of a car wash, pedestrians crossing on green. The 14-day no-repeat rule stays. Avoid: construction machines,
+   cable cars, buckets, curtains, fireworks, and anything that needs the headline to explain the rule.
+2. **Fix MARBLE MUSIC's first 5 seconds** (`src/marble-music/`): start on the melody's most famous phrase on the first
+   bounce (no intro bars), keep it 18–22 s, and make the end flow back into the start (seamless loop like the puzzles)
+   so watch % can pass 100%. Pick only melodies most people can hum (keep the 30-day no-repeat rule). If the format
+   still sits at ≤ 2k with < 40% watched at the next review, recommend the owner swap 10:00 back to a puzzle or cut to 3/day.
+3. **Rule types next week:** favour lands wrong, wrong way, moves while the others are still, up vs down (each ≤ 3 a
+   week, three different types a day). **TWICE is rested** (3 weak runs) alongside NEVER STOPS. BREAKS PHYSICS at
+   most twice a week. Keep last week's one-accent-colour-per-puzzle rule and the headline line-2 rule.
+
+**Previous review (2026-12-06, Nos. 87–114), kept for context:** a big drop with the same rules (median 37.4k → 5.3k,
+skip 38% → 45%), most likely from sameness: same palette, same frame, NEVER STOPS six times (median 2.1k), a fixed daily
+rule rota. Its changes are still in force unless the list above overrides: (1) recommended 3 puzzles a day — superseded
+by the owner's 12-08 marble-music call (10:00 = marble music, 3 puzzles); (2) no rule-type quota, three different types a
+day, ≤ 3 per type per week, NEVER STOPS rested, line 2 of the headline never repeats the last 6; (3) one accent colour per
+puzzle that differs from the day's others and the previous puzzle, no object family from the last 14 days (except one
+deliberate re-run of a 50k+ hit a week), and the gate's frame-1 check shows the reviewer the previous two puzzles' frame 1.
 
 **Previous review (2026-11-29, Nos. 61–87), kept for context (its change 3, the winning-types quota, is DROPPED):**
 - **HARDER won, clearly.** Nos. 78–86 (badge 3–6%, rare short rule break + decoys): median **30.0k** IG plays, avg
