@@ -43,6 +43,8 @@ exception to the ball ban (the owner asked for it). Engine + how-to: `src/marble
 composer died 100+ years ago (never film/game/pop tunes), our own synthesised performance, never the same song twice
 in 30 days, sections switch instrument family and speed up so it escalates, 22–30 s.
 
+**❌ GUESS THE DRAWING sample rejected (owner, 2026-12-14: "I don't like, the image looks cheap").** A flat 2D Fourier-circles machine drawing a gold cat outline on black (`src/2026-12-14-guess-drawing/`, never posted; the review gate also scored it 5 vs 7). Thin glowing lines on our black background read as cheap, the same "looks flat" verdict as No. 13. Any progressive-reveal idea needs real 3D materials and lighting (the Blender pipeline in `src/marble-music/`) and the owner's OK before it is used.
+
 **🚨 PUSH CHECK (2026-12-09).** From 12-07 15:00 to 12-09 every run made its video but `git push` failed (Claude lost
 GitHub write access), so nothing posted for ~2 days and nobody knew. Every run: if any `git push` fails with 403 /
 "doesn't have GitHub access", STOP and immediately SendUserMessage the owner: "Posting is blocked: Claude lost GitHub
