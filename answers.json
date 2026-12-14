@@ -450,5 +450,9 @@
   "142": {
     "answer": "D9",
     "what": "the plane that lands on its roof: every other plane lands on its wheels (some barrel-roll in the air, some bounce or dive steeply), while twice a loop the plane in D9 rolls over and touches down UPSIDE DOWN, skidding on its roof before hopping back onto its wheels"
+  },
+  "143": {
+    "answer": "C11",
+    "what": "the train that goes over the hill: every other train runs through the tunnel in its hill (some puff a big smoke cloud over the hilltop, some back out and go in again, some dash), while twice a loop the train in C11 climbs up and drives over the top of its hill instead"
   }
 }
