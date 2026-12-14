@@ -7,14 +7,16 @@ TF_BOLD = skia.Typeface.MakeFromFile("/usr/share/fonts/opentype/inter/InterDispl
 TF_SB = skia.Typeface.MakeFromFile("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf")
 TF_EMOJI = skia.Typeface.MakeFromFile("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
 
-def draw(c, pins):
+def draw(c, pins, pulse=0.0):
     sh = skia.Paint(AntiAlias=True, Color4f=skia.Color4f(0, 0, 0, .55), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 10))
     fq = font(TF_BOLD, 84)
     for s, y, col in (("WHAT ANIMAL IS IT?", 262, CREAM), ("GUESS BEFORE 4,096 PINS", 356, AMBER)):
         while fq.measureText(s) > 900: fq = font(TF_BOLD, fq.getSize() - 2)
     for s, y, col in (("WHAT ANIMAL IS IT?", 262, CREAM), ("GUESS BEFORE 4,096 PINS", 356, AMBER)):
         text(c, s, W / 2, y, fq, col)
+    c.save(); c.translate(W / 2, 495); c.scale(1 + .08 * pulse, 1 + .08 * pulse); c.translate(-W / 2, -495)
     text(c, f"{pins:,}", W / 2, 540, font(TF_BOLD, 150), CREAM, .96)
+    c.restore()
     text(c, "pins", W / 2, 592, font(TF_SB, 38), CREAM, .55)
     f = font(TF_SB, 42); s = "Comment the animal"
     text(c, s, W / 2 - 22, 1566, f, CREAM)
