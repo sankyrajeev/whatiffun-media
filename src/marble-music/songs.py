@@ -39,6 +39,8 @@ JINGLE_A = [(71, 2), (71, 2), (71, 4), (71, 2), (71, 2), (71, 4), (71, 2), (74, 
             (72, 2), (72, 2), (72, 3), (72, 1), (72, 2), (71, 2), (71, 2), (71, 1), (71, 1)]
 JINGLE_1 = JINGLE_A + [(71, 2), (69, 2), (69, 2), (71, 2), (69, 4), (74, 4)]
 JINGLE_2 = JINGLE_A + [(74, 2), (74, 2), (72, 2), (69, 2), (67, 8)]
+JINGLE_1S = [(m, 4 if (m, n) == (71, 8) else n) for m, n in JINGLE_1]
+JINGLE_2S = [(m, 4 if n == 8 else n) for m, n in JINGLE_2]
 NACHTMUSIK = [(67, 2), (None, 1), (62, 1), (67, 2), (None, 1), (62, 1), (67, 1), (62, 1), (67, 1), (71, 1), (74, 4),
               (72, 2), (None, 1), (69, 1), (72, 2), (None, 1), (69, 1), (72, 1), (69, 1), (66, 1), (69, 1), (62, 4)]
 
@@ -57,7 +59,11 @@ SONGS.update({
                       "sections": [(170, "glass", 0, TURKISH), (190, "wood", 0, TURKISH), (215, "saucer", 0, TURKISH),
                                    (220, "tube", 0, TURKISH)], "final": (57, "tube")},
     "jingle-bells": {"title": "Jingle Bells", "composer": "James Lord Pierpont (1857)",
-                     "sections": [(170, "tube", 0, JINGLE_1), (190, "glass", 0, JINGLE_2), (215, "saucer", 0, JINGLE_1)],
+                     # 2026-12-14: open straight on the chorus hook ("Jingle bells, jingle bells, jingle all the way"),
+                     # then the full chorus twice, faster each time; ~24 s (was ~31 s).
+                     # held "way"/"sleigh" shortened to a half note so the marble never falls alone for >1 s
+                     "sections": [(175, "tube", 0, JINGLE_A[:10] + [(71, 4)]), (195, "wood", 0, JINGLE_1S),
+                                  (220, "saucer", 0, JINGLE_2S)],
                      "final": (55, "tube")},
     "eine-kleine-nachtmusik": {"title": "Eine kleine Nachtmusik", "composer": "Wolfgang Amadeus Mozart (1787)",
                                "sections": [(130, "wood", 0, NACHTMUSIK), (150, "tube", 0, NACHTMUSIK), (175, "glass", 12, NACHTMUSIK),

@@ -43,7 +43,8 @@ TS = np.arange(NF) / FPS
 BXY = np.array([ball_at(t) for t in TS])
 # camera: keep the marble a little above centre, smoothed both ways so it glides (and anticipates the drops)
 last_y = HITS[-1]["y"]
-target = AY * np.minimum(BXY[:, 1], last_y + 260) + BY - 0.52 * H
+# 2026-12-14: marble at 0.40 H (was 0.52) so more of the coming chimes are in view below it (reviews: "sparse")
+target = AY * np.minimum(BXY[:, 1], last_y + 260) + BY - 0.40 * H
 sig = 0.32 * FPS; kx = np.arange(-int(3 * sig), int(3 * sig) + 1); kern = np.exp(-0.5 * (kx / sig) ** 2); kern /= kern.sum()
 pad_t = np.concatenate([np.full(len(kx), target[0]), target, np.full(len(kx), target[-1])])
 CAM = np.convolve(pad_t, kern, mode="same")[len(kx):-len(kx)]
@@ -130,7 +131,12 @@ def frame(fi):
                 c.drawCircle(cx, cy, 18 + 70 * ss(u), skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=3,
                              Color4f=skia.Color4f(1, .85, .55, .5 * (1 - u))))
         overlay(c, t)
+        # 2026-12-14: seamless loop — the last XF s dissolve into frame 1, so a replay flows straight on
+        if F0 is not None and t > T_END - XF:
+            p = skia.Paint(); p.setAlphaf(min(1.0, (t - (T_END - XF)) / XF)); c.drawImage(F0, 0, 0, SAMP, p)
     return surf
+XF = 0.5
+F0 = None
 
 # ---------------- sound ----------------
 def mtof(m): return 440.0 * 2 ** ((m - 69) / 12)
@@ -172,6 +178,7 @@ def soundtrack(path):
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
 
 if __name__ == "__main__":
+    F0 = frame(0).makeImageSnapshot()
     if len(sys.argv) > 2 and sys.argv[2] == "stills":
         os.makedirs(os.path.join(HERE, "stills"), exist_ok=True)
         for tt in [float(x) for x in sys.argv[3].split(",")]:
