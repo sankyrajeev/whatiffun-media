@@ -47,6 +47,8 @@ in 30 days, sections switch instrument family and speed up so it escalates, 22�
 
 **✅ CHECK BEFORE ASKING (owner, 2026-12-14: "You did a terrible job. Sorry. You should do a check before asking me").** Never send the owner a sample, draft or new format for approval until it has PASSED the QUALITY GATE (rule 4) against our best hit. If it fails, fix it and re-check yourself (cheap previews first: 2D tests, stills, a low-res cut) before any long render. Only bring him work that passed, or a clear reason why it can't. (The 3D pin-board sample scored 4 vs 7 and was sent anyway; that is what this rule stops.)
 
+**❌ GUESS-THE-PICTURE pin board (2026-12-14/15, `src/2026-12-14-pin-reveal/`, never posted).** Real 3D (Blender) 64×64 pin board, coloured pin caps, a picture sharpening 9 → 4,096 blocks, ripple payoff. Six blind gate rounds vs No. 118 cats: best 6 vs 7–8 (peacock: colours give it away by ~256 blocks), owl 5 vs 7 (nothing to guess until 576, then obvious). Reviewers keep preferring the SPOT IT hunt: a reveal you only watch gives no reason to stay once guessed. Don't retry without a new mechanic that makes the viewer hunt.
+
 **🚨 PUSH CHECK (2026-12-09).** From 12-07 15:00 to 12-09 every run made its video but `git push` failed (Claude lost
 GitHub write access), so nothing posted for ~2 days and nobody knew. Every run: if any `git push` fails with 403 /
 "doesn't have GitHub access", STOP and immediately SendUserMessage the owner: "Posting is blocked: Claude lost GitHub
