@@ -45,6 +45,8 @@ in 30 days, sections switch instrument family and speed up so it escalates, 22�
 
 **❌ GUESS THE DRAWING sample rejected (owner, 2026-12-14: "I don't like, the image looks cheap").** A flat 2D Fourier-circles machine drawing a gold cat outline on black (`src/2026-12-14-guess-drawing/`, never posted; the review gate also scored it 5 vs 7). Thin glowing lines on our black background read as cheap, the same "looks flat" verdict as No. 13. Any progressive-reveal idea needs real 3D materials and lighting (the Blender pipeline in `src/marble-music/`) and the owner's OK before it is used.
 
+**✅ CHECK BEFORE ASKING (owner, 2026-12-14: "You did a terrible job. Sorry. You should do a check before asking me").** Never send the owner a sample, draft or new format for approval until it has PASSED the QUALITY GATE (rule 4) against our best hit. If it fails, fix it and re-check yourself (cheap previews first: 2D tests, stills, a low-res cut) before any long render. Only bring him work that passed, or a clear reason why it can't. (The 3D pin-board sample scored 4 vs 7 and was sent anyway; that is what this rule stops.)
+
 **🚨 PUSH CHECK (2026-12-09).** From 12-07 15:00 to 12-09 every run made its video but `git push` failed (Claude lost
 GitHub write access), so nothing posted for ~2 days and nobody knew. Every run: if any `git push` fails with 403 /
 "doesn't have GitHub access", STOP and immediately SendUserMessage the owner: "Posting is blocked: Claude lost GitHub
