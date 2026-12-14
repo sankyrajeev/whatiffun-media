@@ -454,5 +454,9 @@
   "143": {
     "answer": "C11",
     "what": "the train that goes over the hill: every other train runs through the tunnel in its hill (some puff a big smoke cloud over the hilltop, some back out and go in again, some dash), while twice a loop the train in C11 climbs up and drives over the top of its hill instead"
+  },
+  "144": {
+    "answer": "E4",
+    "what": "the bus that skips its stop: every other bus brakes, stops at its red bus-stop sign and opens its doors (some stop only for a blink, some creep forward and stop again), while twice a loop the bus in E4 drives straight past its stop without slowing, doors shut"
   }
 }
