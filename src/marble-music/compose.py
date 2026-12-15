@@ -112,9 +112,25 @@ def frame(fi):
                 a = max(math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6), 0.28)
                 p = skia.Paint(); p.setAlphaf(min(1, a))
                 c.drawImage(img, sx, sy - top, SAMP, p)
+        r = BR * AX
+        # 2026-12-15: glowing comet trail (last 0.45 s of the path) so the marble's route reads even in a still
+        # (reviews 12-11 → 12-15: "marble alone on bare wood")
+        NT = int(0.45 * FPS)
+        pts = [to_px(*BXY[j]) for j in range(max(0, fi - NT), fi + 1)]
+        NL = 6                                   # nested tails: alpha and width build up towards the marble
+        for L in range(NL):
+            sub = pts[int(L * len(pts) / NL):]
+            if len(sub) < 2: continue
+            path = skia.Path(); path.moveTo(sub[0][0], sub[0][1] - top)
+            for (x, y) in sub[1:]: path.lineTo(x, y - top)
+            u = (L + 1) / NL
+            for wdt, al, blur in ((r * 1.5 * u + 4, 0.05, 10), (r * 0.5 * u + 2, 0.12, 0)):
+                pp = skia.Paint(AntiAlias=True, BlendMode=skia.BlendMode.kPlus, Style=skia.Paint.kStroke_Style, StrokeWidth=wdt,
+                                StrokeCap=skia.Paint.kButt_Cap, StrokeJoin=skia.Paint.kRound_Join, Color4f=skia.Color4f(1, .72, .35, al))
+                if blur: pp.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
+                c.drawPath(path, pp)
         # marble shadow on the wall, then the marble
         bx, by = to_px(BXY[fi][0], BXY[fi][1]); by -= top
-        r = BR * AX
         c.drawOval(skia.Rect(bx + 10 - r, by + 16 - r * 0.9, bx + 10 + r, by + 16 + r * 0.9),
                    skia.Paint(AntiAlias=True, Color4f=skia.Color4f(0, 0, 0, .5), MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 7)))
         k = int(round((SPIN[fi] % (2 * math.pi)) / (2 * math.pi) * 36)) % 36
