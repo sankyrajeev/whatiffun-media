@@ -82,3 +82,15 @@ def notes(song):
         m, fam = song["final"]; out.append((round(t, 4), m, fam, len(song["sections"])))
         t += 0.2
     return out, t
+
+# Offenbach, Galop infernal ("Can-Can") from Orphée aux enfers (1858; Offenbach d. 1880). 2/4, C major, 16-bar theme;
+# checked 2026-12-16 against a published letter-note tab (carvedculture.com "Offenbach Can Can kalimba tab").
+C5, D5, E5, F5, G5, A5, B5, C6 = 72, 74, 76, 77, 79, 81, 83, 84
+_DFED = [(D5, 1), (F5, 1), (E5, 1), (D5, 1)]
+CANCAN_1 = [(C5, 4)] + _DFED + [(G5, 2), (G5, 2), (G5, 1), (A5, 1), (E5, 1), (F5, 1), (D5, 2), (D5, 2)] + _DFED + \
+           [(C5, 1), (C6, 1), (B5, 1), (A5, 1), (G5, 1), (F5, 1), (E5, 1), (D5, 1)]
+CANCAN_2 = [(C5, 4)] + _DFED + [(G5, 2), (G5, 2), (G5, 1), (A5, 1), (E5, 1), (F5, 1), (D5, 2), (D5, 2)] + _DFED + \
+           [(C5, 1), (G5, 1), (D5, 1), (E5, 1), (C5, 4)]
+SONGS["can-can"] = {"title": "Can-Can (Galop infernal)", "composer": "Jacques Offenbach (1858)",
+                    "sections": [(150, "wood", 0, CANCAN_1), (170, "tube", -12, CANCAN_2), (190, "glass", 0, CANCAN_1),
+                                 (215, "saucer", 0, CANCAN_2)], "final": (48, "tube")}
