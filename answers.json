@@ -486,5 +486,9 @@
   "151": {
     "answer": "B8",
     "what": "the kangaroo that hops backwards: every other kangaroo bounds forwards across its strip, turns round and hops back (some turn and hop straight back the other way, some hop on the spot), while twice a loop the kangaroo in B8 keeps facing forwards and does one hop BACKWARDS, tail first — something real kangaroos can't do"
+  },
+  "152": {
+    "answer": "D10",
+    "what": "the chicken that crosses on red: every other chicken waits at the kerb while its road glows red (pecking, bobbing; a few step off the kerb and straight back) and walks across the zebra when it turns green (some dash across fast), while twice a loop the chicken in D10 dashes across while its light is still RED"
   }
 }
