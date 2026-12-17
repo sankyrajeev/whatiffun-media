@@ -502,5 +502,9 @@
   "155": {
     "answer": "E8",
     "what": "the crab that walks forwards: every other crab scuttles sideways (some turn a quarter and scuttle up or down, still sideways for them), while twice a loop the crab in E8 takes a step straight forwards, the way its eyes point"
+  },
+  "156": {
+    "answer": "B7",
+    "what": "the runner that false starts: every row is one heat of 6 that crouches in the blocks together and sprints when its row's starter flash fires (some flinch in the blocks, some react late), while twice a loop the runner in B7 leaves the blocks before its heat's flash, with the rest of its row still crouched"
   }
 }
