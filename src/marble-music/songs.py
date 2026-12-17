@@ -94,3 +94,14 @@ CANCAN_2 = [(C5, 4)] + _DFED + [(G5, 2), (G5, 2), (G5, 1), (A5, 1), (E5, 1), (F5
 SONGS["can-can"] = {"title": "Can-Can (Galop infernal)", "composer": "Jacques Offenbach (1858)",
                     "sections": [(150, "wood", 0, CANCAN_1), (170, "tube", -12, CANCAN_2), (190, "glass", 0, CANCAN_1),
                                  (215, "saucer", 0, CANCAN_2)], "final": (48, "tube")}
+
+# Joplin, The Entertainer (1902; Joplin d. 1917). The famous opening phrase (A strain), C major; checked 2026-12-17
+# against an etf2ly LilyPond engraving of the score (pickup d'16 dis'16 | e'16 c''8 e'16 c''8 e'16 c''16~ ... then the
+# top line c''' d''' dis''' e''' c''' d''' e'''~ c''' d'''8 c'''4). Units are 16ths; the two held Cs are shortened to
+# 4 units so the marble never falls alone for > 1 s.
+ENTERTAINER = [(62, 1), (63, 1), (64, 1), (72, 2), (64, 1), (72, 2), (64, 1), (72, 4),
+               (84, 1), (86, 1), (87, 1), (88, 1), (84, 1), (86, 1), (88, 2), (84, 1), (86, 2), (84, 4)]
+SONGS["entertainer"] = {"title": "The Entertainer", "composer": "Scott Joplin (1902)",
+                        "sections": [(140, "wood", 0, ENTERTAINER), (160, "tube", -12, ENTERTAINER),
+                                     (180, "glass", 0, ENTERTAINER), (200, "saucer", 0, ENTERTAINER),
+                                     (220, "tube", -12, ENTERTAINER)], "final": (48, "tube")}
