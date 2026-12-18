@@ -20,5 +20,8 @@ never their white wall, layout or text.
    struck pads light up, sparkle at each contact, marble shadow, "GUESS / THE SONG" header, "Comment the song" CTA,
    soundtrack synthesised from the same hit list (one note per hit), loudnorm −14 LUFS. (~3 min)
 
+Since 2026-12-18 `choreo.py` also adds `decor`: silent companion chimes that fill the wall (strip.py renders them; compose.py
+lights the ones above the start in frame 1 and makes the two nearest shimmer on every note).
+
 Answer loop: add `{"<No.>": {"answer": "<song title>", "what": "<composer, year>"}}` to answers.json; the caption
 must contain "Comment the song" so the reply bot treats it as a song reel and reveals the title 24 h later.

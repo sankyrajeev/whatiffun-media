@@ -105,3 +105,16 @@ SONGS["entertainer"] = {"title": "The Entertainer", "composer": "Scott Joplin (1
                         "sections": [(140, "wood", 0, ENTERTAINER), (160, "tube", -12, ENTERTAINER),
                                      (180, "glass", 0, ENTERTAINER), (200, "saucer", 0, ENTERTAINER),
                                      (220, "tube", -12, ENTERTAINER)], "final": (48, "tube")}
+
+# Leontovych, Shchedryk / "Carol of the Bells" (1916; Leontovych d. January 1921). 3/4, G minor, melody only (our own
+# arrangement, no lyrics); checked 2026-12-18 against two letter-note listings (noobnotes.net, synthesizernotes.com).
+BELL_O = [(70, 2), (69, 1), (70, 1), (67, 2)]                       # the four-note bell figure
+BELL_C = [(74, 2), (72, 1), (74, 1), (70, 2)]                       # the climb
+BELL_G = [(79, 2), (79, 1), (79, 1), (77, 1), (75, 1), (74, 2), (74, 1), (74, 1), (72, 1), (70, 1),
+          (72, 2), (72, 1), (72, 1), (74, 1), (72, 1), (67, 2), (67, 1), (67, 1), (67, 2)]
+BELL_R = [(62, 1), (64, 1), (66, 1), (67, 1), (69, 1), (70, 1), (72, 2), (74, 2), (72, 1), (70, 1)]   # the rising run
+SONGS["carol-of-the-bells"] = {"title": "Carol of the Bells (Shchedryk)", "composer": "Mykola Leontovych (1916)",
+                               "sections": [(170, "tube", 12, BELL_O * 4), (185, "glass", 0, BELL_C * 4),
+                                            (198, "saucer", 0, BELL_G + BELL_R * 2), (212, "wood", 0, BELL_O * 4),
+                                            (222, "tube", 12, BELL_G + BELL_O * 2)],
+                               "final": (43, "tube")}

@@ -62,7 +62,9 @@ def load_strip(state):
 IDLE = load_strip("idle"); LIT = load_strip("lit")
 # one lit sprite per pad: the lit wall around the pad, feathered so only the pad and its glow light up
 SPR = []
-for k, pd in enumerate(P["pads"]):
+WARM = skia.ColorFilters.Blend(skia.Color(255, 188, 96), skia.BlendMode.kModulate)
+DECOR = P.get("decor", [])
+for k, pd in enumerate(P["pads"] + DECOR):
     rad = pd["len"] / 2 + 46
     cxp, cyp = to_px(pd["x"], pd["y"])
     x0, x1 = int(cxp - rad * AX), int(cxp + rad * AX); y0, y1 = int(cyp - rad * AX), int(cyp + rad * AX)
@@ -75,6 +77,11 @@ for k, pd in enumerate(P["pads"]):
     m = np.clip(1.0 - np.maximum(np.abs(along) - pd["len"] / 2, 0) / 40.0, 0, 1) * np.clip(1.0 - np.maximum(np.abs(perp) - pd["half"] - 14, 0) / 40.0, 0, 1)
     crop[..., 3] = (m ** 1.5 * 255).astype(np.uint8)
     SPR.append((sk(crop), x0c, y0c))
+ECHO = [sorted((len(HITS) + j for j, d in enumerate(DECOR) if math.hypot(d["x"] - h["x"], d["y"] - h["y"]) < 330),
+               key=lambda k: math.hypot(DECOR[k - len(HITS)]["x"] - h["x"], DECOR[k - len(HITS)]["y"] - h["y"]))[:2] for h in HITS]
+ECHO_FIRST = {}
+for _h, _n in zip(HITS, ECHO):
+    for _k in _n: ECHO_FIRST.setdefault(_k, _h)
 BALL = [sk(np.asarray(Image.open(os.path.join(RD, f"ball_{k:02d}.png")).convert("RGBA"))) for k in range(36)]
 BALL_SPAN = 2.6 * BR * AX
 
@@ -87,6 +94,8 @@ def overlay(c, t):
         [(0, 0), (0, 470)], [skia.Color4f(0.02, 0.016, 0.012, 0.92), skia.Color4f(0.02, 0.016, 0.012, 0.0)])))
     c.drawRect(skia.Rect(0, 1380, W, H), skia.Paint(Shader=skia.GradientShader.MakeLinear(
         [(0, 1380), (0, H)], [skia.Color4f(0.02, 0.016, 0.012, 0.0), skia.Color4f(0.02, 0.016, 0.012, 0.95)])))
+    c.drawOval(skia.Rect(250, 1470, 830, 1665), skia.Paint(AntiAlias=True, Color4f=skia.Color4f(0.02, 0.016, 0.012, 0.8),
+               MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 45)))      # clear band behind the CTA
     def ctext(s, y, f, rgb, a=1.0):
         w = f.measureText(s); c.drawString(s, W / 2 - w / 2, y, f, skia.Paint(AntiAlias=True, Color4f=skia.Color4f(*rgb, a)))
     ctext("GUESS", 268, font(TF_XB, 96), CREAM)
@@ -103,13 +112,31 @@ def frame(fi):
     with surf as c:
         top = max(0, min(top, len(IDLE) - H))
         c.drawImage(sk(IDLE[top:top + H]), 0, 0)
+        for k, pd in enumerate(P["pads"] + DECOR):   # standing glow: glass is too dark on walnut; chimes above the start are lit
+            a = 0.62 if pd["y"] < HITS[0]["y"] - 40 else 0.34 if pd["fam"] == "glass" else 0
+            img, sx, sy = SPR[k]
+            if not a or sy + img.height() < top or sy > top + H: continue
+            p = skia.Paint(ColorFilter=WARM); p.setAlphaf(a); c.drawImage(img, sx, sy - top, SAMP, p)
+        # the side chimes answer the melody: each note makes its two nearest silent chimes shimmer, then keep an ember
+        for h, near in zip(HITS, ECHO):
+            dt = t - h["t"]
+            if dt < 0: break
+            for k in near:
+                img, sx, sy = SPR[k]
+                if sy + img.height() < top or sy > top + H: continue
+                a = 0.75 * math.exp(-dt / 0.3) if dt < 1.5 else 0
+                if ECHO_FIRST[k] is h: a = max(a, 0.22)
+                if a < 0.02: continue
+                p = skia.Paint(ColorFilter=WARM); p.setAlphaf(a); c.drawImage(img, sx, sy - top, SAMP, p)
         # lit pads (flash on strike, then a soft ember)
         for k, h in enumerate(HITS):
             dt = t - h["t"]
             if 0 <= dt:                    # struck pads flash, then keep a soft ember so the played path stays visible
                 img, sx, sy = SPR[k]
                 if sy + img.height() < top or sy > top + H: continue
-                a = max(math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6), 0.28)
+                p = skia.Paint(ColorFilter=WARM); p.setAlphaf(0.34); c.drawImage(img, sx, sy - top, SAMP, p)
+                a = math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6)
+                if a < 0.01: continue
                 p = skia.Paint(); p.setAlphaf(min(1, a))
                 c.drawImage(img, sx, sy - top, SAMP, p)
         r = BR * AX

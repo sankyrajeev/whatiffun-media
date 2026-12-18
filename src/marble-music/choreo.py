@@ -122,6 +122,25 @@ def plan(song_key, budget=60000):
                 t_end=t_end + 1.6, hits=hits_f,
                 pads=[dict(x=a, y=b, ang=c, fam=d, len=e, half=PAD_HALF[d]) for a, b, c, d, e in pads_f])
 
+def add_decor(P, seed=3, gap=34, spacing=150):
+    """2026-12-18: silent companion chimes that fill the bare wall around the route (reviews 12-11 -> 12-17: "sparse,
+    ~80% empty walnut"). Same family as the notes beside them; never near the flight path or a struck pad."""
+    rng = random.Random(seed); hs = P["hits"]
+    path = np.array([ball_at(P, t) for t in np.arange(-0.5, hs[-1]["t"] + 1.6, 1 / 240)])
+    pads = [(p["x"], p["y"], p["ang"], p["fam"], p["len"]) for p in P["pads"]]
+    y0, y1 = hs[0]["y"] - 760, hs[-1]["y"] + 950
+    decor = []
+    for _ in range(int((y1 - y0) * 4)):
+        x, y = rng.uniform(262, 818), rng.uniform(y0, y1)
+        fam = min(hs, key=lambda h: abs(h["y"] - y))["fam"]
+        pad = (x, y, rng.choice((-1, 1)) * rng.uniform(0.08, 0.42), fam, PAD_LEN[fam])
+        if any(math.hypot(o[0] - x, o[1] - y) < 128 for o in pads if abs(o[1] - y) < 130): continue
+        if any(math.hypot(o[0] - x, o[1] - y) < spacing for o in decor if abs(o[1] - y) < spacing): continue
+        near = path[np.abs(path[:, 1] - y) < 160]
+        if len(near) and _box_hits(near, pad, BALL_R + gap): continue
+        decor.append(pad)
+    return [dict(x=a, y=b, ang=c, fam=d, len=e, half=PAD_HALF[d]) for a, b, c, d, e in decor]
+
 def ball_at(P, t):
     """marble centre at time t (falls in before the first hit)."""
     hs = P["hits"]
@@ -137,7 +156,7 @@ def ball_at(P, t):
 
 if __name__ == "__main__":
     key = sys.argv[1] if len(sys.argv) > 1 else "mountain-king"
-    P = plan(key)
+    P = plan(key); P["decor"] = add_decor(P); print(len(P["decor"]), "silent chimes")
     os.makedirs("plan", exist_ok=True)
     json.dump(P, open(f"plan/{key}.json", "w"), indent=1)
     ys = [h["y"] for h in P["hits"]]
@@ -146,7 +165,7 @@ if __name__ == "__main__":
     from PIL import Image, ImageDraw
     H = int(ys[-1] + 900); im = Image.new("RGB", (1080, H), (20, 16, 13)); d = ImageDraw.Draw(im)
     col = {"tube": (230, 170, 90), "wood": (150, 90, 50), "glass": (250, 190, 80), "saucer": (200, 110, 70)}
-    for pd in P["pads"]:
+    for pd in P["pads"] + P["decor"]:
         ux, uy = math.cos(pd["ang"]), math.sin(pd["ang"]); L = pd["len"] / 2
         d.line([(pd["x"] - ux * L, pd["y"] - uy * L), (pd["x"] + ux * L, pd["y"] + uy * L)], fill=col[pd["fam"]], width=2 * pd["half"])
     pts = [ball_at(P, t) for t in np.arange(0, P["hits"][-1]["t"] + 0.5, 1 / 60)]

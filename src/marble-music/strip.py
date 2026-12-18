@@ -135,7 +135,7 @@ def add_pad(pd):
     # a short chrome pin into the wall
     bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=.035, depth=PAD_Z, location=(x, y, PAD_Z / 2))
     bpy.context.object.data.materials.append(chrome)
-for pd in pads: add_pad(pd)
+for pd in pads + P.get("decor", []): add_pad(pd)
 
 from bpy_extras.object_utils import world_to_camera_view
 bpy.ops.object.camera_add(rotation=(-TILT, 0, 0)); cam = bpy.context.object; sc.camera = cam
