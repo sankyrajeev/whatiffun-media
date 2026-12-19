@@ -118,3 +118,16 @@ SONGS["carol-of-the-bells"] = {"title": "Carol of the Bells (Shchedryk)", "compo
                                             (198, "saucer", 0, BELL_G + BELL_R * 2), (212, "wood", 0, BELL_O * 4),
                                             (222, "tube", 12, BELL_G + BELL_O * 2)],
                                "final": (43, "tube")}
+
+# "Deck the Halls" (Nos Galan), traditional Welsh winter carol tune, first printed 1794 (Edward Jones); author unknown,
+# melody only. 4/4, F major; one phrase = 32 eighths. Checked 2026-12-19 against a letter-note
+# tab (pianoletternotes.blogspot.com, all four lines) and the hymnary.org tune incipit (54321 23123 42321).
+DECK_A0 = [(72, 3), (70, 1), (69, 2), (67, 2), (65, 2), (67, 2), (69, 2), (65, 2)]
+DECK_A = DECK_A0 + [(67, 1), (69, 1), (70, 1), (67, 1), (69, 3), (67, 1), (65, 2), (64, 2), (65, 4)]
+DECK_B = [(67, 3), (69, 1), (70, 2), (67, 2), (69, 3), (70, 1), (72, 2), (67, 2),
+          (69, 1), (71, 1), (72, 2), (74, 1), (76, 1), (77, 2), (76, 2), (74, 2), (72, 4)]
+DECK_C = DECK_A0 + [(74, 1), (74, 1), (74, 1), (74, 1), (72, 3), (70, 1), (69, 2), (67, 2), (65, 4)]
+SONGS["deck-the-halls"] = {"title": "Deck the Halls", "composer": "Traditional Welsh carol, Nos Galan (1794)",
+                           "sections": [(165, "tube", 0, DECK_A), (185, "wood", 0, DECK_A), (202, "glass", 0, DECK_B),
+                                        (214, "saucer", 0, DECK_C), (226, "tube", 12, DECK_C)],
+                           "final": (41, "tube")}

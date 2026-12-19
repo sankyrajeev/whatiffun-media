@@ -27,6 +27,10 @@ def sk(arr):  # RGBA uint8 (straight alpha) -> skia image (premultiplied)
 
 # ---------------- motion ----------------
 HITS = P["hits"]
+# 2026-12-19: skip the silent pre-roll so the first chime is struck IN frame 1, trail already drawn (reviews: "no strike in frame 1")
+SHIFT = HITS[0]["t"]
+for _h in HITS: _h["t"] -= SHIFT
+P["t_end"] -= SHIFT
 def ball_at(t):
     if t <= HITS[0]["t"]:
         dt = HITS[0]["t"] - t; vin = np.array(HITS[0]["vin"])
@@ -135,7 +139,7 @@ def frame(fi):
                 img, sx, sy = SPR[k]
                 if sy + img.height() < top or sy > top + H: continue
                 p = skia.Paint(ColorFilter=WARM); p.setAlphaf(0.34); c.drawImage(img, sx, sy - top, SAMP, p)
-                a = math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.6)
+                a = math.exp(-dt / 0.2) * min(1, dt / 0.02 + 0.95)
                 if a < 0.01: continue
                 p = skia.Paint(); p.setAlphaf(min(1, a))
                 c.drawImage(img, sx, sy - top, SAMP, p)
@@ -143,7 +147,7 @@ def frame(fi):
         # 2026-12-15: glowing comet trail (last 0.45 s of the path) so the marble's route reads even in a still
         # (reviews 12-11 → 12-15: "marble alone on bare wood")
         NT = int(0.45 * FPS)
-        pts = [to_px(*BXY[j]) for j in range(max(0, fi - NT), fi + 1)]
+        pts = [to_px(*(BXY[j] if j >= 0 else ball_at(j / FPS))) for j in range(fi - NT, fi + 1)]
         NL = 6                                   # nested tails: alpha and width build up towards the marble
         for L in range(NL):
             sub = pts[int(L * len(pts) / NL):]
