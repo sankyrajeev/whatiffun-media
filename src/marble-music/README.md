@@ -23,5 +23,7 @@ never their white wall, layout or text.
 Since 2026-12-18 `choreo.py` also adds `decor`: silent companion chimes that fill the wall (strip.py renders them; compose.py
 lights the ones above the start in frame 1 and makes the two nearest shimmer on every note).
 
+Since 2026-12-20 the marble is bigger (`BALL_R` 31 in choreo.py) and compose.py washes the wall in a different light per section (`WASH`).
+
 Answer loop: add `{"<No.>": {"answer": "<song title>", "what": "<composer, year>"}}` to answers.json; the caption
 must contain "Comment the song" so the reply bot treats it as a song reel and reveals the title 24 h later.

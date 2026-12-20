@@ -96,6 +96,8 @@ def overlay(c, t):
     # soft dark bands so the text reads over the wall
     c.drawRect(skia.Rect(0, 0, W, 470), skia.Paint(Shader=skia.GradientShader.MakeLinear(
         [(0, 0), (0, 470)], [skia.Color4f(0.02, 0.016, 0.012, 0.92), skia.Color4f(0.02, 0.016, 0.012, 0.0)])))
+    c.drawRoundRect(skia.Rect(285, 180, 795, 385), 60, 60, skia.Paint(AntiAlias=True, Color4f=skia.Color4f(0.02, 0.016, 0.012, 0.85),
+               MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 30)))     # clear band behind the headline
     c.drawRect(skia.Rect(0, 1380, W, H), skia.Paint(Shader=skia.GradientShader.MakeLinear(
         [(0, 1380), (0, H)], [skia.Color4f(0.02, 0.016, 0.012, 0.0), skia.Color4f(0.02, 0.016, 0.012, 0.95)])))
     c.drawOval(skia.Rect(250, 1470, 830, 1665), skia.Paint(AntiAlias=True, Color4f=skia.Color4f(0.02, 0.016, 0.012, 0.8),
@@ -160,6 +162,16 @@ def frame(fi):
                                 StrokeCap=skia.Paint.kButt_Cap, StrokeJoin=skia.Paint.kRound_Join, Color4f=skia.Color4f(1, .72, .35, al))
                 if blur: pp.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur))
                 c.drawPath(path, pp)
+        # 2026-12-20: each section washes the wall in its own light (reviews 12-18/12-19: "stronger colour change per section")
+        cur = [h for h in HITS if h["t"] <= t]
+        if cur:
+            sec = cur[-1]["wash"]; t0 = next(h["t"] for h in HITS if h["wash"] == sec); u = ss((t - t0) / 0.35) if sec else 1.0
+            for s_, al in ((sec - 1, 1 - u), (sec, u)):
+                if s_ < 0 or al <= 0: continue
+                rgb = WASH[s_ % len(WASH)]
+                cxw, cyw = to_px(BXY[fi][0], BXY[fi][1])
+                c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(BlendMode=skia.BlendMode.kPlus, Shader=skia.GradientShader.MakeRadial(
+                    (cxw * 0.4 + W * 0.3, cyw - top), 1150, [skia.Color4f(*rgb, 0.30 * al), skia.Color4f(*rgb, 0.15 * al), skia.Color4f(*rgb, 0.04 * al)], [0, .45, 1])))
         # marble shadow on the wall, then the marble
         bx, by = to_px(BXY[fi][0], BXY[fi][1]); by -= top
         c.drawOval(skia.Rect(bx + 10 - r, by + 16 - r * 0.9, bx + 10 + r, by + 16 + r * 0.9),
@@ -183,6 +195,9 @@ def frame(fi):
             p = skia.Paint(); p.setAlphaf(min(1.0, (t - (T_END - XF)) / XF)); c.drawImage(F0, 0, 0, SAMP, p)
     return surf
 XF = 0.5
+# the first section changes light once on its own, at the first hit after ~2 s (review: "first colour change within 3 s")
+for _h in HITS: _h["wash"] = _h["sec"] + (1 if _h["sec"] or _h["t"] > 2.0 else 0)
+WASH = [(0.55, 0.30, 0.06), (0.42, 0.12, 0.48), (0.05, 0.42, 0.22), (0.10, 0.26, 0.62), (0.62, 0.10, 0.14), (0.55, 0.30, 0.06)]
 F0 = None
 
 # ---------------- sound ----------------

@@ -131,3 +131,18 @@ SONGS["deck-the-halls"] = {"title": "Deck the Halls", "composer": "Traditional W
                            "sections": [(165, "tube", 0, DECK_A), (185, "wood", 0, DECK_A), (202, "glass", 0, DECK_B),
                                         (214, "saucer", 0, DECK_C), (226, "tube", 12, DECK_C)],
                            "final": (41, "tube")}
+
+# Mason, "Joy to the World" (tune ANTIOCH, 1839; Lowell Mason d. 1872), melody only, D major, 2/4; pitches checked
+# 2026-12-20 against three letter-note listings (pianoletternotes, piano-keyboard-guide, carvedculture). Units are 16ths
+# (bpm counts eighths). Long held notes are shortened so the marble never falls alone for > 1 s.
+JOY_A = [(74, 4), (73, 3), (71, 1), (69, 5), (67, 2), (66, 4), (64, 4), (62, 5),
+         (69, 2), (71, 5), (71, 2), (73, 5), (73, 2), (74, 5)]                                # Joy to the world ... her King
+JOY_B = [(74, 2)] + [(74, 2), (73, 2), (71, 2), (69, 2), (69, 3), (67, 1), (66, 2), (74, 2)] + \
+        [(74, 2), (73, 2), (71, 2), (69, 2), (69, 3), (67, 1), (66, 2)]                       # Let ev'ry heart ... room
+JOY_C = [(66, 2), (66, 2), (66, 2), (66, 2), (66, 1), (67, 1), (69, 5), (67, 1), (66, 1),
+         (64, 2), (64, 2), (64, 2), (64, 1), (66, 1), (67, 5), (66, 1), (64, 1)]              # And heav'n and nature sing (x2)
+JOY_D = [(62, 2), (74, 4), (71, 2), (69, 3), (67, 1), (66, 2), (67, 2), (66, 4), (64, 4), (62, 4)]
+SONGS["joy-to-the-world"] = {"title": "Joy to the World", "composer": "Lowell Mason (1839)",
+                             "sections": [(185, "tube", 0, JOY_A), (203, "wood", 0, JOY_B), (216, "glass", 0, JOY_C),
+                                          (222, "saucer", 0, JOY_D), (232, "tube", 12, JOY_A[:8])],
+                             "final": (50, "tube")}
