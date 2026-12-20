@@ -41,7 +41,8 @@ every bounce plays one note of a public-domain melody; caption asks "Comment the
 exception to the ball ban (the owner asked for it). Engine + how-to: `src/marble-music/README.md`. 13:00, 15:00 and
 18:00 stay SPOT IT puzzles (the 12-06 review's "3 puzzles a day" is now in effect). Rules: only melodies whose
 composer died 100+ years ago (never film/game/pop tunes), our own synthesised performance, never the same song twice
-in 30 days, sections switch instrument family and speed up so it escalates, 22–30 s.
+in 30 days, sections switch instrument family and speed up so it escalates. Length from 2026-12-21: **12–14 s seamless loop**
+(was 22–30 s; see "Changes for the week of 2026-12-21").
 
 **❌ GUESS THE DRAWING sample rejected (owner, 2026-12-14: "I don't like, the image looks cheap").** A flat 2D Fourier-circles machine drawing a gold cat outline on black (`src/2026-12-14-guess-drawing/`, never posted; the review gate also scored it 5 vs 7). Thin glowing lines on our black background read as cheap, the same "looks flat" verdict as No. 13. Any progressive-reveal idea needs real 3D materials and lighting (the Blender pipeline in `src/marble-music/`) and the owner's OK before it is used.
 
@@ -122,7 +123,7 @@ differences (a touch shorter / heavier / slower) that nobody can verify, so nobo
    order-of-operations puzzle use 25–40%; go below 15% only with two or more traps stacked (e.g. order of operations
    + a hidden count change in the last line). The badge must be believable when people check the comments.
 
-**🔁 SAMENESS (weekly review 2026-12-06; updated 2026-12-13) — read "What the numbers say (2026-12-13)" before making a puzzle.** Same
+**🔁 SAMENESS (weekly review 2026-12-06; updated 2026-12-20) — read "What the numbers say (2026-12-20)" before making a puzzle.** Same
 rules as the 50k–290k week, but plays fell 7× (median 37k → 5k) and skip rose 38% → 45%, most likely because every puzzle now looks
 and reads like yesterday's (same palette, same three rule types on a fixed daily rota, "NEVER STOPS" six times).
 From 2026-12-07: no rule-type quota, rule types capped, NEVER STOPS rested, one accent colour per
@@ -310,46 +311,44 @@ HISTORY.md rows and make something with a different object, material and action 
    Ladders of one setting, gliding, tactile materials (glass, brass, walnut, jelly-like gloss), rich
    lighting. The 2D kit look (flat dots on black) is no longer acceptable for this slot.
 
-**What the numbers say (weekly review 2026-12-13, Nos. 115–137; full table in HISTORY.md "Metrics (week of 2026-12-06 → 12-13)"):**
-- **Puzzles recovered, but it's all-or-nothing.** Puzzles Nos. 115–135 got **271k** IG plays (Nos. 91–114: 136k).
-  Median is still 4.2k because the week split in two: 6 hits of 12k–95k and 10 flops under 5k (5 under 2k).
-  Hits: **No. 118 cats (lands on its head) 95.4k**, 192% watched, 35.2% skip, 47 comments; No. 128 cars (runs the red
-  light) 49.3k, 251% watched; No. 130 rubber ducks (sinks) 36.2k; No. 127 frogs (jumps backwards) 29.4k; No. 115 prize
-  wheels 14.4k; No. 126 rockets (lands upside down) 13.5k, **42 comments**; No. 120 lighthouses 12.3k.
-- **Worst:** No. 124 buckets 0.7k, No. 123 cable cars 0.7k, No. 135 curtains 0.9k, No. 131 diggers 1.1k, No. 117
-  cranes 1.9k, No. 119 balloons 2.2k, No. 134 penguins 2.4k, No. 132 fireworks 2.7k.
-- **The skip rule held again:** every puzzle with skip ≤ 38.3% did ≥ 12k; every one with skip ≥ 45% did ≤ 4.9k.
-- **What the hits share: a CHARACTER or a VEHICLE doing one thing everybody knows** — a cat landing on its feet, cars
-  stopping at a red light, ducks floating, frogs leaping forwards, rockets landing upright. The rule break is then
-  "obvious once seen" with no explaining. The "big STRUCTURES" push from last week mostly flopped (cable cars 0.7k,
-  lift bridges 3.4k, cranes 1.9k, diggers 1.1k; lighthouses 12.3k was the exception). Fiddly or abstract families
-  (buckets, curtains, fireworks) flopped too.
-- **Rule types:** lands wrong ×2 (95k, 13.5k), moves while all are still ×1 (49k), up vs down ×1 (36k), wrong way ×3
-  (median 14k) won. **Twice ×3 median 2.7k** (4.9k, 2.7k, 0.7k) and **breaks physics ×2** (2.2k, 2.4k) were weak;
-  over the top 0.7k, drops it 1.9k, dumps on itself 1.1k, opens the wrong way 0.9k.
-- **MARBLE MUSIC (10:00, owner's format) sits at the test-pool ceiling:** Nos. 121/125/129/133 = 1,454–1,554 plays
-  each, only **23–29% watched (about 6.5 s of 25 s)**, 46–51% skip, 1–3 comments, 0 shares. Viewers leave before the
-  tune is recognisable. Bright spots: on YouTube they get the most likes and 4 of the 7 new subs, and No. 137 (Turkish
-  March) opened with 28% skip in its first hour. One week isn't enough to drop the owner's format — fix it (change 2).
-- **Slots:** puzzles at 18:00 median 26k, 13:00 8.6k, 15:00 **1.1k** (worst). It moves every week; the idea decides.
-- **Followers 2,164 → 2,269 (+105**, vs +303 the week before; 0 on 12-11). Daily reach 69k → 22k by 12-11. ~6 slots
-  were lost 12-07 15:00 → 12-09 to the GitHub push failure. One puzzle (No. 136 boats) was held by the gate.
-- **YouTube is flat:** ~1k per Short (best this window No. 109 tops 3.0k); subs 46 → 53. Keep cross-posting.
-- Title score still predicts nothing (every title scored 98–99; they ranged 0.7k–95k).
-**Changes for the week of 2026-12-14:**
-1. **Puzzle families: characters and vehicles first.** At least 2 of each day's 3 puzzles star an ANIMAL/CHARACTER or a
-   VEHICLE doing one action everyone already knows the right way: e.g. dogs fetching, owls turning heads, sheep
-   jumping a fence, chickens laying, kangaroos hopping, seals balancing, bees landing on flowers, penguins diving (not
-   the No. 134 slide), trains at a level crossing, buses at stops, planes landing, boats docking, bikes at a crossing,
-   lifts of a car wash, pedestrians crossing on green. The 14-day no-repeat rule stays. Avoid: construction machines,
-   cable cars, buckets, curtains, fireworks, and anything that needs the headline to explain the rule.
-2. **Fix MARBLE MUSIC's first 5 seconds** (`src/marble-music/`): start on the melody's most famous phrase on the first
-   bounce (no intro bars), keep it 18–22 s, and make the end flow back into the start (seamless loop like the puzzles)
-   so watch % can pass 100%. Pick only melodies most people can hum (keep the 30-day no-repeat rule). If the format
-   still sits at ≤ 2k with < 40% watched at the next review, recommend the owner swap 10:00 back to a puzzle or cut to 3/day.
-3. **Rule types next week:** favour lands wrong, wrong way, moves while the others are still, up vs down (each ≤ 3 a
-   week, three different types a day). **TWICE is rested** (3 weak runs) alongside NEVER STOPS. BREAKS PHYSICS at
-   most twice a week. Keep last week's one-accent-colour-per-puzzle rule and the headline line-2 rule.
+**What the numbers say (weekly review 2026-12-20, Nos. 137–165; full table in HISTORY.md "Metrics (week of 2026-12-13 → 12-20)"):**
+- **A few big hits, many duds.** 20 puzzles got **344k** IG plays (271k from 16 the week before), but the median is 3.4k and one reel is 41%
+  of it: **No. 140 goldfish (swims backwards) 141k**, 218% watched, 36% skip, 636 likes. Then No. 142 planes (lands on its roof) 57k, No. 162
+  snowmen (loses his head) 35k, No. 163 ice-cream vans (grows legs) 31k, No. 155 crabs (walks forwards) 18k, No. 138 moles 15k, No. 158 owls 15k.
+- **Worst:** No. 164 giraffes 0.6k (under a day old), No. 150 dogs 0.6k, No. 148 sleds 0.6k, No. 160 Santas 0.7k, No. 151 kangaroos 1.0k, No. 139 sheep 1.2k.
+- **The first-3-second skip still separates them:** ≤ 38% → all ≥ 15k; ≥ 44% → all ≤ 7k. Characters and vehicles alone are NOT enough any more:
+  the duds were animals and vehicles too.
+- **What the hits' frame 1 has in common (seen side by side, a pattern in 16 reels, not proof):** one object per cell that is big, in ONE bold
+  colour, and stands clear of a plain background (orange fish in a dark bowl, red crab on sand, white snowman on purple). In most duds the scenery is
+  as loud as the object (a house per Santa, a fence per dog, a sunset strip per kangaroo, a tunnel and hill per train) or the object is tiny
+  (sleds, kangaroos, trains). Exceptions: planes are thin and still won; giraffes are big and have started badly.
+- **Rule types:** wrong way (141k, 18k, 2.8k, 1.0k), upside down (57k, 15k, 0.6k, 0.6k) and the new silly BODY GAGS (head comes off 35k, grows legs
+  31k, head spins round 15k, out of its shell 2.2k, neck stretches 0.6k) can hit. **Up vs down ×4 never passed 4.6k**; wrong exit 0.7k.
+- **The review gate doesn't predict plays:** two 7.5-vs-7 passes got 0.7k and 0.6k. It catches ugly or broken reels, not boring openings.
+- **MARBLE MUSIC has now lost two weeks running:** every post with a day or more on Instagram (Nos. 121–161) sits at 1.45–1.6k plays, 23–29% watched,
+  46–56% skip. Last week's fix was only half done: reels stayed 24–26 s, not 18–22 s. Viewers leave after 6–7.5 s. No. 137's "28% skip" bright spot
+  was a first-hour reading that settled at 51.5%: never judge a reel under 24 h old.
+- **Slots:** 13:00 median 14.7k, 15:00 3.1k, 18:00 2.1k (but the 141k hit was 18:00). The best slot moves every week; no change.
+- **Followers 2,269 → 2,334 (+65**, vs +105). YouTube ~1–1.6k per Short, subs 53 → 67. Title wording still shows no link to plays.
+- **Silent half-posts:** No. 141 never reached Instagram; Nos. 158 and 162 never reached YouTube (upload quota error). See Pipeline step 0.
+**Changes for the week of 2026-12-21:**
+1. **OPENING-FRAME TEST before building a puzzle.** Draw frame 1 of TWO different ideas (stills only, cheap). Show a fresh reviewer both plus
+   No. 140 goldfish and No. 160 Santas, shuffled, unlabelled, each ~360 px wide: "which would you stop for? Rank all four." Build the better new idea only if it
+   ranks above the Santas and level with or next to the goldfish; otherwise redraw once, then build the better one. Frame 1 must have: one object per cell filling
+   ≥ 70% of the cell's width or height, one bold object colour, a plain background in a clearly different tone, NO scenery prop per cell unless the rule needs it.
+   The usual QUALITY GATE and find test still follow.
+2. **Rule types:** favour wrong way, upside down and BODY GAGS (a part comes off, turns right round, sprouts something silly), each ≤ 3 a week, and
+   never two body gags on the same day. **UP VS DOWN is rested**, with TWICE and NEVER STOPS. BREAKS PHYSICS at most twice a week. Keep one accent colour per
+   puzzle, the 14-day no-repeat family rule, and the line-2 rule. No Christmas objects after 12-25.
+3. **MARBLE MUSIC, last try: a 12–14 s seamless loop.** One famous phrase only (the bit everyone hums), one or two instrument sections, hook on the first
+   bounce, last bounce landing back on the first frame. This overrides every longer length in this file and in the slot task. Run it all week. My recommendation
+   to the owner (2026-12-20) is to give 10:00 back to a puzzle; it is his format, so it stays until he says so. If the 12–14 s version is also ≤ 2k at the
+   12-27 review, that review recommends the swap again with the numbers.
+
+**Previous review (2026-12-13, Nos. 115–137), kept for context:** puzzles recovered to 271k plays, median 4.2k. Hits: No. 118 cats (lands on its head)
+95k, No. 128 cars (runs the red light) 50k, No. 130 rubber ducks (sinks) 36k, No. 127 frogs (jumps backwards) 29k. Flops: cable cars, buckets, curtains,
+diggers, cranes, fireworks. Still in force: at least 2 of the day's 3 puzzles star an ANIMAL/CHARACTER or a VEHICLE doing one action everyone knows the
+right way; avoid construction machines, cable cars, buckets, curtains, fireworks, and anything the headline has to explain.
 
 **Previous review (2026-12-06, Nos. 87–114), kept for context:** a big drop with the same rules (median 37.4k → 5.3k,
 skip 38% → 45%), most likely from sameness: same palette, same frame, NEVER STOPS six times (median 2.1k), a fixed daily
@@ -516,6 +515,9 @@ that doesn't spoil the ending; strip hashtags from it. Log the score in HISTORY.
 0. `git pull` first (the other slot may have pushed). Check Metricool (`getScheduledPosts`, blogId 7560268,
    timezone Asia/Calcutta) — if a NON-DRAFT post is already scheduled within 45 minutes of your slot today, do
    nothing and finish (the owner may have queued one by hand).
+   In the same call look at the last 24 h: if one of OUR non-draft posts shows `ERROR` on one network (Instagram "media container not created",
+   YouTube "quota exceeded") and no later re-post exists, schedule the same media + caption again to THAT network only, at least 45 minutes
+   away from any other post. If it fails a second time, tell the owner. (Nos. 141, 158 and 162 were lost this way.)
 1. Pick a new rule (not in HISTORY.md). Build the sim (pymunk / numpy, seeded, deterministic). Tune it
    headless until the arc lands: count timeline, when it peaks, when it settles, 20–25 s of action.
 2. Render with skia-python via `kit.py` (`pip install --break-system-packages skia-python pymunk scipy`).

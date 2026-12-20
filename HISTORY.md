@@ -371,3 +371,52 @@ Slots (puzzles): 18:00 median 26k · 13:00 8.6k · 10:00 (2) 8.3k · 15:00 1.1k.
 Marble music (4 at ≥ 1 day): 1.45–1.55k each (never broke the ~1.7k pool), 23–29% watched (~6.5 s of 25 s), 46–51% skip; on YouTube
 ~1.1k each with ~60% AVP, the most likes per Short and 4 of the window's 7 new subs.
 Title scores: all 98–99 (vidIQ); no relation to plays.
+
+## Metrics (week of 2026-12-13 → 12-20, pulled 2026-12-20 ~10:50 IST via vidIQ + Metricool; lifetime totals)
+IG followers **2,334** (2,269 on 12-13; +65). YouTube subs **67** (53). IG account (12-13 → 12-20): 592k views, 257k reach,
+409 comments, 230 shares. Daily reach 59k (12-13) → 22k (12-16) → 47k (12-19).
+Posting gaps: No. 141 never reached Instagram ("Media container not created"); Nos. 150, 158 and 162 (all 13:00) hit YouTube's
+daily upload quota in Metricool — No. 150 was re-posted to YouTube at 14:15, Nos. 158 and 162 were not. No. 156 runners HELD (draft).
+
+| No. | Object — rule | Slot IST | Badge | IG plays | W% | Skip % | Likes | Comm. | Shares | Saves | YT views |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 137 | MARBLE MUSIC — Turkish March | 10:00 | – | 1,575 | 29 | 51.5 | 15 | 2 | 1 | 0 | 1,087 |
+| 138 | moles — pops up upside down | 13:00 | 3% | 15,053 | 174 | 37.5 | 41 | 11 | 2 | 6 | 1,550 |
+| 139 | sheep — goes under (up vs down) | 15:00 | 4% | 1,215 | 119 | 48.7 | 7 | 2 | 1 | 3 | 1,038 |
+| 140 | goldfish — swims backwards | 18:00 | 3% | **141,298** | 218 | 36.0 | 636 | 28 | 21 | 34 | 1,068 |
+| 141 | MARBLE MUSIC — Jingle Bells (Instagram publish FAILED) | 10:00 | – | not posted | – | – | – | – | – | – | 1,090 |
+| 142 | planes — lands on its roof | 13:00 | 7% | **57,453** | 214 | 34.7 | 169 | 21 | 17 | 28 | 1,018 |
+| 143 | trains — over the hill (up vs down) | 15:00 | 4% | 3,083 | 75 | 57.4 | 24 | 10 | 1 | 0 | 1,006 |
+| 144 | buses — skips its stop | 18:00 | 5% | 7,032 | 216 | 44.3 | 22 | 5 | 3 | 12 | 1,116 |
+| 145 | MARBLE MUSIC — Eine kleine Nachtmusik | 10:00 | – | 1,533 | 29 | 45.6 | 6 | 2 | 0 | 1 | 16 (stuck) |
+| 146 | dolphins — dives in tail first | 13:00 | 4% | 2,785 | 164 | 39.4 | 9 | 5 | 1 | 6 | 1,663 |
+| 147 | firefighters — slides up the pole | 15:00 | 4% | 4,590 | 150 | 46.8 | 8 | 5 | 2 | 1 | 1,023 |
+| 148 | sleds — lands upside down | 18:00 | 3% | 593 | 87 | 55.6 | 5 | 5 | 1 | 0 | 1,004 |
+| 149 | MARBLE MUSIC — Can-Can | 10:00 | – | 1,463 | 27 | 49.2 | 12 | 3 | 0 | 0 | 1,003 |
+| 150 | dogs — lands on its back | 13:00 | 5% | 587 | 96 | 54.6 | 4 | 4 | 0 | 1 | 1,143 |
+| 151 | kangaroos — hops backwards | 15:00 | 4% | 980 | 162 | 49.0 | 6 | 6 | 1 | 1 | 929 |
+| 152 | chickens — crosses on red | 18:00 | 4% | 3,384 | 123 | 47.9 | 8 | 7 | 1 | 5 | 1,094 |
+| 153 | MARBLE MUSIC — The Entertainer | 10:00 | – | 1,450 | 25 | 50.4 | 16 | 2 | 3 | 1 | 1,142 |
+| 154 | divers — falls upwards (up vs down) | 13:00 | 3% | 3,468 | 152 | 46.3 | 14 | 4 | 0 | 0 | 1,065 |
+| 155 | crabs — walks forwards | 15:00 | 5% | 18,421 | 169 | 36.3 | 69 | 18 | 4 | 10 | 1,032 |
+| 157 | MARBLE MUSIC — Carol of the Bells | 10:00 | – | 1,469 | 24 | 56.1 | 24 | 3 | 6 | 0 | 1,153 |
+| 158 | owls — head spins all the way round | 13:00 | 4% | 14,720 | 165 | 42.0 | 58 | 7 | 4 | 6 | not posted (quota error) |
+| 159 | turtles — jumps out of its shell | 15:00 | 5% | 2,179 | 125 | 44.3 | 8 | 6 | 1 | 1 | 1,196 |
+| 160 | santas — uses the door | 18:00 | 7% | 730 | 95 | 61.7 | 7 | 4 | 1 | 0 | 963 |
+| 161 | MARBLE MUSIC — Deck the Halls | 10:00 | – | 1,536 | 29 | 47.1 | 15 | 2 | 0 | 0 | 1,052 |
+| 162 | snowmen — loses his head | 13:00 | 4% | **34,911** | 174 | 40.0 | 133 | 16 | 4 | 9 | not posted (quota error) |
+| 163 | ice-cream vans — grows legs | 15:00 | 6% | **30,524** | 137 | 38.0 | 122 | 22 | 6 | 9 | 1 so far |
+| 164 | giraffes — neck stretches (< 1 day) | 18:00 | 5% | 555 | 77 | 59.6 | 4 | 1 | 1 | 0 | 6 so far |
+| 165 | MARBLE MUSIC — Joy to the World (< 1 h) | 10:00 | – | 1,279 | 12 | 2.8 | 8 | 2 | 0 | 0 | – |
+
+Refreshed (lifetime, 12-20): No. 113 1,241 · No. 114 1,494 · No. 115 14,552 · No. 116 4,970 · No. 117 1,940 · No. 118 95,545 · No. 119 2,298 · No. 120 12,378 · No. 121 1,562 · No. 122 3,502 · No. 123 774 · No. 124 755 · No. 125 1,603 · No. 126 13,805 · No. 127 29,860 · No. 128 51,622 · No. 129 1,509 · No. 130 37,209 · No. 131 1,265 · No. 132 2,880 · No. 133 1,538 · No. 134 3,794 · No. 135 1,138.
+
+Puzzles Nos. 138–164 (20 posted): total **344k** IG plays (Nos. 115–135: 271k from 16); median 3.4k (4.2k); 7 at 14k+, 11 under 3.5k.
+One reel (No. 140 goldfish) is 41% of the total.
+Skip: ≤ 38% → all ≥ 15k (Nos. 138, 140, 142, 155, 163); 39–42% → 2.8k / 14.7k / 34.9k (Nos. 146, 158, 162); ≥ 44% → all ≤ 7.0k (12 reels).
+Rule types: wrong way ×4 141k/18k/2.8k/1.0k · lands wrong / upside down ×4 57k/15k/0.6k/0.6k · body gag ×5 (head off 35k, grows legs 31k, full head
+spin 15k, out of its shell 2.2k, neck stretches 0.6k at < 1 day) · moves when it should stop ×2 7.0k/3.4k · up vs down ×4 4.6k/3.5k/3.1k/1.2k · wrong exit 0.7k.
+Slots (puzzles): 13:00 median 14.7k · 15:00 3.1k · 18:00 2.1k (with the 141k hit).
+Marble music (7 on Instagram at ≥ 1 day): 1.45–1.58k each, 24–29% watched (6–7.5 s of 24–26 s), 46–56% skip, 2–3 comments. YouTube ~1.0–1.15k each.
+Early skip is unreliable: No. 137 read 28.2% in its first hour and settled at 51.5%; No. 165 reads 2.8% now. Never judge under 24 h.
+Gate score vs plays: Nos. 160 (7.5 vs 7) and 164 (7.5 vs 7) got 0.7k / 0.6k; No. 146 (6 vs 7) 2.8k; No. 155 (6 vs 7) 18k. It does not predict plays.
