@@ -25,5 +25,10 @@ lights the ones above the start in frame 1 and makes the two nearest shimmer on 
 
 Since 2026-12-20 the marble is bigger (`BALL_R` 31 in choreo.py) and compose.py washes the wall in a different light per section (`WASH`).
 
+Since 2026-12-21, 12–14 s SEAMLESS LOOPS: give the song `"loop": True` and no `final` in songs.py. choreo.py then closes the path (last hop lands on
+the first pad one wall-length lower; `SEEDS=90` ≈ 2.5 min, keeps the widest route), strip.py renders one wall period + overlap (~12 min), compose.py unrolls it,
+wraps the audio round and lights the wall by the clock (4 colours; only the wall is tinted, pads stay gold). `T` total ≈ 12.1 s for 96 sixteenths at 231–252 bpm.
+In the last section every note ripples out through the side chimes. Songs without `loop` render as before.
+
 Answer loop: add `{"<No.>": {"answer": "<song title>", "what": "<composer, year>"}}` to answers.json; the caption
 must contain "Comment the song" so the reply bot treats it as a song reel and reveals the title 24 h later.

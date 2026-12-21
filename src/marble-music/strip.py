@@ -76,7 +76,11 @@ if MODE == "ball":
 # ---------------- the wall ----------------
 pads = P["pads"]
 y_lo = min(p["y"] for p in pads) - 1200; y_hi = max(p["y"] for p in pads) + 2400
-wall_h = (y_hi - y_lo) * S
+PAD_ALL = pads + P.get("decor", [])
+if P.get("loop"):        # one wall period + a little overlap (compose.py blends the wood grain across the seam)
+    D = P["period_y"]; y_lo = P["hits"][0]["y"] - 300; y_hi = y_lo + D + 520
+    PAD_ALL = [dict(p, y=p["y"] + k * D) for p in PAD_ALL for k in (-1, 0, 1) if y_lo - 400 < p["y"] + k * D < y_hi + 400 + 1200]
+wall_h = (y_hi - y_lo) * S + (30 if P.get("loop") else 0)
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0, -(y_lo + y_hi) / 2 * S, 0))
 wall = bpy.context.object; wall.scale = (14, wall_h, 1)
 wm, wb = principled("wall", (0.020, 0.016, 0.013), rough=.42, coat=.25)
@@ -135,7 +139,7 @@ def add_pad(pd):
     # a short chrome pin into the wall
     bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=.035, depth=PAD_Z, location=(x, y, PAD_Z / 2))
     bpy.context.object.data.materials.append(chrome)
-for pd in pads + P.get("decor", []): add_pad(pd)
+for pd in PAD_ALL: add_pad(pd)
 
 from bpy_extras.object_utils import world_to_camera_view
 bpy.ops.object.camera_add(rotation=(-TILT, 0, 0)); cam = bpy.context.object; sc.camera = cam

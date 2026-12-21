@@ -146,3 +146,15 @@ SONGS["joy-to-the-world"] = {"title": "Joy to the World", "composer": "Lowell Ma
                              "sections": [(185, "tube", 0, JOY_A), (203, "wood", 0, JOY_B), (216, "glass", 0, JOY_C),
                                           (222, "saucer", 0, JOY_D), (232, "tube", 12, JOY_A[:8])],
                              "final": (50, "tube")}
+
+# Rossini, William Tell overture, finale galop (1829; Rossini d. 1868). E major, 2/4; units are 16ths (bpm counts 8ths,
+# so bpm = 30 / unit-seconds). Two 4-bar phrases of exactly 32 units each; pitches and lengths checked 2026-12-21 against the
+# column listing on pianoletternotes.blogspot.com ("William Tell Overture: Finale").
+# loop=True (12-14 s format, 2026-12-21): no final note; the last bounce flies straight into the first one, one wall-length lower.
+_GAL = [(71, 1), (71, 1), (71, 2)]
+_CLIMB = [(71, 1), (71, 1), (76, 2), (78, 2), (80, 2)]
+TELL_1 = _GAL * 2 + _CLIMB + _GAL + [(71, 1), (71, 1), (76, 2), (80, 1), (80, 1), (78, 2), (75, 2), (71, 2)]
+TELL_2 = _GAL * 2 + _CLIMB + [(76, 1), (80, 1), (83, 5), (81, 1), (80, 1), (78, 1), (76, 2), (80, 2), (76, 2)]
+assert sum(n for _, n in TELL_1) == sum(n for _, n in TELL_2) == 32
+SONGS["william-tell"] = {"title": "William Tell Overture (Finale)", "composer": "Gioachino Rossini (1829)", "loop": True,
+                         "sections": [(231, "tube", 0, TELL_1 + TELL_2), (252, "wood", 0, TELL_2)]}
