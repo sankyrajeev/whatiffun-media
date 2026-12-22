@@ -158,3 +158,14 @@ TELL_2 = _GAL * 2 + _CLIMB + [(76, 1), (80, 1), (83, 5), (81, 1), (80, 1), (78, 
 assert sum(n for _, n in TELL_1) == sum(n for _, n in TELL_2) == 32
 SONGS["william-tell"] = {"title": "William Tell Overture (Finale)", "composer": "Gioachino Rossini (1829)", "loop": True,
                          "sections": [(231, "tube", 0, TELL_1 + TELL_2), (252, "wood", 0, TELL_2)]}
+
+# Vivaldi, "Spring" (La primavera), The Four Seasons, RV 269, 1st movement ritornello (pub. 1725; Vivaldi d. 1741). E major, 4/4;
+# units are 16ths (bpm counts 8ths). Checked 2026-12-22 against the letter-note tab on pianoletternotes.blogspot.com ("Spring from the
+# Four Seasons by Vivaldi", written there in D: d | F F F e d a~ a g | F F F e d a~ a g | F g a g F e~ ...), transposed back to E.
+# Loop (12-14 s format): the phrase starts on the first G#; the E pick-up sits at the very end, so it leads straight back into frame 1.
+_SPR_BAR = [(80, 2), (80, 2), (80, 2), (78, 1), (76, 1), (83, 6), (83, 1), (81, 1)]   # G# G# G# F#E B~ BA
+_SPR_END = [(80, 2), (81, 1), (83, 1), (81, 2), (80, 2), (78, 6), (76, 2)]           # G# A B A G# F#~ (E pick-up)
+SPRING = _SPR_BAR * 2 + _SPR_END
+assert sum(n for _, n in SPRING) == 48
+SONGS["spring"] = {"title": "Spring (The Four Seasons)", "composer": "Antonio Vivaldi (1725)", "loop": True,
+                   "sections": [(231, "tube", 0, SPRING), (252, "glass", 0, SPRING)]}
