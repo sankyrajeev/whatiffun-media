@@ -1,0 +1,775 @@
+{
+ "text": " A Frenchman said he ate an entire aeroplane. His name was Michel Lottito. At 16 he broke a drinking glass and he ate the pieces. So he kept going. On stage he chewed through bicycles, shopping trolleys, seven television sets, even a coffin, handles and all. Then came the big one. A small Cessna plane, sawn into bite-sized chunks. He swallowed them like pills, with mineral oil and liters of water. It took him two years. Over his life, he said he ate about nine tons of metal. Guinness gave him a brass plaque. He ate that too. Doctors called it pica, a craving for things that aren't food. His weakness? Bananas and boiled eggs gave him a stomach ache. And the twist? Nobody could ever prove the plane. Fat checkers couldn't confirm a single bite. He died in 2007, aged 57. Please, don't try this at home. Subscribe for more weird facts.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "Frenchman",
+   "start": 0.18,
+   "end": 0.48
+  },
+  {
+   "word": "said",
+   "start": 0.48,
+   "end": 0.92
+  },
+  {
+   "word": "he",
+   "start": 0.92,
+   "end": 1.14
+  },
+  {
+   "word": "ate",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "word": "an",
+   "start": 1.4,
+   "end": 1.58
+  },
+  {
+   "word": "entire",
+   "start": 1.58,
+   "end": 2.14
+  },
+  {
+   "word": "aeroplane.",
+   "start": 2.14,
+   "end": 2.92
+  },
+  {
+   "word": "His",
+   "start": 3.42,
+   "end": 3.54
+  },
+  {
+   "word": "name",
+   "start": 3.54,
+   "end": 3.86
+  },
+  {
+   "word": "was",
+   "start": 3.86,
+   "end": 4.1
+  },
+  {
+   "word": "Michel",
+   "start": 4.1,
+   "end": 4.52
+  },
+  {
+   "word": "Lottito.",
+   "start": 4.52,
+   "end": 5.14
+  },
+  {
+   "word": "At",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "word": "16",
+   "start": 5.86,
+   "end": 6.38
+  },
+  {
+   "word": "he",
+   "start": 6.38,
+   "end": 6.8
+  },
+  {
+   "word": "broke",
+   "start": 6.8,
+   "end": 7.0
+  },
+  {
+   "word": "a",
+   "start": 7.0,
+   "end": 7.2
+  },
+  {
+   "word": "drinking",
+   "start": 7.2,
+   "end": 7.42
+  },
+  {
+   "word": "glass",
+   "start": 7.42,
+   "end": 7.82
+  },
+  {
+   "word": "and",
+   "start": 7.82,
+   "end": 8.22
+  },
+  {
+   "word": "he",
+   "start": 8.22,
+   "end": 8.34
+  },
+  {
+   "word": "ate",
+   "start": 8.34,
+   "end": 8.6
+  },
+  {
+   "word": "the",
+   "start": 8.6,
+   "end": 8.8
+  },
+  {
+   "word": "pieces.",
+   "start": 8.8,
+   "end": 9.14
+  },
+  {
+   "word": "So",
+   "start": 9.82,
+   "end": 10.12
+  },
+  {
+   "word": "he",
+   "start": 10.12,
+   "end": 10.38
+  },
+  {
+   "word": "kept",
+   "start": 10.38,
+   "end": 10.62
+  },
+  {
+   "word": "going.",
+   "start": 10.62,
+   "end": 11.08
+  },
+  {
+   "word": "On",
+   "start": 11.6,
+   "end": 11.8
+  },
+  {
+   "word": "stage",
+   "start": 11.8,
+   "end": 12.18
+  },
+  {
+   "word": "he",
+   "start": 12.18,
+   "end": 12.64
+  },
+  {
+   "word": "chewed",
+   "start": 12.64,
+   "end": 12.94
+  },
+  {
+   "word": "through",
+   "start": 12.94,
+   "end": 13.18
+  },
+  {
+   "word": "bicycles,",
+   "start": 13.18,
+   "end": 13.8
+  },
+  {
+   "word": "shopping",
+   "start": 14.26,
+   "end": 14.5
+  },
+  {
+   "word": "trolleys,",
+   "start": 14.5,
+   "end": 14.9
+  },
+  {
+   "word": "seven",
+   "start": 15.34,
+   "end": 15.54
+  },
+  {
+   "word": "television",
+   "start": 15.54,
+   "end": 16.0
+  },
+  {
+   "word": "sets,",
+   "start": 16.0,
+   "end": 16.52
+  },
+  {
+   "word": "even",
+   "start": 16.94,
+   "end": 17.18
+  },
+  {
+   "word": "a",
+   "start": 17.18,
+   "end": 17.36
+  },
+  {
+   "word": "coffin,",
+   "start": 17.36,
+   "end": 17.74
+  },
+  {
+   "word": "handles",
+   "start": 18.06,
+   "end": 18.46
+  },
+  {
+   "word": "and",
+   "start": 18.46,
+   "end": 18.68
+  },
+  {
+   "word": "all.",
+   "start": 18.68,
+   "end": 19.0
+  },
+  {
+   "word": "Then",
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "word": "came",
+   "start": 19.9,
+   "end": 20.18
+  },
+  {
+   "word": "the",
+   "start": 20.18,
+   "end": 20.42
+  },
+  {
+   "word": "big",
+   "start": 20.42,
+   "end": 20.6
+  },
+  {
+   "word": "one.",
+   "start": 20.6,
+   "end": 20.94
+  },
+  {
+   "word": "A",
+   "start": 21.22,
+   "end": 21.48
+  },
+  {
+   "word": "small",
+   "start": 21.48,
+   "end": 21.86
+  },
+  {
+   "word": "Cessna",
+   "start": 21.86,
+   "end": 22.34
+  },
+  {
+   "word": "plane,",
+   "start": 22.34,
+   "end": 22.76
+  },
+  {
+   "word": "sawn",
+   "start": 22.98,
+   "end": 23.44
+  },
+  {
+   "word": "into",
+   "start": 23.44,
+   "end": 23.7
+  },
+  {
+   "word": "bite",
+   "start": 23.7,
+   "end": 24.02
+  },
+  {
+   "word": "-sized",
+   "start": 24.02,
+   "end": 24.32
+  },
+  {
+   "word": "chunks.",
+   "start": 24.32,
+   "end": 24.78
+  },
+  {
+   "word": "He",
+   "start": 25.38,
+   "end": 25.62
+  },
+  {
+   "word": "swallowed",
+   "start": 25.62,
+   "end": 25.92
+  },
+  {
+   "word": "them",
+   "start": 25.92,
+   "end": 26.2
+  },
+  {
+   "word": "like",
+   "start": 26.2,
+   "end": 26.42
+  },
+  {
+   "word": "pills,",
+   "start": 26.42,
+   "end": 26.84
+  },
+  {
+   "word": "with",
+   "start": 27.18,
+   "end": 27.34
+  },
+  {
+   "word": "mineral",
+   "start": 27.34,
+   "end": 27.68
+  },
+  {
+   "word": "oil",
+   "start": 27.68,
+   "end": 28.02
+  },
+  {
+   "word": "and",
+   "start": 28.02,
+   "end": 28.36
+  },
+  {
+   "word": "liters",
+   "start": 28.36,
+   "end": 28.78
+  },
+  {
+   "word": "of",
+   "start": 28.78,
+   "end": 28.94
+  },
+  {
+   "word": "water.",
+   "start": 28.94,
+   "end": 29.26
+  },
+  {
+   "word": "It",
+   "start": 29.26,
+   "end": 29.96
+  },
+  {
+   "word": "took",
+   "start": 29.96,
+   "end": 30.18
+  },
+  {
+   "word": "him",
+   "start": 30.18,
+   "end": 30.38
+  },
+  {
+   "word": "two",
+   "start": 30.38,
+   "end": 30.7
+  },
+  {
+   "word": "years.",
+   "start": 30.7,
+   "end": 31.22
+  },
+  {
+   "word": "Over",
+   "start": 31.96,
+   "end": 32.1
+  },
+  {
+   "word": "his",
+   "start": 32.1,
+   "end": 32.32
+  },
+  {
+   "word": "life,",
+   "start": 32.32,
+   "end": 32.62
+  },
+  {
+   "word": "he",
+   "start": 32.94,
+   "end": 32.98
+  },
+  {
+   "word": "said",
+   "start": 32.98,
+   "end": 33.18
+  },
+  {
+   "word": "he",
+   "start": 33.18,
+   "end": 33.36
+  },
+  {
+   "word": "ate",
+   "start": 33.36,
+   "end": 33.6
+  },
+  {
+   "word": "about",
+   "start": 33.6,
+   "end": 33.84
+  },
+  {
+   "word": "nine",
+   "start": 33.84,
+   "end": 34.26
+  },
+  {
+   "word": "tons",
+   "start": 34.26,
+   "end": 34.64
+  },
+  {
+   "word": "of",
+   "start": 34.64,
+   "end": 34.94
+  },
+  {
+   "word": "metal.",
+   "start": 34.94,
+   "end": 35.32
+  },
+  {
+   "word": "Guinness",
+   "start": 36.04,
+   "end": 36.2
+  },
+  {
+   "word": "gave",
+   "start": 36.2,
+   "end": 36.48
+  },
+  {
+   "word": "him",
+   "start": 36.48,
+   "end": 36.66
+  },
+  {
+   "word": "a",
+   "start": 36.66,
+   "end": 36.8
+  },
+  {
+   "word": "brass",
+   "start": 36.8,
+   "end": 37.06
+  },
+  {
+   "word": "plaque.",
+   "start": 37.06,
+   "end": 37.44
+  },
+  {
+   "word": "He",
+   "start": 37.96,
+   "end": 38.06
+  },
+  {
+   "word": "ate",
+   "start": 38.06,
+   "end": 38.24
+  },
+  {
+   "word": "that",
+   "start": 38.24,
+   "end": 38.5
+  },
+  {
+   "word": "too.",
+   "start": 38.5,
+   "end": 38.86
+  },
+  {
+   "word": "Doctors",
+   "start": 39.94,
+   "end": 39.94
+  },
+  {
+   "word": "called",
+   "start": 39.94,
+   "end": 40.24
+  },
+  {
+   "word": "it",
+   "start": 40.24,
+   "end": 40.46
+  },
+  {
+   "word": "pica,",
+   "start": 40.46,
+   "end": 40.8
+  },
+  {
+   "word": "a",
+   "start": 41.32,
+   "end": 41.46
+  },
+  {
+   "word": "craving",
+   "start": 41.46,
+   "end": 41.74
+  },
+  {
+   "word": "for",
+   "start": 41.74,
+   "end": 42.06
+  },
+  {
+   "word": "things",
+   "start": 42.06,
+   "end": 42.3
+  },
+  {
+   "word": "that",
+   "start": 42.3,
+   "end": 42.52
+  },
+  {
+   "word": "aren't",
+   "start": 42.52,
+   "end": 42.84
+  },
+  {
+   "word": "food.",
+   "start": 42.84,
+   "end": 43.24
+  },
+  {
+   "word": "His",
+   "start": 43.84,
+   "end": 43.96
+  },
+  {
+   "word": "weakness?",
+   "start": 43.96,
+   "end": 44.42
+  },
+  {
+   "word": "Bananas",
+   "start": 45.08,
+   "end": 45.42
+  },
+  {
+   "word": "and",
+   "start": 45.42,
+   "end": 45.68
+  },
+  {
+   "word": "boiled",
+   "start": 45.68,
+   "end": 45.98
+  },
+  {
+   "word": "eggs",
+   "start": 45.98,
+   "end": 46.36
+  },
+  {
+   "word": "gave",
+   "start": 46.36,
+   "end": 46.6
+  },
+  {
+   "word": "him",
+   "start": 46.6,
+   "end": 46.76
+  },
+  {
+   "word": "a",
+   "start": 46.76,
+   "end": 46.92
+  },
+  {
+   "word": "stomach",
+   "start": 46.92,
+   "end": 47.14
+  },
+  {
+   "word": "ache.",
+   "start": 47.14,
+   "end": 47.44
+  },
+  {
+   "word": "And",
+   "start": 48.06,
+   "end": 48.18
+  },
+  {
+   "word": "the",
+   "start": 48.18,
+   "end": 48.34
+  },
+  {
+   "word": "twist?",
+   "start": 48.34,
+   "end": 48.64
+  },
+  {
+   "word": "Nobody",
+   "start": 49.14,
+   "end": 49.52
+  },
+  {
+   "word": "could",
+   "start": 49.52,
+   "end": 49.82
+  },
+  {
+   "word": "ever",
+   "start": 49.82,
+   "end": 50.14
+  },
+  {
+   "word": "prove",
+   "start": 50.14,
+   "end": 50.5
+  },
+  {
+   "word": "the",
+   "start": 50.5,
+   "end": 50.74
+  },
+  {
+   "word": "plane.",
+   "start": 50.74,
+   "end": 51.08
+  },
+  {
+   "word": "Fat",
+   "start": 51.8,
+   "end": 51.86
+  },
+  {
+   "word": "checkers",
+   "start": 51.86,
+   "end": 52.32
+  },
+  {
+   "word": "couldn't",
+   "start": 52.32,
+   "end": 52.7
+  },
+  {
+   "word": "confirm",
+   "start": 52.7,
+   "end": 53.1
+  },
+  {
+   "word": "a",
+   "start": 53.1,
+   "end": 53.4
+  },
+  {
+   "word": "single",
+   "start": 53.4,
+   "end": 53.72
+  },
+  {
+   "word": "bite.",
+   "start": 53.72,
+   "end": 54.08
+  },
+  {
+   "word": "He",
+   "start": 54.74,
+   "end": 54.86
+  },
+  {
+   "word": "died",
+   "start": 54.86,
+   "end": 55.1
+  },
+  {
+   "word": "in",
+   "start": 55.1,
+   "end": 55.36
+  },
+  {
+   "word": "2007,",
+   "start": 55.36,
+   "end": 56.24
+  },
+  {
+   "word": "aged",
+   "start": 56.68,
+   "end": 56.86
+  },
+  {
+   "word": "57.",
+   "start": 56.86,
+   "end": 57.52
+  },
+  {
+   "word": "Please,",
+   "start": 57.52,
+   "end": 58.5
+  },
+  {
+   "word": "don't",
+   "start": 58.86,
+   "end": 59.12
+  },
+  {
+   "word": "try",
+   "start": 59.12,
+   "end": 59.32
+  },
+  {
+   "word": "this",
+   "start": 59.32,
+   "end": 59.48
+  },
+  {
+   "word": "at",
+   "start": 59.48,
+   "end": 59.64
+  },
+  {
+   "word": "home.",
+   "start": 59.64,
+   "end": 59.94
+  },
+  {
+   "word": "Subscribe",
+   "start": 60.92,
+   "end": 60.92
+  },
+  {
+   "word": "for",
+   "start": 60.92,
+   "end": 61.24
+  },
+  {
+   "word": "more",
+   "start": 61.24,
+   "end": 61.52
+  },
+  {
+   "word": "weird",
+   "start": 61.52,
+   "end": 61.78
+  },
+  {
+   "word": "facts.",
+   "start": 61.78,
+   "end": 62.2
+  }
+ ]
+}
