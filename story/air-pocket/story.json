@@ -1,0 +1,260 @@
+{
+ "title": "What if your ship sank and you were still inside?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more rescues"
+ ],
+ "thumb": {
+  "l1": "60 HOURS IN",
+  "l2": "A SUNKEN SHIP",
+  "img": "cook-air-pocket.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "TRUE STORY",
+   "l1": "Your ship sinks.",
+   "l2": "You're still inside.",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "tug-sinking.png",
+     "h": 0.95,
+     "move": "sink",
+     "amp": 0.02,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "kicker": "26 MAY 2013",
+   "l1": "Just before 5 a.m.",
+   "l2": "Off Nigeria.",
+   "l2_at": 19,
+   "art": [
+    {
+     "img": "wave-big.png",
+     "h": 0.85,
+     "out_at": 20,
+     "amp": 0.015,
+     "per": 1.6
+    },
+    {
+     "img": "tug-sinking.png",
+     "h": 0.95,
+     "in_at": 20,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 28,
+   "kicker": "THE COOK",
+   "l1": "Harrison Okene,",
+   "l2": "in his boxers.",
+   "l2_at": 37,
+   "art": [
+    {
+     "img": "cook-air-pocket.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 42,
+   "kicker": "SEA FLOOR",
+   "l1": "The boat sinks",
+   "l2": "to the bottom.",
+   "l2_at": 47,
+   "num": "30 m",
+   "num_at": 45,
+   "art": [
+    {
+     "img": "tug-sinking.png",
+     "h": 0.95,
+     "move": "sink",
+     "amp": 0.03,
+     "per": 2.5
+    }
+   ]
+  },
+  {
+   "at": 51,
+   "kicker": "WATER RUSHES IN",
+   "l1": "One small cabin.",
+   "l2": "One bubble of air.",
+   "l2_at": 59,
+   "num": "1 m high",
+   "num_at": 66,
+   "art": [
+    {
+     "img": "air-bubble.png",
+     "h": 0.5,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 69,
+   "kicker": "IN THE DARK",
+   "l1": "Head in the air,",
+   "l2": "body in cold water.",
+   "l2_at": 75,
+   "art": [
+    {
+     "img": "cook-air-pocket.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.1
+    }
+   ]
+  },
+  {
+   "at": 81,
+   "kicker": "TRAPPED",
+   "l1": "Hour",
+   "l2": "after hour.",
+   "l2_at": 83,
+   "num": "60 hours",
+   "num_at": 85,
+   "art": [
+    {
+     "img": "clock-stopped.png",
+     "h": 0.75,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.0
+    }
+   ]
+  },
+  {
+   "at": 87,
+   "kicker": "THEN",
+   "l1": "A light.",
+   "l2": "Divers arrive.",
+   "l2_at": 90,
+   "art": [
+    {
+     "img": "diver-helmet-lamp.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 102,
+   "kicker": "ON CAMERA",
+   "l1": "A hand appears",
+   "l2": "in the dark.",
+   "l2_at": 107,
+   "art": [
+    {
+     "img": "hand-glove.png",
+     "h": 0.6,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 112,
+   "kicker": "THE TWIST",
+   "l1": "The diver reaches.",
+   "l2": "The hand grabs back!",
+   "l2_at": 118,
+   "art": [
+    {
+     "img": "diver-helmet-lamp.png",
+     "h": 0.9,
+     "x": -0.28,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.0
+    },
+    {
+     "img": "hand-glove.png",
+     "h": 0.38,
+     "x": 0.38,
+     "y": -0.3,
+     "in_at": 119,
+     "move": "pulse",
+     "amp": 0.04,
+     "per": 0.8
+    }
+   ]
+  },
+  {
+   "at": 123,
+   "kicker": "SURVIVORS",
+   "l1": "The only one",
+   "l2": "of twelve men.",
+   "l2_at": 127,
+   "num": "1 of 12",
+   "num_at": 129,
+   "art": [
+    {
+     "img": "cook-air-pocket.png",
+     "h": 0.9,
+     "amp": 0.008,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 133,
+   "kicker": "TWO YEARS LATER",
+   "l1": "He became",
+   "l2": "a diver himself.",
+   "l2_at": 139,
+   "art": [
+    {
+     "img": "diver-helmet-lamp.png",
+     "h": 0.92,
+     "x": -0.25,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.6
+    },
+    {
+     "img": "diploma.png",
+     "h": 0.38,
+     "x": 0.42,
+     "y": -0.1,
+     "in_at": 141,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 144,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "rescues.",
+   "art": [
+    {
+     "img": "diver-helmet-lamp.png",
+     "h": 0.95,
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  }
+ ]
+}
