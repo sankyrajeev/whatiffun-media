@@ -1,0 +1,240 @@
+{
+ "title": "The man who ate an aeroplane",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird facts"
+ ],
+ "thumb": {
+  "l1": "HE ATE A",
+  "l2": "WHOLE PLANE?",
+  "img": "eating-plane.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "TRUE STORY",
+   "l1": "He ate an",
+   "l2": "entire aeroplane?",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "eating-plane.png",
+     "h": 0.95,
+     "amp": 0.012,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 8,
+   "kicker": "MEET",
+   "l1": "Michel Lotito.",
+   "l2": "France.",
+   "art": [
+    {
+     "img": "diner.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 13,
+   "kicker": "AGE SIXTEEN",
+   "l1": "A broken glass.",
+   "l2": "He ate it.",
+   "l2_at": 21,
+   "art": [
+    {
+     "img": "glass-broken.png",
+     "h": 0.6,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 29,
+   "kicker": "ON STAGE",
+   "l1": "Bikes, trolleys,",
+   "l2": "TVs, a coffin.",
+   "l2_at": 37,
+   "num": "7 TV sets",
+   "num_at": 37,
+   "art": [
+    {
+     "img": "sideshow-tent-crowd.png",
+     "h": 0.9,
+     "out_at": 35,
+     "amp": 0.008,
+     "per": 2.2
+    },
+    {
+     "img": "junk-pile.png",
+     "h": 0.95,
+     "in_at": 35,
+     "amp": 0.01,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 46,
+   "kicker": "THE BIG ONE",
+   "l1": "A Cessna 150,",
+   "l2": "sawn into chunks.",
+   "l2_at": 55,
+   "art": [
+    {
+     "img": "plane-sawn.png",
+     "h": 0.9,
+     "amp": 0.015,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 59,
+   "kicker": "LIKE PILLS",
+   "l1": "Oil and water",
+   "l2": "to wash it down.",
+   "l2_at": 64,
+   "num": "2 years",
+   "num_at": 74,
+   "art": [
+    {
+     "img": "diner.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 0.9
+    }
+   ]
+  },
+  {
+   "at": 76,
+   "kicker": "IN HIS LIFE",
+   "l1": "Metal eaten,",
+   "l2": "he said.",
+   "l2_at": 79,
+   "num": "9 tonnes",
+   "num_at": 84,
+   "art": [
+    {
+     "img": "plane-sawn.png",
+     "h": 0.85,
+     "out_at": 84,
+     "amp": 0.01,
+     "per": 2.0
+    },
+    {
+     "img": "junk-pile.png",
+     "in_at": 84,
+     "grid": {
+      "n": 9,
+      "cols": 3,
+      "h": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "at": 88,
+   "kicker": "GUINNESS",
+   "l1": "A brass plaque.",
+   "l2": "He ate that too.",
+   "l2_at": 94,
+   "art": [
+    {
+     "img": "plaque-bitten.png",
+     "h": 0.5,
+     "move": "pulse",
+     "amp": 0.025,
+     "per": 1.3
+    }
+   ]
+  },
+  {
+   "at": 98,
+   "kicker": "PICA",
+   "l1": "Craving things",
+   "l2": "that aren't food.",
+   "l2_at": 105,
+   "art": [
+    {
+     "img": "eating-plane.png",
+     "h": 0.92,
+     "amp": 0.01,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "kicker": "HIS WEAKNESS",
+   "l1": "Bananas",
+   "l2": "and boiled eggs.",
+   "l2_at": 112,
+   "art": [
+    {
+     "img": "banana-sick.png",
+     "h": 0.85,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.8
+    }
+   ]
+  },
+  {
+   "at": 120,
+   "kicker": "THE TWIST",
+   "l1": "The plane?",
+   "l2": "Never proven.",
+   "l2_at": 126,
+   "art": [
+    {
+     "img": "plane-sawn.png",
+     "h": 0.9,
+     "dim_at": 129,
+     "amp": 0.01,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 135,
+   "kicker": "1950 – 2007",
+   "l1": "Died at 57.",
+   "l2": "Don't try this.",
+   "l2_at": 141,
+   "art": [
+    {
+     "img": "diner.png",
+     "h": 0.95,
+     "amp": 0.006,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 147,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird facts.",
+   "art": [
+    {
+     "img": "eating-plane.png",
+     "h": 0.95,
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  }
+ ]
+}
