@@ -1,0 +1,750 @@
+{
+ "text": " What if your ship sank and you were still inside? May 26th, 2013 Just before five in the morning, a tugboat flips over in the Atlantic off Nigeria. Harrison O'Keeney, the ship's cook, is in the toilet, wearing only his boxer shorts. The boat sinks 30 metres to the sea floor. Water rushes in. But in one small cabin, a bubble of air is trapped about one meter high. He keeps his head in it in total darkness in cold water. One hour. Ten hours. Sixty hours. Then a light. Divers have come down to bring up the bodies of the crew. On a diver's camera a hand appears in the dark. The diver reaches for it and the hand grabs him back. Harrison was the only one of twelve men who survived. Two years later, he trained and became a certified diver himself. Subscribe for more rescues.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "if",
+   "start": 0.26,
+   "end": 0.42
+  },
+  {
+   "word": "your",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "word": "ship",
+   "start": 0.6,
+   "end": 0.9
+  },
+  {
+   "word": "sank",
+   "start": 0.9,
+   "end": 1.3
+  },
+  {
+   "word": "and",
+   "start": 1.3,
+   "end": 1.88
+  },
+  {
+   "word": "you",
+   "start": 1.88,
+   "end": 2.04
+  },
+  {
+   "word": "were",
+   "start": 2.04,
+   "end": 2.14
+  },
+  {
+   "word": "still",
+   "start": 2.14,
+   "end": 2.42
+  },
+  {
+   "word": "inside?",
+   "start": 2.42,
+   "end": 2.94
+  },
+  {
+   "word": "May",
+   "start": 4.04,
+   "end": 4.04
+  },
+  {
+   "word": "26th,",
+   "start": 4.04,
+   "end": 5.16
+  },
+  {
+   "word": "2013",
+   "start": 5.24,
+   "end": 5.9
+  },
+  {
+   "word": "Just",
+   "start": 6.79,
+   "end": 7.1
+  },
+  {
+   "word": "before",
+   "start": 7.1,
+   "end": 7.48
+  },
+  {
+   "word": "five",
+   "start": 7.48,
+   "end": 7.86
+  },
+  {
+   "word": "in",
+   "start": 7.86,
+   "end": 8.04
+  },
+  {
+   "word": "the",
+   "start": 8.04,
+   "end": 8.16
+  },
+  {
+   "word": "morning,",
+   "start": 8.16,
+   "end": 8.52
+  },
+  {
+   "word": "a",
+   "start": 8.86,
+   "end": 9.0
+  },
+  {
+   "word": "tugboat",
+   "start": 9.0,
+   "end": 9.48
+  },
+  {
+   "word": "flips",
+   "start": 9.48,
+   "end": 9.82
+  },
+  {
+   "word": "over",
+   "start": 9.82,
+   "end": 10.18
+  },
+  {
+   "word": "in",
+   "start": 10.18,
+   "end": 10.36
+  },
+  {
+   "word": "the",
+   "start": 10.36,
+   "end": 10.48
+  },
+  {
+   "word": "Atlantic",
+   "start": 10.48,
+   "end": 10.94
+  },
+  {
+   "word": "off",
+   "start": 10.94,
+   "end": 11.36
+  },
+  {
+   "word": "Nigeria.",
+   "start": 11.36,
+   "end": 12.0
+  },
+  {
+   "word": "Harrison",
+   "start": 12.88,
+   "end": 13.14
+  },
+  {
+   "word": "O",
+   "start": 13.14,
+   "end": 13.36
+  },
+  {
+   "word": "'Keeney,",
+   "start": 13.36,
+   "end": 13.74
+  },
+  {
+   "word": "the",
+   "start": 14.02,
+   "end": 14.12
+  },
+  {
+   "word": "ship's",
+   "start": 14.12,
+   "end": 14.44
+  },
+  {
+   "word": "cook,",
+   "start": 14.44,
+   "end": 14.68
+  },
+  {
+   "word": "is",
+   "start": 14.94,
+   "end": 15.12
+  },
+  {
+   "word": "in",
+   "start": 15.12,
+   "end": 15.24
+  },
+  {
+   "word": "the",
+   "start": 15.24,
+   "end": 15.38
+  },
+  {
+   "word": "toilet,",
+   "start": 15.38,
+   "end": 15.8
+  },
+  {
+   "word": "wearing",
+   "start": 16.14,
+   "end": 16.36
+  },
+  {
+   "word": "only",
+   "start": 16.36,
+   "end": 16.74
+  },
+  {
+   "word": "his",
+   "start": 16.74,
+   "end": 17.02
+  },
+  {
+   "word": "boxer",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "word": "shorts.",
+   "start": 17.3,
+   "end": 17.74
+  },
+  {
+   "word": "The",
+   "start": 18.38,
+   "end": 18.66
+  },
+  {
+   "word": "boat",
+   "start": 18.66,
+   "end": 18.88
+  },
+  {
+   "word": "sinks",
+   "start": 18.88,
+   "end": 19.28
+  },
+  {
+   "word": "30",
+   "start": 19.28,
+   "end": 19.74
+  },
+  {
+   "word": "metres",
+   "start": 19.74,
+   "end": 20.02
+  },
+  {
+   "word": "to",
+   "start": 20.02,
+   "end": 20.34
+  },
+  {
+   "word": "the",
+   "start": 20.34,
+   "end": 20.48
+  },
+  {
+   "word": "sea",
+   "start": 20.48,
+   "end": 20.7
+  },
+  {
+   "word": "floor.",
+   "start": 20.7,
+   "end": 21.1
+  },
+  {
+   "word": "Water",
+   "start": 21.82,
+   "end": 22.08
+  },
+  {
+   "word": "rushes",
+   "start": 22.08,
+   "end": 22.48
+  },
+  {
+   "word": "in.",
+   "start": 22.48,
+   "end": 22.92
+  },
+  {
+   "word": "But",
+   "start": 23.36,
+   "end": 23.6
+  },
+  {
+   "word": "in",
+   "start": 23.6,
+   "end": 23.74
+  },
+  {
+   "word": "one",
+   "start": 23.74,
+   "end": 24.02
+  },
+  {
+   "word": "small",
+   "start": 24.02,
+   "end": 24.4
+  },
+  {
+   "word": "cabin,",
+   "start": 24.4,
+   "end": 24.8
+  },
+  {
+   "word": "a",
+   "start": 24.8,
+   "end": 25.24
+  },
+  {
+   "word": "bubble",
+   "start": 25.24,
+   "end": 25.46
+  },
+  {
+   "word": "of",
+   "start": 25.46,
+   "end": 25.7
+  },
+  {
+   "word": "air",
+   "start": 25.7,
+   "end": 26.0
+  },
+  {
+   "word": "is",
+   "start": 26.0,
+   "end": 26.2
+  },
+  {
+   "word": "trapped",
+   "start": 26.2,
+   "end": 26.66
+  },
+  {
+   "word": "about",
+   "start": 26.66,
+   "end": 27.14
+  },
+  {
+   "word": "one",
+   "start": 27.14,
+   "end": 27.46
+  },
+  {
+   "word": "meter",
+   "start": 27.46,
+   "end": 27.72
+  },
+  {
+   "word": "high.",
+   "start": 27.72,
+   "end": 28.12
+  },
+  {
+   "word": "He",
+   "start": 28.82,
+   "end": 28.92
+  },
+  {
+   "word": "keeps",
+   "start": 28.92,
+   "end": 29.16
+  },
+  {
+   "word": "his",
+   "start": 29.16,
+   "end": 29.38
+  },
+  {
+   "word": "head",
+   "start": 29.38,
+   "end": 29.56
+  },
+  {
+   "word": "in",
+   "start": 29.56,
+   "end": 29.7
+  },
+  {
+   "word": "it",
+   "start": 29.7,
+   "end": 29.98
+  },
+  {
+   "word": "in",
+   "start": 29.98,
+   "end": 30.32
+  },
+  {
+   "word": "total",
+   "start": 30.32,
+   "end": 30.7
+  },
+  {
+   "word": "darkness",
+   "start": 30.7,
+   "end": 31.24
+  },
+  {
+   "word": "in",
+   "start": 31.24,
+   "end": 31.8
+  },
+  {
+   "word": "cold",
+   "start": 31.8,
+   "end": 32.14
+  },
+  {
+   "word": "water.",
+   "start": 32.14,
+   "end": 32.66
+  },
+  {
+   "word": "One",
+   "start": 33.48,
+   "end": 33.62
+  },
+  {
+   "word": "hour.",
+   "start": 33.62,
+   "end": 33.94
+  },
+  {
+   "word": "Ten",
+   "start": 34.66,
+   "end": 34.84
+  },
+  {
+   "word": "hours.",
+   "start": 34.84,
+   "end": 35.24
+  },
+  {
+   "word": "Sixty",
+   "start": 36.08,
+   "end": 36.38
+  },
+  {
+   "word": "hours.",
+   "start": 36.38,
+   "end": 36.82
+  },
+  {
+   "word": "Then",
+   "start": 37.6,
+   "end": 37.82
+  },
+  {
+   "word": "a",
+   "start": 37.82,
+   "end": 38.28
+  },
+  {
+   "word": "light.",
+   "start": 38.28,
+   "end": 38.58
+  },
+  {
+   "word": "Divers",
+   "start": 39.48,
+   "end": 39.68
+  },
+  {
+   "word": "have",
+   "start": 39.68,
+   "end": 39.88
+  },
+  {
+   "word": "come",
+   "start": 39.88,
+   "end": 40.1
+  },
+  {
+   "word": "down",
+   "start": 40.1,
+   "end": 40.4
+  },
+  {
+   "word": "to",
+   "start": 40.4,
+   "end": 40.62
+  },
+  {
+   "word": "bring",
+   "start": 40.62,
+   "end": 40.78
+  },
+  {
+   "word": "up",
+   "start": 40.78,
+   "end": 40.94
+  },
+  {
+   "word": "the",
+   "start": 40.94,
+   "end": 41.1
+  },
+  {
+   "word": "bodies",
+   "start": 41.1,
+   "end": 41.34
+  },
+  {
+   "word": "of",
+   "start": 41.34,
+   "end": 41.56
+  },
+  {
+   "word": "the",
+   "start": 41.56,
+   "end": 41.68
+  },
+  {
+   "word": "crew.",
+   "start": 41.68,
+   "end": 42.0
+  },
+  {
+   "word": "On",
+   "start": 42.66,
+   "end": 42.84
+  },
+  {
+   "word": "a",
+   "start": 42.84,
+   "end": 43.0
+  },
+  {
+   "word": "diver's",
+   "start": 43.0,
+   "end": 43.4
+  },
+  {
+   "word": "camera",
+   "start": 43.4,
+   "end": 43.8
+  },
+  {
+   "word": "a",
+   "start": 43.8,
+   "end": 44.2
+  },
+  {
+   "word": "hand",
+   "start": 44.2,
+   "end": 44.52
+  },
+  {
+   "word": "appears",
+   "start": 44.52,
+   "end": 44.9
+  },
+  {
+   "word": "in",
+   "start": 44.9,
+   "end": 45.12
+  },
+  {
+   "word": "the",
+   "start": 45.12,
+   "end": 45.24
+  },
+  {
+   "word": "dark.",
+   "start": 45.24,
+   "end": 45.58
+  },
+  {
+   "word": "The",
+   "start": 46.14,
+   "end": 46.34
+  },
+  {
+   "word": "diver",
+   "start": 46.34,
+   "end": 46.62
+  },
+  {
+   "word": "reaches",
+   "start": 46.62,
+   "end": 46.98
+  },
+  {
+   "word": "for",
+   "start": 46.98,
+   "end": 47.32
+  },
+  {
+   "word": "it",
+   "start": 47.32,
+   "end": 47.52
+  },
+  {
+   "word": "and",
+   "start": 47.52,
+   "end": 47.86
+  },
+  {
+   "word": "the",
+   "start": 47.86,
+   "end": 47.98
+  },
+  {
+   "word": "hand",
+   "start": 47.98,
+   "end": 48.32
+  },
+  {
+   "word": "grabs",
+   "start": 48.32,
+   "end": 48.66
+  },
+  {
+   "word": "him",
+   "start": 48.66,
+   "end": 48.9
+  },
+  {
+   "word": "back.",
+   "start": 48.9,
+   "end": 49.28
+  },
+  {
+   "word": "Harrison",
+   "start": 50.3,
+   "end": 50.32
+  },
+  {
+   "word": "was",
+   "start": 50.32,
+   "end": 50.62
+  },
+  {
+   "word": "the",
+   "start": 50.62,
+   "end": 50.78
+  },
+  {
+   "word": "only",
+   "start": 50.78,
+   "end": 51.06
+  },
+  {
+   "word": "one",
+   "start": 51.06,
+   "end": 51.4
+  },
+  {
+   "word": "of",
+   "start": 51.4,
+   "end": 51.6
+  },
+  {
+   "word": "twelve",
+   "start": 51.6,
+   "end": 51.88
+  },
+  {
+   "word": "men",
+   "start": 51.88,
+   "end": 52.22
+  },
+  {
+   "word": "who",
+   "start": 52.22,
+   "end": 52.44
+  },
+  {
+   "word": "survived.",
+   "start": 52.44,
+   "end": 52.96
+  },
+  {
+   "word": "Two",
+   "start": 53.58,
+   "end": 53.84
+  },
+  {
+   "word": "years",
+   "start": 53.84,
+   "end": 54.06
+  },
+  {
+   "word": "later,",
+   "start": 54.06,
+   "end": 54.48
+  },
+  {
+   "word": "he",
+   "start": 54.76,
+   "end": 54.88
+  },
+  {
+   "word": "trained",
+   "start": 54.88,
+   "end": 55.26
+  },
+  {
+   "word": "and",
+   "start": 55.26,
+   "end": 55.6
+  },
+  {
+   "word": "became",
+   "start": 55.6,
+   "end": 55.86
+  },
+  {
+   "word": "a",
+   "start": 55.86,
+   "end": 56.08
+  },
+  {
+   "word": "certified",
+   "start": 56.08,
+   "end": 56.54
+  },
+  {
+   "word": "diver",
+   "start": 56.54,
+   "end": 56.94
+  },
+  {
+   "word": "himself.",
+   "start": 56.94,
+   "end": 57.46
+  },
+  {
+   "word": "Subscribe",
+   "start": 58.36,
+   "end": 58.78
+  },
+  {
+   "word": "for",
+   "start": 58.78,
+   "end": 59.06
+  },
+  {
+   "word": "more",
+   "start": 59.06,
+   "end": 59.3
+  },
+  {
+   "word": "rescues.",
+   "start": 59.3,
+   "end": 59.86
+  }
+ ]
+}
