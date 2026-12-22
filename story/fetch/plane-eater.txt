@@ -1,0 +1,4 @@
+story/plane-eater/art/raw/eating-plane.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/89f7c573-36f3-4bf3-9042-30f0cdda89cb.png
+story/plane-eater/art/raw/junk-pile.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/c5771171-789c-43f7-8e58-a5d4f7b780c1.png
+story/plane-eater/art/raw/banana-sick.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/89b86aa0-0a48-4076-94ba-61a438606ad6.png
+story/plane-eater/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/23935b48-2234-4ca8-93f1-9a8b22a792b4.mp3
