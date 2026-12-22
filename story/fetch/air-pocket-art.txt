@@ -1,3 +1,0 @@
-story/air-pocket/art/raw/tug-sinking.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/ed0b331c-e344-4a9b-ba85-3be2d2b39f7b.png
-story/air-pocket/art/raw/cook-air-pocket.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/4fb5f2d8-4528-4dd0-beba-14e1500ec64b.png
-story/air-pocket/art/raw/diver-helmet-lamp.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/840e73ac-f970-4eba-90bb-fc0c6aa9fc7c.png
