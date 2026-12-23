@@ -1,4 +1,0 @@
-story/dancing-plague/art/raw/dancer-woman.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/c0cd9ff4-ee2a-474f-89c3-dfa51a26c4cf.png
-story/dancing-plague/art/raw/crowd-stage.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/2bd2436d-d25d-409a-b8f4-50f46e21b21d.png
-story/dancing-plague/art/raw/doctor-scroll.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/ed0450c6-f227-4c00-b719-9360aa7414f1.png
-story/dancing-plague/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/df8ff0e1-5fa3-4817-b467-659361daf2bb.mp3
