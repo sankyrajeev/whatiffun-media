@@ -169,3 +169,14 @@ SPRING = _SPR_BAR * 2 + _SPR_END
 assert sum(n for _, n in SPRING) == 48
 SONGS["spring"] = {"title": "Spring (The Four Seasons)", "composer": "Antonio Vivaldi (1725)", "loop": True,
                    "sections": [(231, "tube", 0, SPRING), (252, "glass", 0, SPRING)]}
+
+# Tchaikovsky, "Dance of the Sugar Plum Fairy", The Nutcracker (1892; Tchaikovsky d. 1893). E minor (the original key), 2/4;
+# units are 16ths (bpm counts 8ths). Checked 2026-12-23 against the letter-note tab on pianoletternotes.blogspot.com ("Dance of the
+# Sugar Plum Fairy (The Nutcracker Theme)", written there a tone lower: f d f e C d c c c b b b A A A a, dashes f-d-f---e---C---d---
+# c-c-c- | b-b-b---A-A-A---a---), transposed back up to E minor: G E G F# D# E D D D C# C# C# C C C B. Loop: the held B (dominant)
+# leads straight back into the first G.
+SUGAR = [(79, 2), (76, 2), (79, 4), (78, 4), (75, 4), (76, 4), (74, 2), (74, 2), (74, 4), (73, 2), (73, 2), (73, 4),
+         (72, 2), (72, 2), (72, 4), (71, 4)]
+assert sum(n for _, n in SUGAR) == 48
+SONGS["sugar-plum-fairy"] = {"title": "Dance of the Sugar Plum Fairy", "composer": "Pyotr Ilyich Tchaikovsky (1892)", "loop": True,
+                             "sections": [(231, "wood", 0, SUGAR), (252, "glass", 0, SUGAR)]}
