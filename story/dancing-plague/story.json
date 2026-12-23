@@ -1,0 +1,286 @@
+{
+ "title": "The city that couldn't stop dancing",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird history"
+ ],
+ "thumb": {
+  "l1": "THE CITY THAT",
+  "l2": "COULDN'T STOP DANCING",
+  "img": "dancer-woman.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WEIRD HISTORY",
+   "l1": "A whole city",
+   "l2": "couldn't stop dancing.",
+   "l2_at": 3,
+   "num": "1518",
+   "num_at": 1,
+   "art": [
+    {
+     "img": "crowd-stage.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 0.7
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "kicker": "JULY 1518",
+   "l1": "Strasbourg.",
+   "l2": "One woman starts.",
+   "l2_at": 14,
+   "art": [
+    {
+     "img": "dancer-woman.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.6
+    }
+   ]
+  },
+  {
+   "at": 27,
+   "kicker": "FRAU TROFFEA",
+   "l1": "She dances on",
+   "l2": "for nearly a week.",
+   "l2_at": 31,
+   "art": [
+    {
+     "img": "dancer-woman.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.03,
+     "per": 0.8
+    }
+   ]
+  },
+  {
+   "at": 34,
+   "kicker": "IT SPREADS",
+   "l1": "Others join in.",
+   "l2": "Within days:",
+   "l2_at": 38,
+   "num": "36 dancers",
+   "num_at": 41,
+   "art": [
+    {
+     "img": "dancer-woman.png",
+     "h": 0.5,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 0.6,
+     "out_at": 41
+    },
+    {
+     "img": "dancer-woman.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 0.6,
+     "in_at": 41,
+     "grid": {
+      "n": 36,
+      "cols": 9,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "at": 46,
+   "kicker": "BY AUGUST",
+   "l1": "Some accounts say",
+   "l2": "four hundred.",
+   "l2_at": 48,
+   "num": "400",
+   "num_at": 51,
+   "art": [
+    {
+     "img": "crowd-stage.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 0.55
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "kicker": "THE DOCTORS",
+   "l1": "The diagnosis:",
+   "l2": "hot blood.",
+   "l2_at": 57,
+   "art": [
+    {
+     "img": "doctor-scroll.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 59,
+   "kicker": "THE CURE",
+   "l1": "More",
+   "l2": "dancing!",
+   "l2_at": 62,
+   "art": [
+    {
+     "img": "doctor-scroll.png",
+     "h": 0.85,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.4,
+     "x": -0.32
+    },
+    {
+     "img": "dancer-woman.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.6,
+     "x": 0.36,
+     "in_at": 62
+    }
+   ]
+  },
+  {
+   "at": 64,
+   "kicker": "THE CITY'S PLAN",
+   "l1": "Guild halls, a stage,",
+   "l2": "paid musicians.",
+   "l2_at": 72,
+   "art": [
+    {
+     "img": "crowd-stage.png",
+     "h": 0.8,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 79,
+   "kicker": "IT BACKFIRED",
+   "l1": "More dancers.",
+   "l2": "Some collapse.",
+   "l2_at": 84,
+   "art": [
+    {
+     "img": "crowd-stage.png",
+     "h": 0.82,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.45
+    }
+   ]
+  },
+  {
+   "at": 89,
+   "kicker": "NEW RULE",
+   "l1": "The council",
+   "l2": "bans the music.",
+   "l2_at": 92,
+   "art": [
+    {
+     "img": "music-banned.png",
+     "h": 0.6,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 95,
+   "kicker": "SEPTEMBER",
+   "l1": "Up to the shrine",
+   "l2": "of Saint Vitus.",
+   "l2_at": 103,
+   "art": [
+    {
+     "img": "mountain-shrine.png",
+     "h": 0.85,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "kicker": "THE RITUAL",
+   "l1": "Red shoes.",
+   "l2": "Prayers.",
+   "l2_at": 115,
+   "art": [
+    {
+     "img": "red-shoes.png",
+     "h": 0.62,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 116,
+   "kicker": "AT LAST",
+   "l1": "The dancing",
+   "l2": "stops.",
+   "l2_at": 119,
+   "art": [
+    {
+     "img": "mountain-shrine.png",
+     "h": 0.85,
+     "move": "sway",
+     "amp": 0.004,
+     "per": 3.5
+    }
+   ]
+  },
+  {
+   "at": 120,
+   "kicker": "BEST GUESS",
+   "l1": "Famine. Disease.",
+   "l2": "Panic, mind to mind.",
+   "l2_at": 140,
+   "art": [
+    {
+     "img": "crowd-stage.png",
+     "h": 0.8,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 146,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird history.",
+   "art": [
+    {
+     "img": "dancer-woman.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.6
+    }
+   ]
+  }
+ ]
+}
