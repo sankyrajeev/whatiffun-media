@@ -252,7 +252,7 @@
    "end": 20.98
   },
   {
-   "word": "Wilfred",
+   "word": "Wilfrid",
    "start": 20.98,
    "end": 21.4
   },
@@ -402,13 +402,8 @@
    "end": 33.82
   },
   {
-   "word": "carbon",
+   "word": "carbon-dated",
    "start": 33.82,
-   "end": 34.32
-  },
-  {
-   "word": "-dated",
-   "start": 34.32,
    "end": 34.66
   },
   {
@@ -457,13 +452,8 @@
    "end": 38.48
   },
   {
-   "word": "code",
+   "word": "codebreakers.",
    "start": 38.48,
-   "end": 38.7
-  },
-  {
-   "word": "breakers.",
-   "start": 38.7,
    "end": 39.2
   },
   {
@@ -492,13 +482,8 @@
    "end": 41.86
   },
   {
-   "word": "code",
+   "word": "codebreaker,",
    "start": 41.86,
-   "end": 42.18
-  },
-  {
-   "word": "breaker,",
-   "start": 42.18,
    "end": 42.54
   },
   {
@@ -672,44 +657,34 @@
    "end": 55.86
   },
   {
-   "word": "600",
+   "word": "600-year-old",
    "start": 55.86,
-   "end": 56.42
-  },
-  {
-   "word": "-year",
-   "start": 56.42,
-   "end": 56.72
-  },
-  {
-   "word": "-old",
-   "start": 56.72,
    "end": 56.98
   },
   {
    "word": "prank.",
    "start": 56.98,
-   "end": 57.3
+   "end": 57.45
   },
   {
-   "word": "Thank",
-   "start": 57.3,
-   "end": 57.36
-  },
-  {
-   "word": "you",
-   "start": 57.36,
-   "end": 58.82
+   "word": "Subscribe",
+   "start": 58.04,
+   "end": 58.7
   },
   {
    "word": "for",
-   "start": 58.82,
-   "end": 58.82
+   "start": 58.7,
+   "end": 58.85
   },
   {
-   "word": "watching.",
-   "start": 58.82,
-   "end": 59.14
+   "word": "more",
+   "start": 58.85,
+   "end": 59.15
+  },
+  {
+   "word": "mysteries.",
+   "start": 59.15,
+   "end": 59.8
   }
  ]
 }

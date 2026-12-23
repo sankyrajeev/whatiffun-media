@@ -1,0 +1,248 @@
+{
+ "title": "The book nobody on Earth can read",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more mysteries"
+ ],
+ "thumb": {
+  "l1": "THE BOOK NOBODY",
+  "l2": "CAN READ",
+  "img": "manuscript-open.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "UNSOLVED",
+   "l1": "A book nobody",
+   "l2": "on Earth can read.",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "manuscript-open.png",
+     "h": 0.8,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "kicker": "YALE, MS 408",
+   "l1": "An alphabet",
+   "l2": "no one knows.",
+   "l2_at": 17,
+   "num": "240 pages",
+   "num_at": 12,
+   "art": [
+    {
+     "img": "page-glyphs.png",
+     "h": 0.95,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 23,
+   "kicker": "THE PICTURES",
+   "l1": "Plants that",
+   "l2": "don't exist.",
+   "l2_at": 29,
+   "art": [
+    {
+     "img": "page-plant.png",
+     "h": 1.0,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 33,
+   "kicker": "THE PICTURES",
+   "l1": "Tiny women bathing",
+   "l2": "in green pools.",
+   "l2_at": 37,
+   "art": [
+    {
+     "img": "green-pool.png",
+     "h": 0.62,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.6,
+     "x": 0.08
+    }
+   ]
+  },
+  {
+   "at": 44,
+   "kicker": "THE DEALER",
+   "l1": "Wilfrid Voynich",
+   "l2": "buys it near Rome.",
+   "l2_at": 52,
+   "num": "1912",
+   "num_at": 45,
+   "art": [
+    {
+     "img": "manuscript-open.png",
+     "h": 0.8,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "kicker": "THE LEGEND",
+   "l1": "An emperor",
+   "l2": "paid a fortune.",
+   "l2_at": 65,
+   "num": "600 ducats",
+   "num_at": 66,
+   "art": [
+    {
+     "img": "elizabethan-governor-torn-book.png",
+     "h": 0.95,
+     "x": -0.25,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.4
+    },
+    {
+     "img": "ducat-coin.png",
+     "h": 0.4,
+     "x": 0.4,
+     "y": -0.15,
+     "in_at": 66,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 71,
+   "kicker": "A FAKE?",
+   "l1": "Carbon dating",
+   "l2": "says no.",
+   "l2_at": 80,
+   "num": "1404\u20131438",
+   "num_at": 85,
+   "art": [
+    {
+     "img": "scientist-parchment.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 87,
+   "kicker": "THE CODEBREAKERS",
+   "l1": "William Friedman",
+   "l2": "spent years on it.",
+   "l2_at": 97,
+   "art": [
+    {
+     "img": "codebreaker-magnifier.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 101,
+   "kicker": "THE CODEBREAKERS",
+   "l1": "He failed.",
+   "l2": "So did everyone.",
+   "l2_at": 103,
+   "art": [
+    {
+     "img": "codebreaker-magnifier.png",
+     "h": 0.95,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.0
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "kicker": "THE TWIST",
+   "l1": "It behaves like",
+   "l2": "a real language.",
+   "l2_at": 117,
+   "art": [
+    {
+     "img": "page-glyphs.png",
+     "h": 0.95,
+     "x": -0.3,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.4
+    },
+    {
+     "img": "page-plant.png",
+     "h": 0.8,
+     "x": 0.45,
+     "y": 0.05,
+     "in_at": 117,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 122,
+   "kicker": "STILL UNSOLVED",
+   "l1": "A lost language,",
+   "l2": "or a 600-year prank?",
+   "l2_at": 129,
+   "art": [
+    {
+     "img": "manuscript-open.png",
+     "h": 0.75,
+     "x": -0.3,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 2.6
+    },
+    {
+     "img": "codebreaker-magnifier.png",
+     "h": 0.7,
+     "x": 0.45,
+     "y": 0.05,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 133,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "mysteries.",
+   "art": [
+    {
+     "img": "manuscript-open.png",
+     "h": 0.85,
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  }
+ ]
+}
