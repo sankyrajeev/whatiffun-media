@@ -1,0 +1,3 @@
+story/voynich/art/raw/manuscript-open.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/397f6124-9384-489b-9514-cc814e1879c5.png
+story/voynich/art/raw/codebreaker-magnifier.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/4b43851f-5f94-45e7-a6e1-8fbd95315b62.png
+story/voynich/art/raw/scientist-parchment.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/d0d493c8-be9a-41e3-8d37-2962166985fd.png
