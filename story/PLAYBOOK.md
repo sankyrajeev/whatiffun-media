@@ -11,8 +11,11 @@ made of human bones"), weird stuff. He chose **vidIQ only** for drawings and voi
 ## Slots (IST)
 | Run | Makes | Posts |
 |---|---|---|
-| STORY A (task fires ~08:20) | one story, both formats | YouTube 16:9 regular video at **11:00** |
-| STORY B (task fires ~12:20) | one story, both formats | YouTube 16:9 at **16:00** + the better 9:16 of the day (A's or B's) as an Instagram Reel at **20:30** |
+| STORY A (task fires ~08:20) | one story, both formats | YouTube 16:9 regular video at **11:00** + its 9:16 as an Instagram Reel at **11:30** |
+| STORY B (task fires ~12:20) | one story, both formats | YouTube 16:9 at **16:00** + its 9:16 as an Instagram Reel at **20:30** |
+
+Owner, 2026-12-24: "Post the what ifs as videos on Instagram too" — every what-if goes to Instagram as a normal Reel
+(not a trial reel), A's at 11:30 and B's at 20:30.
 YouTube best-time data (Metricool, 2026-11-21): 16:00 is the daily peak, 10:00–15:00 next; 20:00+ is weak.
 A and B on the same day use DIFFERENT kinds of weird what-if (see Topics). Never repeat a topic in `story/HISTORY.md`.
 
@@ -86,12 +89,12 @@ another or a stranger twist. Title: start with "What If", ≤ 70 characters, the
     madeForKids false, category "ENTERTAINMENT" (EDUCATION for fact stories), tags 8–12 plain keywords}.
     text (the YouTube description) = 2–3 plain lines on the story, blank line, "Sources:" + the links from notes.md,
     blank line, "#whatif #storytime #whatiffun" (3 hashtags).
-12. **Instagram (STORY B only)**: decide which of today's two 9:16 cuts is stronger for Instagram (the hook a
-    stranger would stop for and share; tie → the weirder one) and schedule it at 20:30 IST: providers [instagram],
-    instagramData {type "REEL", showReelOnFeed true}, caption = `<title>`, blank line, one or two calm lines setting
-    it up, "Sound on. 🎧", blank line, exactly 5 hashtags ending #whatiffun (e.g. #whatif #facts #history
-    #storytime #whatiffun). Note the choice in HISTORY.md. (If A didn't produce a video today, use B's.)
-13. **Report**: SendUserFile the 16:9 (and the Instagram 9:16) + SendUserMessage: title, when each posts, credits left.
+12. **Instagram (both A and B)**: schedule YOUR story's 9:16 cut as a normal Instagram Reel — A at 11:30 IST, B at 20:30 IST:
+    providers [instagram], instagramData {type "REEL", showReelOnFeed true}, caption = `<title>`, blank line, one or two calm
+    lines setting it up, "Sound on. 🎧", blank line, exactly 5 hashtags ending #whatiffun (e.g. #whatif #facts #science
+    #storytime #whatiffun). First check Metricool: if a non-draft Instagram post is already within 45 minutes of that time, move
+    yours to the nearest free half hour. Read it back later; if it shows ERROR, re-post once 45+ minutes later.
+13. **Report**: SendUserFile the 16:9 and the 9:16 + SendUserMessage: title, when each posts, credits left.
     Plain words.
 
 ## The look (fixed — the owner's UI guidelines)
