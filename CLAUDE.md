@@ -19,8 +19,9 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
    (scene.js, render.mjs, compose.py, params.json; `npm i three puppeteer-core` in /tmp/tops). Lacquer, brass, glass, porcelain, soft shadows, near-black room. NO cartoon characters, NO clip-art, NO emoji art, NO bright flat panels.
 4. **TWO reels a day, 13:00 and 18:00**, not four. 15:00 and MARBLE MUSIC (1.45-1.6k every time for two weeks) are paused. Never fill a slot with a weak reel: skip it and tell the owner.
    - 13:00 = 3D SPOT IT under rules 1-3; a new object AND a new pattern every time.
-   - 18:00 = WILD CARD: search the web first (WebSearch: viral illusions, puzzles, satisfying loops of the last 2 weeks) and build our own version of a trending MECHANIC, never someone's subject, layout or look.
-     Example: No. 183 (`src/2026-12-24-pause-vanish/`). If nothing good is trending, make a second 3D SPOT IT with a different mechanic. Don't run the same mechanic two days in a row.
+   - 18:00 = 💥 MULTIPLY (owner, 2026-12-24, sent a 96k-like reel where one ball dodges a press, then multiplies: "Make shit like this and replace one of the puzzle with stuff like this";
+     "You can come with many ideas like this"). See the 💥 block. Balls are allowed here.
+   - 13:00 may instead be an illusion built on a trending mechanic (like No. 183) up to twice a week; search the web for one before choosing.
 5. **VERIFY WITH A MEASUREMENT, on the finished file.** Write a check.py that finds the answer from the video without being told it (plates: optical flow finds exactly one odd cell, E6) and confirms that
    single frames don't show it. Hidden-in-motion reels: also re-encode to 720p/1.5 Mbps and confirm the shape is still readable. No passing check = no post.
 6. **BLIND REVIEW** against No. 140 goldfish AND a recent flop, unlabelled: ours must beat the goldfish and its first frame must rank first. The reviewer must NOT find the answer from stills.
@@ -28,6 +29,20 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 7. The pill under the headline is a true hook ("PAUSING WON'T HELP YOU"), or "ONLY X% CAN FIND IT" (owner's idea, 11-20) when a real figure from comments backs it.
 8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
    A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
+
+**💥 MULTIPLY, daily at 18:00 (owner, 2026-12-24). First: No. 184 axe-tank, code `src/2026-12-24-axe-tank/` (sim.c physics + launch search, build.py break and loop, scene.js, compose.py).**
+The recipe: ONE machine with a steady beat + ONE thing that keeps JUST missing it + a limit on screen + every hit multiplies + the limit breaks something for real + a seamless loop.
+1. Big live count at the top, one line under it naming the stake ("THE GLASS BREAKS AT 1,000"). No other text but @whatiffun.
+2. 2-4 visible near misses, first hit at 2-3 s (search launches; never a 5 s wait). Limit reached by 11-14 s. Break 2 s. Loop back to one. 14-18 s total.
+3. Real sim, real collisions; every sound is a sim event (beat, whoosh, hit note by generation, bounce); the break is the loudest moment. Nothing passes through the machine without being hit.
+4. Real 3D, saturated glossy objects, near-black warm room; the machine recognisable at a glance as what it is, solid, in front of the objects.
+5. New machine AND new break AND new container every day; the multiplying object may change too (coins, cubes, capsules, bolts, sweets, dice). Never a press with two plates in a ring (that is @orbitgoboom's), never their look or text.
+6. Check: count curve, first-hit time, near misses, loudness per second, then the blind review vs No. 184 (≥ its score − 1).
+**Idea bank (strike out when used, add three new ones each week):** guillotine drop, a dam wall bursts · spinning propeller in a pipe, the pipe splits · piano hammers, the strings snap · scissors closing on a ribbon of
+cubes, the table collapses · anvil and hammer, the anvil cracks through the floor · stamp press minting coins, a vault door blows open · rotating door that lets out two for one, the room's windows pop · sewing-machine needle,
+the hoop tears · mousetraps snapping, the crate bursts · lightning rod striking on the beat, the bulb explodes · metronome arm batting dice, the case breaks · a clock's minute hand sweeping, the clock face shatters ·
+sawblade in a wooden box, the planks give way · a bell clapper, the bell cracks · bear-trap jaws, the chain breaks · a laser gate that clones, the mirror shatters · windmill sails, the snow globe bursts · bubble wand, one giant bubble pops ·
+drum sticks on a drum, the skin rips · a zip opening and closing, the bag bursts · typewriter keys, the page tears · a frozen lake with a pick swinging, the ice gives way · balance scale that tips at the limit · an hourglass whose neck cuts, the glass bursts.
 
 **📺 YOUTUBE ONLY BETWEEN 13:35 AND 21:00 IST (2026-12-24).** Metricool shares one daily YouTube upload quota among all its users; it is often used up before it resets at 13:30 IST (midnight Pacific), so
 morning uploads fail with "Quota exceeded". Never schedule YouTube before 13:35 IST. For anything that posts to Instagram earlier, make TWO posts: Instagram at its slot, YouTube-only the same afternoon.
