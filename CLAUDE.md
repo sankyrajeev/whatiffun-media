@@ -8,6 +8,26 @@ call): 10:00, 13:00, 15:00 and 18:00 IST. From 2026-12-09: 10:00 = MARBLE MUSIC 
 The owner: "You are free to make decisions and constantly upgrade." Decide, ship, measure, improve.
 No need to ask the owner anything; report what you did.
 
+**🎯 BACK TO WHAT WORKED (owner, 2026-12-24: "You are randomly posting stuff... the puzzles are way too easy. You aren't learning. You need to verify these videos. It's extremely sad that you went from very good to horrible... Make 3d videos if you have to"; "do web research do trending topics go off course sometimes"). THIS BLOCK OVERRIDES every older puzzle, slot, badge, rule-type and family rule in this file wherever they conflict.**
+The evidence (Metricool lifetime plays, 12-24): No. 43 fans 4.28M, No. 17 pendulums 1.79M, No. 20 metronomes 1.51M, No. 21 tops 897k. Nos. 164-179 were mostly 0.4k-7k, skip 44-62%.
+The same object shows why: tops in one clean swirl (No. 21) 897k; tops flopping at random on a busy board (No. 109) 8k. What drifted: hypnotic patterns became
+random chaos with decoys, elegant physical objects became clip-art cartoons, and rules became jokes (a wig, a head popping off). Likely causes, not proven ones: the big hits also came early.
+1. **PATTERN FIRST.** Every object moves in ONE synchronised wave, swirl or ripple that is beautiful with no puzzle at all. NO random phase, NO decoys, NO speed jitter, no scenery.
+2. **HARD BY DESIGN.** The odd one shares the pattern exactly and breaks one property all the time that you only see by looking straight at it (spin direction, rhythm, order).
+   **A single still must never reveal it.** Never a flash event twice a loop, never a gag.
+3. **REAL 3D, premium.** three.js in headless Chrome: about 1.5 s a frame at 1080x1920, so a 4 s seamless cycle looped x3 renders in ~3 minutes. Start from `src/2026-12-24-spot-plates3d/`
+   (scene.js, render.mjs, compose.py, params.json; `npm i three puppeteer-core` in /tmp/tops). Lacquer, brass, glass, porcelain, soft shadows, near-black room. NO cartoon characters, NO clip-art, NO emoji art, NO bright flat panels.
+4. **TWO reels a day, 13:00 and 18:00**, not four. 15:00 and MARBLE MUSIC (1.45-1.6k every time for two weeks) are paused. Never fill a slot with a weak reel: skip it and tell the owner.
+   - 13:00 = 3D SPOT IT under rules 1-3; a new object AND a new pattern every time.
+   - 18:00 = WILD CARD: search the web first (WebSearch: viral illusions, puzzles, satisfying loops of the last 2 weeks) and build our own version of a trending MECHANIC, never someone's subject, layout or look.
+     Example: No. 183 (`src/2026-12-24-pause-vanish/`). If nothing good is trending, make a second 3D SPOT IT with a different mechanic. Don't run the same mechanic two days in a row.
+5. **VERIFY WITH A MEASUREMENT, on the finished file.** Write a check.py that finds the answer from the video without being told it (plates: optical flow finds exactly one odd cell, E6) and confirms that
+   single frames don't show it. Hidden-in-motion reels: also re-encode to 720p/1.5 Mbps and confirm the shape is still readable. No passing check = no post.
+6. **BLIND REVIEW** against No. 140 goldfish AND a recent flop, unlabelled: ours must beat the goldfish and its first frame must rank first. The reviewer must NOT find the answer from stills.
+7. The pill under the headline is a true hook ("PAUSING WON'T HELP YOU"), or "ONLY X% CAN FIND IT" (owner's idea, 11-20) when a real figure from comments backs it.
+8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
+   A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
+
 **🚫 QUALITY GATE (owner, 2026-11-14, took No. 30 down: "Did you genuinely think the ball video … was even
 nice? … it looks dumb. You are supposed to make it interesting and keep people at it.")** No. 30 "one hole"
 (1,006 plays) failed because for 12.5 s of 24 s the screen was ONE ball bouncing on a thin line over an

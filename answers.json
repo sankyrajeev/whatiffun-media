@@ -610,5 +610,9 @@
   "182": {
     "answer": "E6",
     "what": "the plate spinning the wrong way: all 56 plates wobble in exactly the same wave, but only the plate in E6 spins the opposite way"
+  },
+  "183": {
+    "answer": "elephant, rabbit, octopus",
+    "what": "three animals made only of movement: every single frame is random gold tiles, so they vanish the moment you pause"
   }
 }
