@@ -37,7 +37,16 @@ The recipe: ONE machine with a steady beat + ONE thing that keeps JUST missing i
 3. Real sim, real collisions; every sound is a sim event (beat, whoosh, hit note by generation, bounce); the break is the loudest moment. Nothing passes through the machine without being hit.
 4. Real 3D, saturated glossy objects, near-black warm room; the machine recognisable at a glance as what it is, solid, in front of the objects.
 5. New machine AND new break AND new container every day; the multiplying object may change too (coins, cubes, capsules, bolts, sweets, dice). Never a press with two plates in a ring (that is @orbitgoboom's), never their look or text.
-6. Check: count curve, first-hit time, near misses, loudness per second, then the blind review vs No. 184 (≥ its score − 1).
+   **⬆️ MUST BEAT No. 184 (owner, 2026-12-24 18:05: "Yeah, this is good, but can be better"). Found on a frame-by-frame look at it; every one is required from the next reel on:**
+   a. **Every hit must LAND.** In No. 184 the ball slid behind the blade and two came out: no flash, no spark, no recoil. Now: the split happens in plain view at the machine's edge, with a flash of light, 8-15 sparks or chips, the two
+      halves squashing and springing apart, a tiny camera kick, and the machine reacting (jolts, rings, glows). First hit = the biggest: 5-6 frames of slow motion and a low thump. Scale the effect down as the count rises.
+   b. **No sparse middle.** No. 184 had only 36 balls at 7 s. Target: 10 by 4 s, 50 by 6 s, 200 by 8 s, the limit by 10-12 s. Use fewer, bigger objects (radius ≥ 16 px; a limit of 500 is fine) so they read on a phone.
+   c. **The container suffers on the way.** No. 184's glass was perfect until 1,000, then went in 0.3 s. Now: first crack at 25% of the limit, spreading at 50% and 75%, creaking and bulging, the count turning red, so people see it coming.
+   d. **A bigger finish.** Half a second of near silence and slow motion at the limit, then the burst: bright catch-light on the shards (No. 184's were dull grey), pieces and objects flying at the camera, a light flash, 1.5 s of slow-motion
+      fall before full speed. The machine is hit by the blast too.
+   e. **Camera and light move.** Slow push-in as the count climbs (about 8%), kicks on hits, snap back at the burst; light follows the action. Short motion trails on fast objects. The arena fills more of the frame.
+   Blind review: show the new one and No. 184 side by side. It must score HIGHER than No. 184, not equal.
+6. Check: count curve, first-hit time, near misses, loudness per second, then the blind review (must beat No. 184, see above).
 **Idea bank (strike out when used, add three new ones each week):** guillotine drop, a dam wall bursts · spinning propeller in a pipe, the pipe splits · piano hammers, the strings snap · scissors closing on a ribbon of
 cubes, the table collapses · anvil and hammer, the anvil cracks through the floor · stamp press minting coins, a vault door blows open · rotating door that lets out two for one, the room's windows pop · sewing-machine needle,
 the hoop tears · mousetraps snapping, the crate bursts · lightning rod striking on the beat, the bulb explodes · metronome arm batting dice, the case breaks · a clock's minute hand sweeping, the clock face shatters ·
