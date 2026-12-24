@@ -45,7 +45,11 @@ another or a stranger twist. Title: start with "What If", ≤ 70 characters, the
    already scheduled within 45 min of your slot today, do nothing and finish. Credit check (above).
 2. **Research** with WebSearch/WebFetch: ≥ 2 reputable sources for every number and key claim. Write
    `story/<slug>/notes.md` (sources as links, the maths). Slug = short kebab-case.
-3. **Script**: 130–170 words, ≤ 1,000 characters (~55–70 s). First sentence = the hook question/claim (≤ 12 words).
+3. **Script**: 130–170 words, ≤ 1,000 characters (~55–70 s). **The first words George says are always "What if…"** (owner, 2026-12-24: "Always start with 'what if blah
+   blah!'"): the opening sentence is the title's what-if question, spoken word for word, ≤ 12 words, e.g. "What if
+   the Pyramids were made of ice?" Nothing before it: no "Imagine", no date, no name, no fact. Check the script's
+   first two words before generating the voice, and check the whisper word timings afterwards; if the voice doesn't
+   start with "What if", fix the script and regenerate.
    Then 3–5 beats that escalate, each with ONE concrete number or picture, then the twist/answer, then
    "Subscribe for more weird what-ifs." Short spoken sentences; write numbers as
    words ("seven thousand three hundred") so George reads them right. Clean it with the `humanizer` skill's rules.
