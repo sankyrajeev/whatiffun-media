@@ -180,3 +180,16 @@ SUGAR = [(79, 2), (76, 2), (79, 4), (78, 4), (75, 4), (76, 4), (74, 2), (74, 2),
 assert sum(n for _, n in SUGAR) == 48
 SONGS["sugar-plum-fairy"] = {"title": "Dance of the Sugar Plum Fairy", "composer": "Pyotr Ilyich Tchaikovsky (1892)", "loop": True,
                              "sections": [(231, "wood", 0, SUGAR), (252, "glass", 0, SUGAR)]}
+
+# "We Wish You a Merry Christmas", traditional English West Country carol (18th–19th c., public domain). G major, 3/4;
+# units are 16ths (bpm counts 8ths). Checked 2026-12-24 against the letter-note listing on synthesizernotes.com ("We Wish You A
+# Merry Christmas – Piano Letter Notes", in C there: G | C (C D C B) A A | A D (D E D C) B G | G E (E F E D) C A | (G G) A D B C~),
+# transposed to G: D | G GAGF# | E E E | A ABAG | F# D D | B BCBA | G E DD | E A F# | G~. Loop: the D pick-up sits at the end and
+# leads straight back into the first G.
+_WISH_1 = [(79, 4), (79, 2), (81, 2), (79, 2), (78, 2), (76, 4), (76, 4), (76, 4),
+           (81, 4), (81, 2), (83, 2), (81, 2), (79, 2), (78, 4), (74, 4), (74, 4)]
+_WISH_2 = [(83, 4), (83, 2), (84, 2), (83, 2), (81, 2), (79, 4), (76, 4), (74, 2), (74, 2),
+           (76, 4), (81, 4), (78, 4), (79, 8), (74, 4)]
+assert sum(n for _, n in _WISH_1) == sum(n for _, n in _WISH_2) == 48
+SONGS["merry-christmas"] = {"title": "We Wish You a Merry Christmas", "composer": "Traditional English carol", "loop": True,
+                            "sections": [(231, "tube", 0, _WISH_1), (252, "glass", 0, _WISH_2)]}
