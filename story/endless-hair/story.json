@@ -1,0 +1,267 @@
+{
+ "title": "What if your hair never stopped growing?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more what-ifs"
+ ],
+ "thumb": {
+  "l1": "HAIR THAT NEVER",
+  "l2": "STOPS GROWING?",
+  "img": "long-hair-heap.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "Your hair never",
+   "l2": "stopped growing?",
+   "l2_at": 4,
+   "art": [
+    {
+     "img": "long-hair-heap.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 7,
+   "kicker": "EVERY MONTH",
+   "l1": "Hair grows about",
+   "num": "1 cm",
+   "num_at": 10,
+   "art": [
+    {
+     "img": "hair-strand.png",
+     "h": 0.85,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 14,
+   "kicker": "NEVER CUT IT",
+   "l1": "By age eighty,",
+   "l2": "each hair is",
+   "l2_at": 23,
+   "num": "nearly 10 m",
+   "num_at": 28,
+   "art": [
+    {
+     "img": "long-hair-heap.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 31,
+   "kicker": "THAT'S TALLER",
+   "l1": "than a",
+   "l2": "three-storey house.",
+   "l2_at": 35,
+   "art": [
+    {
+     "img": "long-hair-heap.png",
+     "h": 0.9,
+     "x": -0.32,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.4
+    },
+    {
+     "img": "house-3-storey.png",
+     "h": 0.85,
+     "x": 0.33,
+     "in_at": 35,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 37,
+   "kicker": "COUNT THEM",
+   "l1": "Hairs on",
+   "l2": "your head:",
+   "l2_at": 41,
+   "num": "100,000",
+   "num_at": 44,
+   "art": [
+    {
+     "img": "hair-strand.png",
+     "in_at": 44,
+     "grid": {
+      "n": 40,
+      "cols": 10,
+      "h": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "at": 46,
+   "kicker": "END TO END",
+   "l1": "Laid in one line,",
+   "l2": "nearly",
+   "l2_at": 54,
+   "num": "1,000 km",
+   "num_at": 55,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 59,
+   "kicker": "ONE ROPE",
+   "l1": "One hair holds",
+   "l2": "about 100 grams",
+   "l2_at": 70,
+   "num": "10 tonnes",
+   "num_at": 78,
+   "art": [
+    {
+     "img": "hair-rope-elephants.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 80,
+   "kicker": "THAT'S",
+   "l1": "two elephants",
+   "l2": "on your head.",
+   "l2_at": 83,
+   "art": [
+    {
+     "img": "hair-rope-elephants.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9
+    }
+   ]
+  },
+  {
+   "at": 87,
+   "kicker": "BUT",
+   "l1": "It never",
+   "l2": "happens.",
+   "l2_at": 89,
+   "art": [
+    {
+     "img": "hair-falling-hourglass.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 91,
+   "kicker": "EVERY HAIR",
+   "l1": "has a timer.",
+   "l2": "It grows for",
+   "l2_at": 96,
+   "num": "2–7 years",
+   "num_at": 99,
+   "art": [
+    {
+     "img": "hair-falling-hourglass.png",
+     "h": 0.95,
+     "x": 0.05,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "kicker": "EVERY DAY",
+   "l1": "You lose",
+   "num": "50–100 hairs",
+   "num_at": 113,
+   "art": [
+    {
+     "img": "hair-strand.png",
+     "in_at": 113,
+     "grid": {
+      "n": 12,
+      "cols": 6,
+      "h": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "at": 119,
+   "kicker": "SO",
+   "l1": "For most people,",
+   "l2": "hair stops under",
+   "l2_at": 123,
+   "num": "1 metre",
+   "num_at": 128,
+   "art": [
+    {
+     "img": "hair-falling-hourglass.png",
+     "h": 0.85,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 130,
+   "kicker": "THE RECORD",
+   "l1": "Xie Qiuping,",
+   "l2": "uncut since 1973",
+   "l2_at": 141,
+   "num": "5.6 m",
+   "num_at": 150,
+   "art": [
+    {
+     "img": "long-hair-heap.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.8
+    }
+   ]
+  },
+  {
+   "at": 153,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird what-ifs.",
+   "art": [
+    {
+     "img": "long-hair-heap.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  }
+ ]
+}

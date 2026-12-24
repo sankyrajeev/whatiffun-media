@@ -36,3 +36,7 @@ Generic stick figures and props (prepped or raw PNGs with transparency) that any
 - dancing-plague-crowd-stage.png — a dozen 1500s stick figures dancing frantically on a wooden stage, fiddler + drummer, one collapsed (raw, dancing-plague).
 - dancing-plague-doctor-scroll.png — smug 1500s physician in red robe and black cap, scroll, finger raised (raw, dancing-plague).
 - dancing-plague-red-shoes.png, -mountain-shrine.png (chapel on a peak), -music-banned.png (drum in a red ban sign): drawn in code (story/dancing-plague/tools/draw_art.py).
+- endless-hair-long-hair-heap.png — happy stick figure with huge long brown hair coiled in a heap on the floor (raw, endless-hair 2026-12-24).
+- endless-hair-rope-elephants.png — straining stick figure, plaited hair rope over a pulley lifting two worried elephants (raw, endless-hair).
+- endless-hair-falling-hourglass.png — worried stick figure with shoulder-length hair, strands falling out, hourglass by its head (raw, endless-hair).
+- house-3-storey.png, hair-strand.png — three-storey house and a single wavy hair (drawn in code, story/endless-hair/tools/draw_code_art.py).
