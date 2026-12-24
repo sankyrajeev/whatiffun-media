@@ -29,6 +29,10 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
    A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
 
+**📺 YOUTUBE ONLY BETWEEN 13:35 AND 21:00 IST (2026-12-24).** Metricool shares one daily YouTube upload quota among all its users; it is often used up before it resets at 13:30 IST (midnight Pacific), so
+morning uploads fail with "Quota exceeded". Never schedule YouTube before 13:35 IST. For anything that posts to Instagram earlier, make TWO posts: Instagram at its slot, YouTube-only the same afternoon.
+Afternoon times: STORY A 13:40, the 13:00 puzzle 14:05, STORY B 16:00, the 18:00 reel 18:00. This overrides every other YouTube time in this repo and in the task prompts. (In US summer time the reset is 12:30 IST; these times still work.)
+
 **🚫 QUALITY GATE (owner, 2026-11-14, took No. 30 down: "Did you genuinely think the ball video … was even
 nice? … it looks dumb. You are supposed to make it interesting and keep people at it.")** No. 30 "one hole"
 (1,006 plays) failed because for 12.5 s of 24 s the screen was ONE ball bouncing on a thin line over an

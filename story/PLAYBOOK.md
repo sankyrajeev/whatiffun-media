@@ -1,5 +1,7 @@
 # Story videos — playbook (read fully before making one)
 
+**YouTube time change (2026-12-24, overrides the times below): STORY A goes to YouTube at 13:40 IST, not 11:00 (Metricool's shared YouTube quota resets at 13:30). Its Instagram Reel stays at 11:30. STORY B is unchanged.**
+
 Owner, 2026-11-21, after approving "What if the Eiffel Tower was made of human bones?" (16:9 + 9:16 in our look):
 **"post 2 videos like this everyday on youtube. and 1 video 9:16 on instagram everyday. you can choose which one goes on instagram."**
 Earlier the same day: "for youtube its better if its horizontal videos, for these videos prioritise youtube",
