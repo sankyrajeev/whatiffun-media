@@ -24,6 +24,7 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 5. **VERIFY WITH A MEASUREMENT, on the finished file.** Write a check.py that finds the answer from the video without being told it (plates: optical flow finds exactly one odd cell, E6) and confirms that
    single frames don't show it. Hidden-in-motion reels: also re-encode to 720p/1.5 Mbps and confirm the shape is still readable. No passing check = no post.
 6. **BLIND REVIEW** against No. 140 goldfish AND a recent flop, unlabelled: ours must beat the goldfish and its first frame must rank first. The reviewer must NOT find the answer from stills.
+   Word-answer reels: the caption must contain "Comment all" so tools/reply_bot.py posts the answer; add any new answer words to its regex.
 7. The pill under the headline is a true hook ("PAUSING WON'T HELP YOU"), or "ONLY X% CAN FIND IT" (owner's idea, 11-20) when a real figure from comments backs it.
 8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
    A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
