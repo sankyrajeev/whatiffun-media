@@ -1,0 +1,4 @@
+story/endless-hair/art/raw/long-hair-heap.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/f8fd0eec-8798-4fcd-b45f-b60c3ed6a34d.png
+story/endless-hair/art/raw/hair-rope-elephants.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/7b6dc926-3fca-4320-acab-00b34b7e7207.png
+story/endless-hair/art/raw/hair-falling-hourglass.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/e3277aec-9712-4885-aa68-1846fa977b15.png
+story/endless-hair/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/495782bf-15ca-4acd-be2d-34e2b1c4c172.mp3
