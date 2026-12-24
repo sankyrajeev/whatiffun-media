@@ -14,7 +14,7 @@ made of human bones"), weird stuff. He chose **vidIQ only** for drawings and voi
 | STORY A (task fires ~08:20) | one story, both formats | YouTube 16:9 regular video at **11:00** |
 | STORY B (task fires ~12:20) | one story, both formats | YouTube 16:9 at **16:00** + the better 9:16 of the day (A's or B's) as an Instagram Reel at **20:30** |
 YouTube best-time data (Metricool, 2026-11-21): 16:00 is the daily peak, 10:00–15:00 next; 20:00+ is weak.
-A and B on the same day use DIFFERENT categories. Never repeat a topic in `story/HISTORY.md`.
+A and B on the same day use DIFFERENT kinds of weird what-if (see Topics). Never repeat a topic in `story/HISTORY.md`.
 
 ## Credits (vidIQ only — check first)
 - Costs: voice 28 per 1,000 characters (rounded up, so keep the script ≤ 1,000 characters); drawings 22 each; titles 5.
@@ -25,13 +25,20 @@ A and B on the same day use DIFFERENT categories. Never repeat a topic in `story
   20 × days until `renewableResetsAt`. If `totalCredits − reserve < 110`, make nothing, send the owner ONE line
   ("Story <A/B> skipped today: vidIQ credits at X, they renew on <date>.") and stop.
 
-## Categories (rotate; A and B differ)
-1. **What if** — a physical what-if with real arithmetic (do the maths in Python; keep the numbers in notes.md).
-2. **Mystery** — a famous, well-documented historical case (murder mysteries, disappearances, unsolved puzzles).
-   Focus on clues and the puzzle, never gore; only facts reliable sources agree on; no private individuals.
-3. **Rescue** — real rescues told as a countdown (dates, depths, hours, how it worked).
-4. **Abnormal humans** — documented rare conditions or record-holders, told with respect (no mockery).
-5. **Fun facts nobody knows / weird history.**
+## Topics: WEIRD WHAT-IFS ONLY (owner, 2026-12-24: "The same story format. But with weird what ifs maybe?")
+From 2026-12-24 every story, A and B, is a weird, absurd "What if…?" told with real maths and real science, like
+the approved Eiffel Tower of bones and the Santa-in-one-night story. Mysteries, rescues, abnormal humans and weird
+history are retired: on YouTube they got about 2 views each. A good one is strange enough to make someone click
+("wait, what?"), simple enough to picture from the title alone, and has a surprising, true answer at the end.
+Rotate these five kinds (A and B on the same day use different kinds; never repeat a topic in story/HISTORY.md):
+1. **Your body** — what if you swallowed a spoonful of a neutron star, sneezed at the speed of sound, never slept again.
+2. **Earth and space** — what if the Earth stopped spinning for one second, the Moon were twice as close, it rained for a year.
+3. **Wrong size** — what if an ant were the size of a car, a blue whale shrank to a mouse, your house were made of sugar.
+4. **Famous things remade** — what if the Pyramids were made of ice, the Eiffel Tower of glass, Mount Everest of popcorn.
+5. **Everyone at once** — what if everyone on Earth jumped together, flushed at the same time, stopped using phones for a day.
+Do the maths in Python and keep it, with sources for every input number, in notes.md. Never retell an existing
+famous video's exact what-if and answer: if a quick search shows a well-known video with the same question, pick
+another or a stranger twist. Title: start with "What If", ≤ 70 characters, the strange image in the first 6 words.
 
 ## Steps
 1. `git pull`. Check Metricool (`getScheduledPosts`, blogId 7560268, Asia/Calcutta): if a NON-DRAFT YouTube post is
@@ -40,7 +47,7 @@ A and B on the same day use DIFFERENT categories. Never repeat a topic in `story
    `story/<slug>/notes.md` (sources as links, the maths). Slug = short kebab-case.
 3. **Script**: 130–170 words, ≤ 1,000 characters (~55–70 s). First sentence = the hook question/claim (≤ 12 words).
    Then 3–5 beats that escalate, each with ONE concrete number or picture, then the twist/answer, then
-   "Subscribe for more <what-ifs | mysteries | rescues | weird facts>." Short spoken sentences; write numbers as
+   "Subscribe for more weird what-ifs." Short spoken sentences; write numbers as
    words ("seven thousand three hundred") so George reads them right. Clean it with the `humanizer` skill's rules.
 4. **Voice**: `vidiq_voiceover_generate`, voiceId `JBFqnCBsd6RMkjVDRZzb` (George), the whole script as ONE `script`
    string. NEVER `scriptLines` (per-line voicing gave every fragment a sentence ending — the owner noticed).
