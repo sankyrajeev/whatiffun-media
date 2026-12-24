@@ -1,0 +1,268 @@
+{
+ "title": "What if Santa really visited every child in one night?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more what-ifs"
+ ],
+ "thumb": {
+  "l1": "SANTA'S REAL",
+  "l2": "SPEED?",
+  "img": "sleigh-fireball.png"
+ },
+ "word_fix": {
+  "123": 54.3,
+  "56": 26.2
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "Santa visited every",
+   "l2": "child in one night?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "kicker": "EVERY CHILD",
+   "l1": "On the whole",
+   "l2": "planet.",
+   "num": "2.3 billion",
+   "num_at": 15,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 18,
+   "kicker": "TIME ZONES",
+   "l1": "stretch the night",
+   "l2": "to about",
+   "l2_at": 23,
+   "num": "34 hours",
+   "num_at": 25,
+   "art": [
+    {
+     "img": "clock-stopped.png",
+     "h": 0.78,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 1.0
+    }
+   ]
+  },
+  {
+   "at": 27,
+   "kicker": "EVERY SECOND",
+   "l1": "Nearly",
+   "num": "19,000 kids",
+   "num_at": 29,
+   "art": [
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.75,
+     "move": "bob",
+     "amp": 0.035,
+     "per": 0.5
+    }
+   ]
+  },
+  {
+   "at": 33,
+   "kicker": "ONE KILO EACH",
+   "l1": "The sleigh",
+   "l2": "carries",
+   "l2_at": 41,
+   "num": "2.3M tonnes",
+   "num_at": 42,
+   "art": [
+    {
+     "img": "gift-pile.png",
+     "h": 0.92,
+     "move": "pulse",
+     "amp": 0.012,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 45,
+   "kicker": "THAT'S",
+   "l1": "over 300",
+   "l2": "Eiffel Towers.",
+   "l2_at": 48,
+   "art": [
+    {
+     "img": "tower-iron.png",
+     "in_at": 47,
+     "grid": {
+      "n": 30,
+      "cols": 10,
+      "h": 0.28
+     }
+    }
+   ]
+  },
+  {
+   "at": 52,
+   "kicker": "THE TRIP",
+   "l1": "900 million homes,",
+   "l2": "200 m apart.",
+   "l2_at": 59,
+   "num": "180M km",
+   "num_at": 65,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.8,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 68,
+   "kicker": "TOP SPEED",
+   "l1": "1,500 km",
+   "l2": "every second.",
+   "l2_at": 73,
+   "num": "4,000\u00d7 sound",
+   "num_at": 77,
+   "art": [
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.72,
+     "move": "sway",
+     "amp": 0.05,
+     "per": 0.35
+    }
+   ]
+  },
+  {
+   "at": 83,
+   "kicker": "PER HOUSE",
+   "l1": "a seven-thousandth",
+   "l2": "of a second.",
+   "l2_at": 89,
+   "num": "1/7,000 s",
+   "num_at": 87,
+   "art": [
+    {
+     "img": "clock-stopped.png",
+     "h": 0.75,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 0.4
+    }
+   ]
+  },
+  {
+   "at": 97,
+   "kicker": "BUT",
+   "l1": "Air can't move",
+   "l2": "that fast.",
+   "l2_at": 104,
+   "art": [
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.72,
+     "move": "sway",
+     "amp": 0.06,
+     "per": 0.3
+    }
+   ]
+  },
+  {
+   "at": 107,
+   "kicker": "LIKE A METEOR",
+   "l1": "It glows white-hot",
+   "l2": "and burns up.",
+   "l2_at": 115,
+   "art": [
+    {
+     "img": "sleigh-fireball.png",
+     "h": 0.92,
+     "move": "bob",
+     "amp": 0.03,
+     "per": 0.45
+    }
+   ]
+  },
+  {
+   "at": 121,
+   "kicker": "SPY MAGAZINE, 1990",
+   "l1": "Reindeer vaporised",
+   "l2": "in",
+   "l2_at": 131,
+   "num": "0.004 s",
+   "num_at": 132,
+   "art": [
+    {
+     "img": "sleigh-fireball.png",
+     "h": 0.85,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 0.3
+    }
+   ]
+  },
+  {
+   "at": 136,
+   "kicker": "SO TONIGHT",
+   "l1": "Santa knows physics",
+   "l2": "we don't.",
+   "l2_at": 146,
+   "art": [
+    {
+     "img": "gift-pile.png",
+     "h": 0.75,
+     "x": -0.4,
+     "amp": 0.01,
+     "per": 1.8
+    },
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.6,
+     "x": 0.35,
+     "in_at": 143,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 149,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "what-ifs.",
+   "art": [
+    {
+     "img": "santa-sleigh.png",
+     "h": 0.8,
+     "move": "bob",
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  }
+ ]
+}
