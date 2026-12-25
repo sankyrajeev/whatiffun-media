@@ -50,7 +50,7 @@ The recipe: ONE machine with a steady beat + ONE thing that keeps JUST missing i
 **Idea bank (strike out when used, add three new ones each week):** guillotine drop, a dam wall bursts · spinning propeller in a pipe, the pipe splits · piano hammers, the strings snap · scissors closing on a ribbon of
 cubes, the table collapses · anvil and hammer, the anvil cracks through the floor · stamp press minting coins, a vault door blows open · rotating door that lets out two for one, the room's windows pop · sewing-machine needle,
 the hoop tears · mousetraps snapping, the crate bursts · lightning rod striking on the beat, the bulb explodes · metronome arm batting dice, the case breaks · a clock's minute hand sweeping, the clock face shatters ·
-sawblade in a wooden box, the planks give way · a bell clapper, the bell cracks · bear-trap jaws, the chain breaks · a laser gate that clones, the mirror shatters · windmill sails, the snow globe bursts · bubble wand, one giant bubble pops ·
+~~sawblade in a wooden box, the planks give way~~ (No. 185) · a bell clapper, the bell cracks · bear-trap jaws, the chain breaks · a laser gate that clones, the mirror shatters · windmill sails, the snow globe bursts · bubble wand, one giant bubble pops ·
 drum sticks on a drum, the skin rips · a zip opening and closing, the bag bursts · typewriter keys, the page tears · a frozen lake with a pick swinging, the ice gives way · balance scale that tips at the limit · an hourglass whose neck cuts, the glass bursts.
 
 **📺 YOUTUBE ONLY BETWEEN 13:35 AND 21:00 IST (2026-12-24).** Metricool shares one daily YouTube upload quota among all its users; it is often used up before it resets at 13:30 IST (midnight Pacific), so
