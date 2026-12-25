@@ -1,0 +1,217 @@
+{
+ "title": "What if the Great Pyramid was made of sugar cubes?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "GREAT PYRAMID",
+  "l2": "MADE OF SUGAR?",
+  "img": "sugar-pyramid.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "The Great Pyramid",
+   "l2": "was made of sugar?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "sugar-pyramid.png",
+     "h": 0.85,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "kicker": "THE REAL ONE",
+   "l1": "146 metres tall,",
+   "l2": "2.6M cubic metres",
+   "l2_at": 17,
+   "num": "146 m",
+   "num_at": 14,
+   "art": [
+    {
+     "img": "sugar-pyramid.png",
+     "h": 0.7,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 25,
+   "kicker": "SUGAR CUBES",
+   "l1": "Filling it takes",
+   "l2": "about",
+   "l2_at": 30,
+   "num": "900 billion",
+   "num_at": 31,
+   "art": [
+    {
+     "img": "sugar-cube.png",
+     "h": 0.22,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 1.6,
+     "in_at": 25,
+     "grid": {
+      "n": 24,
+      "cols": 8,
+      "h": 0.13
+     }
+    }
+   ]
+  },
+  {
+   "at": 34,
+   "kicker": "THE SUGAR",
+   "l1": "That's a week of",
+   "l2": "all Earth's sugar.",
+   "l2_at": 39,
+   "num": "3.7 million t",
+   "num_at": 35,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.75,
+     "move": "pulse",
+     "amp": 0.012,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 54,
+   "kicker": "SHARE IT",
+   "l1": "with 8 billion",
+   "l2": "people and it lasts",
+   "l2_at": 63,
+   "num": "21 hours",
+   "num_at": 71,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.7,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 2.4,
+     "out_at": 67
+    },
+    {
+     "img": "clock-stopped.png",
+     "h": 0.7,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.0,
+     "in_at": 67
+    }
+   ]
+  },
+  {
+   "at": 73,
+   "kicker": "DESERT SUN",
+   "l1": "Would it melt?",
+   "l2": "No. Sugar melts at",
+   "l2_at": 80,
+   "num": "186 °C",
+   "num_at": 85,
+   "art": [
+    {
+     "img": "sun-sugar-cube.png",
+     "h": 0.9,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 87,
+   "kicker": "CAIRO SUMMERS",
+   "l1": "peak at only",
+   "l2": "about",
+   "l2_at": 90,
+   "num": "35 °C",
+   "num_at": 92,
+   "art": [
+    {
+     "img": "sun-sugar-cube.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 93,
+   "kicker": "REAL ENEMY",
+   "l1": "Its real enemy:",
+   "l2": "rain.",
+   "l2_at": 97,
+   "num": "2.5 cm a year",
+   "num_at": 101,
+   "art": [
+    {
+     "img": "rain-cloud.png",
+     "h": 0.85,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "kicker": "WASHED AWAY",
+   "l1": "Even at top speed,",
+   "l2": "it would take",
+   "l2_at": 120,
+   "num": "1,300 years",
+   "num_at": 126,
+   "art": [
+    {
+     "img": "sugar-pyramid.png",
+     "h": 0.6,
+     "x": -0.25,
+     "move": "sink",
+     "amp": 0.01,
+     "per": 3.0
+    },
+    {
+     "img": "endless-hair-falling-hourglass.png",
+     "h": 0.55,
+     "x": 0.33,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 129,
+   "kicker": "BUT FIRST",
+   "l1": "The ants would",
+   "l2": "get there first.",
+   "l2_at": 132,
+   "art": [
+    {
+     "img": "ants-sugar-cubes.png",
+     "h": 0.5,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.8
+    }
+   ]
+  }
+ ]
+}
