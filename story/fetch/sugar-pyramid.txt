@@ -1,4 +1,0 @@
-story/sugar-pyramid/art/raw/sugar-pyramid.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/e0be9312-8473-4086-89aa-8d8ce7d08676.png
-story/sugar-pyramid/art/raw/sun-sugar-cube.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/753e4b17-dc59-4b92-9917-66b4797e1b39.png
-story/sugar-pyramid/art/raw/ants-sugar-cubes.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/3cbd8eee-e1b0-4664-bde9-8c6787ee6040.png
-story/sugar-pyramid/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/aa100833-140b-46d7-9aa2-2e5e83d82cd7.mp3
