@@ -1,0 +1,760 @@
+{
+ "text": " What if a mosquito were the size of a horse? A normal mosquito weighs about two and a half milligrams. A horse weighs about 500 kilograms. That's 200 million times heavier. In one meal, a mosquito sips about five millionths of a litre of blood. That's twice its own weight. Scale that up, and one bite takes a thousand litres. You only have about five, so a single bite could drain 200 people. Luckily, it could never take off. Make a mosquito big enough and its wings grow 340,000 times bigger, but its weight grows 200 million times. Every patch of wing now carries almost 600 times more, and it breathes through tiny tubes that only work in small bodies. The biggest insect that ever flew lived 300 million years ago. Its wings were about 70 centimeters across, not even close to a horse. Subscribe for more weird what-ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "word": "a",
+   "start": 0.4,
+   "end": 0.54
+  },
+  {
+   "word": "mosquito",
+   "start": 0.54,
+   "end": 0.98
+  },
+  {
+   "word": "were",
+   "start": 0.98,
+   "end": 1.32
+  },
+  {
+   "word": "the",
+   "start": 1.32,
+   "end": 1.48
+  },
+  {
+   "word": "size",
+   "start": 1.48,
+   "end": 1.74
+  },
+  {
+   "word": "of",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": "a",
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "word": "horse?",
+   "start": 2.06,
+   "end": 2.48
+  },
+  {
+   "word": "A",
+   "start": 3.3,
+   "end": 3.3
+  },
+  {
+   "word": "normal",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "word": "mosquito",
+   "start": 3.6,
+   "end": 4.16
+  },
+  {
+   "word": "weighs",
+   "start": 4.16,
+   "end": 4.5
+  },
+  {
+   "word": "about",
+   "start": 4.5,
+   "end": 4.82
+  },
+  {
+   "word": "two",
+   "start": 4.82,
+   "end": 5.12
+  },
+  {
+   "word": "and",
+   "start": 5.12,
+   "end": 5.24
+  },
+  {
+   "word": "a",
+   "start": 5.24,
+   "end": 5.32
+  },
+  {
+   "word": "half",
+   "start": 5.32,
+   "end": 5.54
+  },
+  {
+   "word": "milligrams.",
+   "start": 5.54,
+   "end": 6.24
+  },
+  {
+   "word": "A",
+   "start": 6.9,
+   "end": 6.96
+  },
+  {
+   "word": "horse",
+   "start": 6.96,
+   "end": 7.36
+  },
+  {
+   "word": "weighs",
+   "start": 7.36,
+   "end": 7.68
+  },
+  {
+   "word": "about",
+   "start": 7.68,
+   "end": 7.98
+  },
+  {
+   "word": "500",
+   "start": 7.98,
+   "end": 8.82
+  },
+  {
+   "word": "kilograms.",
+   "start": 8.82,
+   "end": 9.4
+  },
+  {
+   "word": "That's",
+   "start": 10.14,
+   "end": 10.44
+  },
+  {
+   "word": "200",
+   "start": 10.44,
+   "end": 10.96
+  },
+  {
+   "word": "million",
+   "start": 10.96,
+   "end": 11.5
+  },
+  {
+   "word": "times",
+   "start": 11.5,
+   "end": 12.06
+  },
+  {
+   "word": "heavier.",
+   "start": 12.06,
+   "end": 12.52
+  },
+  {
+   "word": "In",
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "word": "one",
+   "start": 13.3,
+   "end": 13.54
+  },
+  {
+   "word": "meal,",
+   "start": 13.54,
+   "end": 13.9
+  },
+  {
+   "word": "a",
+   "start": 14.2,
+   "end": 14.24
+  },
+  {
+   "word": "mosquito",
+   "start": 14.24,
+   "end": 14.62
+  },
+  {
+   "word": "sips",
+   "start": 14.62,
+   "end": 15.06
+  },
+  {
+   "word": "about",
+   "start": 15.06,
+   "end": 15.36
+  },
+  {
+   "word": "five",
+   "start": 15.36,
+   "end": 15.78
+  },
+  {
+   "word": "millionths",
+   "start": 15.78,
+   "end": 16.44
+  },
+  {
+   "word": "of",
+   "start": 16.44,
+   "end": 16.56
+  },
+  {
+   "word": "a",
+   "start": 16.56,
+   "end": 16.66
+  },
+  {
+   "word": "litre",
+   "start": 16.66,
+   "end": 16.96
+  },
+  {
+   "word": "of",
+   "start": 16.96,
+   "end": 17.14
+  },
+  {
+   "word": "blood.",
+   "start": 17.14,
+   "end": 17.4
+  },
+  {
+   "word": "That's",
+   "start": 17.92,
+   "end": 18.32
+  },
+  {
+   "word": "twice",
+   "start": 18.32,
+   "end": 18.64
+  },
+  {
+   "word": "its",
+   "start": 18.64,
+   "end": 18.9
+  },
+  {
+   "word": "own",
+   "start": 18.9,
+   "end": 19.16
+  },
+  {
+   "word": "weight.",
+   "start": 19.16,
+   "end": 19.58
+  },
+  {
+   "word": "Scale",
+   "start": 20.3,
+   "end": 20.42
+  },
+  {
+   "word": "that",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "word": "up,",
+   "start": 20.68,
+   "end": 20.96
+  },
+  {
+   "word": "and",
+   "start": 21.26,
+   "end": 21.38
+  },
+  {
+   "word": "one",
+   "start": 21.38,
+   "end": 21.64
+  },
+  {
+   "word": "bite",
+   "start": 21.64,
+   "end": 21.94
+  },
+  {
+   "word": "takes",
+   "start": 21.94,
+   "end": 22.22
+  },
+  {
+   "word": "a",
+   "start": 22.22,
+   "end": 22.4
+  },
+  {
+   "word": "thousand",
+   "start": 22.4,
+   "end": 22.86
+  },
+  {
+   "word": "litres.",
+   "start": 22.86,
+   "end": 23.26
+  },
+  {
+   "word": "You",
+   "start": 23.86,
+   "end": 24.08
+  },
+  {
+   "word": "only",
+   "start": 24.08,
+   "end": 24.3
+  },
+  {
+   "word": "have",
+   "start": 24.3,
+   "end": 24.52
+  },
+  {
+   "word": "about",
+   "start": 24.52,
+   "end": 24.8
+  },
+  {
+   "word": "five,",
+   "start": 24.8,
+   "end": 25.22
+  },
+  {
+   "word": "so",
+   "start": 25.48,
+   "end": 25.94
+  },
+  {
+   "word": "a",
+   "start": 25.94,
+   "end": 26.12
+  },
+  {
+   "word": "single",
+   "start": 26.12,
+   "end": 26.42
+  },
+  {
+   "word": "bite",
+   "start": 26.42,
+   "end": 26.76
+  },
+  {
+   "word": "could",
+   "start": 26.76,
+   "end": 27.02
+  },
+  {
+   "word": "drain",
+   "start": 27.02,
+   "end": 27.34
+  },
+  {
+   "word": "200",
+   "start": 27.34,
+   "end": 27.88
+  },
+  {
+   "word": "people.",
+   "start": 27.88,
+   "end": 28.56
+  },
+  {
+   "word": "Luckily,",
+   "start": 28.56,
+   "end": 29.46
+  },
+  {
+   "word": "it",
+   "start": 29.92,
+   "end": 30.04
+  },
+  {
+   "word": "could",
+   "start": 30.04,
+   "end": 30.16
+  },
+  {
+   "word": "never",
+   "start": 30.16,
+   "end": 30.42
+  },
+  {
+   "word": "take",
+   "start": 30.42,
+   "end": 30.72
+  },
+  {
+   "word": "off.",
+   "start": 30.72,
+   "end": 31.18
+  },
+  {
+   "word": "Make",
+   "start": 31.7,
+   "end": 31.92
+  },
+  {
+   "word": "a",
+   "start": 31.92,
+   "end": 32.06
+  },
+  {
+   "word": "mosquito",
+   "start": 32.06,
+   "end": 32.4
+  },
+  {
+   "word": "big",
+   "start": 32.4,
+   "end": 32.76
+  },
+  {
+   "word": "enough",
+   "start": 32.76,
+   "end": 33.04
+  },
+  {
+   "word": "and",
+   "start": 33.04,
+   "end": 33.42
+  },
+  {
+   "word": "its",
+   "start": 33.42,
+   "end": 33.62
+  },
+  {
+   "word": "wings",
+   "start": 33.62,
+   "end": 33.92
+  },
+  {
+   "word": "grow",
+   "start": 33.92,
+   "end": 34.26
+  },
+  {
+   "word": "340",
+   "start": 34.26,
+   "end": 35.24
+  },
+  {
+   "word": ",000",
+   "start": 35.24,
+   "end": 36.02
+  },
+  {
+   "word": "times",
+   "start": 36.02,
+   "end": 36.28
+  },
+  {
+   "word": "bigger,",
+   "start": 36.28,
+   "end": 36.76
+  },
+  {
+   "word": "but",
+   "start": 36.9,
+   "end": 37.42
+  },
+  {
+   "word": "its",
+   "start": 37.42,
+   "end": 37.6
+  },
+  {
+   "word": "weight",
+   "start": 37.6,
+   "end": 37.92
+  },
+  {
+   "word": "grows",
+   "start": 37.92,
+   "end": 38.28
+  },
+  {
+   "word": "200",
+   "start": 38.28,
+   "end": 38.92
+  },
+  {
+   "word": "million",
+   "start": 38.92,
+   "end": 39.24
+  },
+  {
+   "word": "times.",
+   "start": 39.24,
+   "end": 39.92
+  },
+  {
+   "word": "Every",
+   "start": 40.42,
+   "end": 40.8
+  },
+  {
+   "word": "patch",
+   "start": 40.8,
+   "end": 41.04
+  },
+  {
+   "word": "of",
+   "start": 41.04,
+   "end": 41.24
+  },
+  {
+   "word": "wing",
+   "start": 41.24,
+   "end": 41.48
+  },
+  {
+   "word": "now",
+   "start": 41.48,
+   "end": 41.86
+  },
+  {
+   "word": "carries",
+   "start": 41.86,
+   "end": 42.24
+  },
+  {
+   "word": "almost",
+   "start": 42.24,
+   "end": 42.6
+  },
+  {
+   "word": "600",
+   "start": 42.6,
+   "end": 43.1
+  },
+  {
+   "word": "times",
+   "start": 43.1,
+   "end": 43.68
+  },
+  {
+   "word": "more,",
+   "start": 43.68,
+   "end": 44.16
+  },
+  {
+   "word": "and",
+   "start": 44.56,
+   "end": 44.82
+  },
+  {
+   "word": "it",
+   "start": 44.82,
+   "end": 44.98
+  },
+  {
+   "word": "breathes",
+   "start": 44.98,
+   "end": 45.38
+  },
+  {
+   "word": "through",
+   "start": 45.38,
+   "end": 45.64
+  },
+  {
+   "word": "tiny",
+   "start": 45.64,
+   "end": 46.08
+  },
+  {
+   "word": "tubes",
+   "start": 46.08,
+   "end": 46.46
+  },
+  {
+   "word": "that",
+   "start": 46.46,
+   "end": 46.74
+  },
+  {
+   "word": "only",
+   "start": 46.74,
+   "end": 47.06
+  },
+  {
+   "word": "work",
+   "start": 47.06,
+   "end": 47.38
+  },
+  {
+   "word": "in",
+   "start": 47.38,
+   "end": 47.6
+  },
+  {
+   "word": "small",
+   "start": 47.6,
+   "end": 47.92
+  },
+  {
+   "word": "bodies.",
+   "start": 47.92,
+   "end": 48.28
+  },
+  {
+   "word": "The",
+   "start": 48.92,
+   "end": 49.14
+  },
+  {
+   "word": "biggest",
+   "start": 49.14,
+   "end": 49.44
+  },
+  {
+   "word": "insect",
+   "start": 49.44,
+   "end": 49.92
+  },
+  {
+   "word": "that",
+   "start": 49.92,
+   "end": 50.16
+  },
+  {
+   "word": "ever",
+   "start": 50.16,
+   "end": 50.44
+  },
+  {
+   "word": "flew",
+   "start": 50.44,
+   "end": 50.82
+  },
+  {
+   "word": "lived",
+   "start": 50.82,
+   "end": 51.26
+  },
+  {
+   "word": "300",
+   "start": 51.26,
+   "end": 51.88
+  },
+  {
+   "word": "million",
+   "start": 51.88,
+   "end": 52.3
+  },
+  {
+   "word": "years",
+   "start": 52.3,
+   "end": 52.72
+  },
+  {
+   "word": "ago.",
+   "start": 52.72,
+   "end": 53.12
+  },
+  {
+   "word": "Its",
+   "start": 53.12,
+   "end": 53.72
+  },
+  {
+   "word": "wings",
+   "start": 53.72,
+   "end": 54.04
+  },
+  {
+   "word": "were",
+   "start": 54.04,
+   "end": 54.3
+  },
+  {
+   "word": "about",
+   "start": 54.3,
+   "end": 54.54
+  },
+  {
+   "word": "70",
+   "start": 54.54,
+   "end": 55.08
+  },
+  {
+   "word": "centimeters",
+   "start": 55.08,
+   "end": 55.48
+  },
+  {
+   "word": "across,",
+   "start": 55.48,
+   "end": 56.12
+  },
+  {
+   "word": "not",
+   "start": 56.74,
+   "end": 56.84
+  },
+  {
+   "word": "even",
+   "start": 56.84,
+   "end": 57.12
+  },
+  {
+   "word": "close",
+   "start": 57.12,
+   "end": 57.48
+  },
+  {
+   "word": "to",
+   "start": 57.48,
+   "end": 57.76
+  },
+  {
+   "word": "a",
+   "start": 57.76,
+   "end": 57.9
+  },
+  {
+   "word": "horse.",
+   "start": 57.9,
+   "end": 58.24
+  },
+  {
+   "word": "Subscribe",
+   "start": 59.36,
+   "end": 59.44
+  },
+  {
+   "word": "for",
+   "start": 59.44,
+   "end": 59.7
+  },
+  {
+   "word": "more",
+   "start": 59.7,
+   "end": 60.0
+  },
+  {
+   "word": "weird",
+   "start": 60.0,
+   "end": 60.44
+  },
+  {
+   "word": "what",
+   "start": 60.44,
+   "end": 60.72
+  },
+  {
+   "word": "-ifs.",
+   "start": 60.72,
+   "end": 61.22
+  }
+ ]
+}
