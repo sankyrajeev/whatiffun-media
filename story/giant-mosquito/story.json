@@ -1,0 +1,333 @@
+{
+ "title": "What if a mosquito were the size of a horse?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "A MOSQUITO",
+  "l2": "AS BIG AS A HORSE?",
+  "img": "mosquito-flying.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "A mosquito were",
+   "l2": "the size of a horse?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "horse-nervous.png",
+     "h": 0.7,
+     "x": 0.33,
+     "move": "sway",
+     "amp": 0.008,
+     "per": 3.0
+    },
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.6,
+     "x": -0.36,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "kicker": "THE REAL ONE",
+   "l1": "A normal mosquito",
+   "l2": "weighs almost nothing",
+   "l2_at": 13,
+   "num": "2.5 mg",
+   "num_at": 15,
+   "art": [
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.3,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.8
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "kicker": "A HORSE",
+   "l1": "A horse weighs",
+   "l2": "about",
+   "l2_at": 23,
+   "num": "500 kg",
+   "num_at": 24,
+   "art": [
+    {
+     "img": "horse-nervous.png",
+     "h": 0.8,
+     "x": 0,
+     "move": "sway",
+     "amp": 0.008,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 26,
+   "kicker": "SCALE IT UP",
+   "l1": "That's this much",
+   "l2": "heavier.",
+   "l2_at": 30,
+   "num": "200 million ×",
+   "num_at": 27,
+   "art": [
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.95,
+     "x": 0,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 2.0,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 31,
+   "kicker": "ONE MEAL",
+   "l1": "One sip of blood",
+   "l2": "weighs, compared to it:",
+   "l2_at": 45,
+   "num": "2 × its weight",
+   "num_at": 46,
+   "art": [
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.5,
+     "x": -0.25,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9
+    },
+    {
+     "img": "blood-drop.png",
+     "h": 0.3,
+     "x": 0.32,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.4,
+     "in_at": 44
+    }
+   ]
+  },
+  {
+   "at": 50,
+   "kicker": "GIANT BITE",
+   "l1": "One giant bite",
+   "l2": "would take",
+   "l2_at": 55,
+   "num": "1,000 litres",
+   "num_at": 58,
+   "art": [
+    {
+     "img": "blood-drop.png",
+     "h": 0.3,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 1.6,
+     "in_at": 53,
+     "grid": {
+      "n": 24,
+      "cols": 8,
+      "h": 0.13
+     }
+    }
+   ]
+  },
+  {
+   "at": 60,
+   "kicker": "YOU HAVE ABOUT 5",
+   "l1": "One bite could drain",
+   "l2": "a whole crowd.",
+   "l2_at": 70,
+   "num": "200 people",
+   "num_at": 71,
+   "art": [
+    {
+     "img": "smiley-head.png",
+     "h": 0.3,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 1.4,
+     "in_at": 66,
+     "grid": {
+      "n": 40,
+      "cols": 10,
+      "h": 0.1
+     }
+    }
+   ]
+  },
+  {
+   "at": 73,
+   "kicker": "LUCKILY",
+   "l1": "It could never",
+   "l2": "take off.",
+   "l2_at": 76,
+   "art": [
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.7,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9,
+     "out_at": 77
+    },
+    {
+     "img": "mosquito-collapsed.png",
+     "h": 0.6,
+     "x": 0,
+     "move": "sink",
+     "amp": 0.01,
+     "per": 2.0,
+     "in_at": 77
+    }
+   ]
+  },
+  {
+   "at": 79,
+   "kicker": "BIGGER WINGS",
+   "l1": "Its wings grow",
+   "l2": "times bigger…",
+   "l2_at": 90,
+   "num": "340,000 ×",
+   "num_at": 88,
+   "art": [
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.85,
+     "x": 0,
+     "move": "pulse",
+     "amp": 0.012,
+     "per": 1.8
+    }
+   ]
+  },
+  {
+   "at": 92,
+   "kicker": "BUT ITS WEIGHT",
+   "l1": "Its weight grows",
+   "l2": "times.",
+   "l2_at": 98,
+   "num": "200 million ×",
+   "num_at": 96,
+   "art": [
+    {
+     "img": "mosquito-collapsed.png",
+     "h": 0.6,
+     "x": 0,
+     "move": "sink",
+     "amp": 0.012,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 99,
+   "kicker": "TOO HEAVY",
+   "l1": "Each patch of wing",
+   "l2": "carries this much more:",
+   "l2_at": 104,
+   "num": "600 ×",
+   "num_at": 106,
+   "art": [
+    {
+     "img": "mosquito-collapsed.png",
+     "h": 0.62,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 0.5
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "kicker": "OUT OF AIR",
+   "l1": "It breathes through",
+   "l2": "tiny tubes.",
+   "l2_at": 113,
+   "art": [
+    {
+     "img": "mosquito-collapsed.png",
+     "h": 0.62,
+     "x": 0,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 121,
+   "kicker": "THE RECORD",
+   "l1": "Biggest insect ever,",
+   "l2": "300 million years ago",
+   "l2_at": 128,
+   "num": "70 cm wings",
+   "num_at": 136,
+   "art": [
+    {
+     "img": "endless-hair-falling-hourglass.png",
+     "h": 0.6,
+     "x": 0,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.0,
+     "out_at": 132
+    },
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.55,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9,
+     "in_at": 132
+    }
+   ]
+  },
+  {
+   "at": 139,
+   "kicker": "NOT A HORSE",
+   "l1": "Not even close",
+   "l2": "to a horse.",
+   "l2_at": 142,
+   "art": [
+    {
+     "img": "horse-nervous.png",
+     "h": 0.75,
+     "x": 0.2,
+     "move": "sway",
+     "amp": 0.008,
+     "per": 3.0
+    },
+    {
+     "img": "mosquito-flying.png",
+     "h": 0.18,
+     "x": -0.35,
+     "move": "bob",
+     "amp": 0.03,
+     "per": 0.7
+    }
+   ]
+  }
+ ]
+}

@@ -687,7 +687,7 @@
    "end": 55.08
   },
   {
-   "word": "centimeters",
+   "word": "centimetres",
    "start": 55.08,
    "end": 55.48
   },
@@ -747,13 +747,8 @@
    "end": 60.44
   },
   {
-   "word": "what",
+   "word": " what-ifs.",
    "start": 60.44,
-   "end": 60.72
-  },
-  {
-   "word": "-ifs.",
-   "start": 60.72,
    "end": 61.22
   }
  ]

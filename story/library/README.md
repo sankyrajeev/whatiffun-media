@@ -40,3 +40,4 @@ Generic stick figures and props (prepped or raw PNGs with transparency) that any
 - endless-hair-rope-elephants.png — straining stick figure, plaited hair rope over a pulley lifting two worried elephants (raw, endless-hair).
 - endless-hair-falling-hourglass.png — worried stick figure with shoulder-length hair, strands falling out, hourglass by its head (raw, endless-hair).
 - house-3-storey.png, hair-strand.png — three-storey house and a single wavy hair (drawn in code, story/endless-hair/tools/draw_code_art.py).
+- giant-mosquito-mosquito-flying.png (cheeky cartoon mosquito, side view), giant-mosquito-horse-nervous.png (nervous brown cartoon horse), giant-mosquito-mosquito-collapsed.png (exhausted mosquito flat on the ground, dust puffs), giant-mosquito-blood-drop.png (red drop, drawn in code): from giant-mosquito (2026-12-25).
