@@ -1,4 +1,0 @@
-story/giant-mosquito/art/raw/mosquito-flying.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/3d8e23e1-3d7b-4fbc-9b96-035c6069a72c.png
-story/giant-mosquito/art/raw/horse-nervous.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/2c6c9013-2dd7-4766-9e52-374f256c43e3.png
-story/giant-mosquito/art/raw/mosquito-collapsed.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/440e7c26-1a64-4948-b885-e3b762c731cd.png
-story/giant-mosquito/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/f77f5742-4652-40ba-8d63-ddd310527982.mp3
