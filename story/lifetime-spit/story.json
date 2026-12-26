@@ -1,0 +1,241 @@
+{
+ "title": "What if you saved every drop of spit you ever made?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "A LIFETIME OF SPIT",
+  "l2": "IN ONE TRUCK?",
+  "img": "tanker-spit.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "You kept every drop",
+   "l2": "of spit you ever made?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "spit-jar.png",
+     "h": 0.9,
+     "x": 0,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "kicker": "ONE DAY",
+   "l1": "Your mouth makes",
+   "l2": "this much saliva a day",
+   "l2_at": 17,
+   "num": "1 litre",
+   "num_at": 15,
+   "art": [
+    {
+     "img": "spit-jar.png",
+     "h": 0.75,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at": 21,
+   "kicker": "EVERY DAY",
+   "l1": "More than a",
+   "l2": "whole wine bottle",
+   "l2_at": 25,
+   "num": "99% water",
+   "num_at": 33,
+   "art": [
+    {
+     "img": "spit-jar.png",
+     "h": 0.75,
+     "x": 0,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "kicker": "ONE YEAR",
+   "l1": "Keep it in a jar",
+   "l2": "for one year",
+   "l2_at": 41,
+   "num": "365 litres",
+   "num_at": 47,
+   "art": [
+    {
+     "img": "spit-jar.png",
+     "h": 0.7,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 1.6,
+     "out_at": 49
+    },
+    {
+     "img": "bathtub-spit.png",
+     "h": 0.4,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 2.2,
+     "in_at": 49,
+     "grid": {
+      "n": 2,
+      "cols": 2,
+      "h": 0.42
+     }
+    }
+   ]
+  },
+  {
+   "at": 53,
+   "kicker": "80 YEARS",
+   "l1": "Keep going for",
+   "l2": "eighty years",
+   "l2_at": 56,
+   "num": "29,000 litres",
+   "num_at": 62,
+   "art": [
+    {
+     "img": "tanker-spit.png",
+     "h": 0.8,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 1.2,
+     "enter": "rise",
+     "in_at": 64
+    }
+   ]
+  },
+  {
+   "at": 74,
+   "kicker": "THE INTERNET SAYS",
+   "l1": "One lifetime of spit",
+   "l2": "fills two pools",
+   "l2_at": 85,
+   "art": [
+    {
+     "img": "pool-full.png",
+     "h": 0.3,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 2.4,
+     "in_at": 86,
+     "grid": {
+      "n": 2,
+      "cols": 1,
+      "h": 0.34
+     }
+    }
+   ]
+  },
+  {
+   "at": 90,
+   "kicker": "LET'S CHECK",
+   "l1": "One Olympic pool",
+   "l2": "holds",
+   "l2_at": 95,
+   "num": "2.5 million L",
+   "num_at": 96,
+   "art": [
+    {
+     "img": "pool-full.png",
+     "h": 0.55,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 99,
+   "kicker": "YOUR WHOLE LIFE",
+   "l1": "A lifetime of spit",
+   "l2": "fills only",
+   "l2_at": 103,
+   "num": "1%",
+   "num_at": 105,
+   "art": [
+    {
+     "img": "pool-one-percent.png",
+     "h": 0.55,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 108,
+   "kicker": "TWO POOLS?",
+   "l1": "You'd have to drool",
+   "l2": "a full bathtub a day",
+   "l2_at": 115,
+   "num": "171 litres a day",
+   "num_at": 118,
+   "art": [
+    {
+     "img": "bathtub-spit.png",
+     "h": 0.6,
+     "x": 0,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 122,
+   "kicker": "THE REAL ANSWER",
+   "l1": "It takes this many",
+   "l2": "lifetimes for one pool",
+   "l2_at": 129,
+   "num": "86 people",
+   "num_at": 128,
+   "art": [
+    {
+     "img": "pool-one-percent.png",
+     "h": 0.4,
+     "x": 0,
+     "move": "bob",
+     "amp": 0.008,
+     "per": 2.4,
+     "out_at": 128
+    },
+    {
+     "img": "smiley-head.png",
+     "h": 0.1,
+     "x": 0.1,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 1.5,
+     "in_at": 128,
+     "grid": {
+      "n": 86,
+      "cols": 12,
+      "h": 0.07
+     }
+    }
+   ]
+  }
+ ]
+}
