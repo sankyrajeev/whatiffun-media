@@ -1,0 +1,750 @@
+{
+ "text": " What if you saved every drop of spit you ever made? Your mouth makes about 1 litre of saliva a day. That's more than a whole wine bottle every single day. And it's 99% water. Keep it all in a jar for one year and you'd have 365 litres. That's two full bathtubs. Keep going for 80 years and you'd have about 29,000 litres. That's enough to fill a petrol tanker truck with spit. Now, the internet loves to say that one lifetime of saliva could fill two swimming pools. Let's check. An Olympic pool holds 2.5 million litres. Your whole life spit fills about 1% of it. To fill two pools, you'd have to drool a full bathtub every single day. In real life, it would take 86 people, spitting their whole lives, to fill just one pool. Subscribe for more weird what-ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "word": "you",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "word": "saved",
+   "start": 0.6,
+   "end": 1.02
+  },
+  {
+   "word": "every",
+   "start": 1.02,
+   "end": 1.54
+  },
+  {
+   "word": "drop",
+   "start": 1.54,
+   "end": 1.78
+  },
+  {
+   "word": "of",
+   "start": 1.78,
+   "end": 2.12
+  },
+  {
+   "word": "spit",
+   "start": 2.12,
+   "end": 2.3
+  },
+  {
+   "word": "you",
+   "start": 2.3,
+   "end": 2.58
+  },
+  {
+   "word": "ever",
+   "start": 2.58,
+   "end": 2.94
+  },
+  {
+   "word": "made?",
+   "start": 2.94,
+   "end": 3.36
+  },
+  {
+   "word": "Your",
+   "start": 3.9,
+   "end": 4.18
+  },
+  {
+   "word": "mouth",
+   "start": 4.18,
+   "end": 4.5
+  },
+  {
+   "word": "makes",
+   "start": 4.5,
+   "end": 4.78
+  },
+  {
+   "word": "about",
+   "start": 4.78,
+   "end": 5.04
+  },
+  {
+   "word": "1",
+   "start": 5.04,
+   "end": 5.4
+  },
+  {
+   "word": "litre",
+   "start": 5.4,
+   "end": 5.72
+  },
+  {
+   "word": "of",
+   "start": 5.72,
+   "end": 5.86
+  },
+  {
+   "word": "saliva",
+   "start": 5.86,
+   "end": 6.2
+  },
+  {
+   "word": "a",
+   "start": 6.2,
+   "end": 6.58
+  },
+  {
+   "word": "day.",
+   "start": 6.58,
+   "end": 6.9
+  },
+  {
+   "word": "That's",
+   "start": 7.22,
+   "end": 7.72
+  },
+  {
+   "word": "more",
+   "start": 7.72,
+   "end": 7.92
+  },
+  {
+   "word": "than",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "word": "a",
+   "start": 8.08,
+   "end": 8.24
+  },
+  {
+   "word": "whole",
+   "start": 8.24,
+   "end": 8.5
+  },
+  {
+   "word": "wine",
+   "start": 8.5,
+   "end": 8.84
+  },
+  {
+   "word": "bottle",
+   "start": 8.84,
+   "end": 9.18
+  },
+  {
+   "word": "every",
+   "start": 9.18,
+   "end": 9.9
+  },
+  {
+   "word": "single",
+   "start": 9.9,
+   "end": 10.34
+  },
+  {
+   "word": "day.",
+   "start": 10.34,
+   "end": 10.78
+  },
+  {
+   "word": "And",
+   "start": 11.14,
+   "end": 11.32
+  },
+  {
+   "word": "it's",
+   "start": 11.32,
+   "end": 11.56
+  },
+  {
+   "word": "99",
+   "start": 11.56,
+   "end": 12.04
+  },
+  {
+   "word": "%",
+   "start": 12.04,
+   "end": 12.44
+  },
+  {
+   "word": "water.",
+   "start": 12.44,
+   "end": 12.96
+  },
+  {
+   "word": "Keep",
+   "start": 13.52,
+   "end": 13.74
+  },
+  {
+   "word": "it",
+   "start": 13.74,
+   "end": 13.88
+  },
+  {
+   "word": "all",
+   "start": 13.88,
+   "end": 14.04
+  },
+  {
+   "word": "in",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "word": "a",
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "word": "jar",
+   "start": 14.32,
+   "end": 14.58
+  },
+  {
+   "word": "for",
+   "start": 14.58,
+   "end": 14.82
+  },
+  {
+   "word": "one",
+   "start": 14.82,
+   "end": 15.08
+  },
+  {
+   "word": "year",
+   "start": 15.08,
+   "end": 15.42
+  },
+  {
+   "word": "and",
+   "start": 15.42,
+   "end": 15.86
+  },
+  {
+   "word": "you'd",
+   "start": 15.86,
+   "end": 16.08
+  },
+  {
+   "word": "have",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "word": "365",
+   "start": 16.24,
+   "end": 17.32
+  },
+  {
+   "word": "litres.",
+   "start": 17.32,
+   "end": 18.14
+  },
+  {
+   "word": "That's",
+   "start": 18.68,
+   "end": 19.1
+  },
+  {
+   "word": "two",
+   "start": 19.1,
+   "end": 19.38
+  },
+  {
+   "word": "full",
+   "start": 19.38,
+   "end": 19.78
+  },
+  {
+   "word": "bathtubs.",
+   "start": 19.78,
+   "end": 20.4
+  },
+  {
+   "word": "Keep",
+   "start": 21.0,
+   "end": 21.26
+  },
+  {
+   "word": "going",
+   "start": 21.26,
+   "end": 21.56
+  },
+  {
+   "word": "for",
+   "start": 21.56,
+   "end": 21.78
+  },
+  {
+   "word": "80",
+   "start": 21.78,
+   "end": 22.06
+  },
+  {
+   "word": "years",
+   "start": 22.06,
+   "end": 22.52
+  },
+  {
+   "word": "and",
+   "start": 22.52,
+   "end": 22.98
+  },
+  {
+   "word": "you'd",
+   "start": 22.98,
+   "end": 23.2
+  },
+  {
+   "word": "have",
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "word": "about",
+   "start": 23.36,
+   "end": 23.62
+  },
+  {
+   "word": "29",
+   "start": 23.62,
+   "end": 24.26
+  },
+  {
+   "word": ",000",
+   "start": 24.26,
+   "end": 24.92
+  },
+  {
+   "word": "litres.",
+   "start": 24.92,
+   "end": 25.28
+  },
+  {
+   "word": "That's",
+   "start": 25.58,
+   "end": 26.2
+  },
+  {
+   "word": "enough",
+   "start": 26.2,
+   "end": 26.4
+  },
+  {
+   "word": "to",
+   "start": 26.4,
+   "end": 26.62
+  },
+  {
+   "word": "fill",
+   "start": 26.62,
+   "end": 26.76
+  },
+  {
+   "word": "a",
+   "start": 26.76,
+   "end": 26.92
+  },
+  {
+   "word": "petrol",
+   "start": 26.92,
+   "end": 27.26
+  },
+  {
+   "word": "tanker",
+   "start": 27.26,
+   "end": 27.58
+  },
+  {
+   "word": "truck",
+   "start": 27.58,
+   "end": 28.08
+  },
+  {
+   "word": "with",
+   "start": 28.08,
+   "end": 28.76
+  },
+  {
+   "word": "spit.",
+   "start": 28.76,
+   "end": 29.3
+  },
+  {
+   "word": "Now,",
+   "start": 29.3,
+   "end": 30.28
+  },
+  {
+   "word": "the",
+   "start": 30.44,
+   "end": 30.6
+  },
+  {
+   "word": "internet",
+   "start": 30.6,
+   "end": 30.88
+  },
+  {
+   "word": "loves",
+   "start": 30.88,
+   "end": 31.26
+  },
+  {
+   "word": "to",
+   "start": 31.26,
+   "end": 31.54
+  },
+  {
+   "word": "say",
+   "start": 31.54,
+   "end": 31.8
+  },
+  {
+   "word": "that",
+   "start": 31.8,
+   "end": 31.98
+  },
+  {
+   "word": "one",
+   "start": 31.98,
+   "end": 32.28
+  },
+  {
+   "word": "lifetime",
+   "start": 32.28,
+   "end": 32.72
+  },
+  {
+   "word": "of",
+   "start": 32.72,
+   "end": 32.94
+  },
+  {
+   "word": "saliva",
+   "start": 32.94,
+   "end": 33.32
+  },
+  {
+   "word": "could",
+   "start": 33.32,
+   "end": 33.74
+  },
+  {
+   "word": "fill",
+   "start": 33.74,
+   "end": 33.98
+  },
+  {
+   "word": "two",
+   "start": 33.98,
+   "end": 34.3
+  },
+  {
+   "word": "swimming",
+   "start": 34.3,
+   "end": 34.7
+  },
+  {
+   "word": "pools.",
+   "start": 34.7,
+   "end": 35.1
+  },
+  {
+   "word": "Let's",
+   "start": 35.58,
+   "end": 35.86
+  },
+  {
+   "word": "check.",
+   "start": 35.86,
+   "end": 36.12
+  },
+  {
+   "word": "An",
+   "start": 36.82,
+   "end": 36.9
+  },
+  {
+   "word": "Olympic",
+   "start": 36.9,
+   "end": 37.24
+  },
+  {
+   "word": "pool",
+   "start": 37.24,
+   "end": 37.58
+  },
+  {
+   "word": "holds",
+   "start": 37.58,
+   "end": 38.0
+  },
+  {
+   "word": "2",
+   "start": 38.0,
+   "end": 38.3
+  },
+  {
+   "word": ".5",
+   "start": 38.3,
+   "end": 38.74
+  },
+  {
+   "word": "million",
+   "start": 38.74,
+   "end": 39.08
+  },
+  {
+   "word": "litres.",
+   "start": 39.08,
+   "end": 39.62
+  },
+  {
+   "word": "Your",
+   "start": 40.24,
+   "end": 40.46
+  },
+  {
+   "word": "whole",
+   "start": 40.46,
+   "end": 40.76
+  },
+  {
+   "word": "life",
+   "start": 40.76,
+   "end": 41.02
+  },
+  {
+   "word": "spit",
+   "start": 41.02,
+   "end": 41.44
+  },
+  {
+   "word": "fills",
+   "start": 41.44,
+   "end": 41.9
+  },
+  {
+   "word": "about",
+   "start": 41.9,
+   "end": 42.14
+  },
+  {
+   "word": "1",
+   "start": 42.14,
+   "end": 42.48
+  },
+  {
+   "word": "%",
+   "start": 42.48,
+   "end": 42.76
+  },
+  {
+   "word": "of",
+   "start": 42.76,
+   "end": 43.0
+  },
+  {
+   "word": "it.",
+   "start": 43.0,
+   "end": 43.24
+  },
+  {
+   "word": "To",
+   "start": 43.7,
+   "end": 43.84
+  },
+  {
+   "word": "fill",
+   "start": 43.84,
+   "end": 44.02
+  },
+  {
+   "word": "two",
+   "start": 44.02,
+   "end": 44.34
+  },
+  {
+   "word": "pools,",
+   "start": 44.34,
+   "end": 44.7
+  },
+  {
+   "word": "you'd",
+   "start": 44.92,
+   "end": 45.18
+  },
+  {
+   "word": "have",
+   "start": 45.18,
+   "end": 45.3
+  },
+  {
+   "word": "to",
+   "start": 45.3,
+   "end": 45.48
+  },
+  {
+   "word": "drool",
+   "start": 45.48,
+   "end": 45.78
+  },
+  {
+   "word": "a",
+   "start": 45.78,
+   "end": 45.98
+  },
+  {
+   "word": "full",
+   "start": 45.98,
+   "end": 46.28
+  },
+  {
+   "word": "bathtub",
+   "start": 46.28,
+   "end": 46.84
+  },
+  {
+   "word": "every",
+   "start": 46.84,
+   "end": 47.36
+  },
+  {
+   "word": "single",
+   "start": 47.36,
+   "end": 47.78
+  },
+  {
+   "word": "day.",
+   "start": 47.78,
+   "end": 48.14
+  },
+  {
+   "word": "In",
+   "start": 48.76,
+   "end": 48.92
+  },
+  {
+   "word": "real",
+   "start": 48.92,
+   "end": 49.12
+  },
+  {
+   "word": "life,",
+   "start": 49.12,
+   "end": 49.52
+  },
+  {
+   "word": "it",
+   "start": 49.68,
+   "end": 49.88
+  },
+  {
+   "word": "would",
+   "start": 49.88,
+   "end": 50.0
+  },
+  {
+   "word": "take",
+   "start": 50.0,
+   "end": 50.26
+  },
+  {
+   "word": "86",
+   "start": 50.26,
+   "end": 50.82
+  },
+  {
+   "word": "people,",
+   "start": 50.82,
+   "end": 51.36
+  },
+  {
+   "word": "spitting",
+   "start": 51.6,
+   "end": 51.9
+  },
+  {
+   "word": "their",
+   "start": 51.9,
+   "end": 52.2
+  },
+  {
+   "word": "whole",
+   "start": 52.2,
+   "end": 52.52
+  },
+  {
+   "word": "lives,",
+   "start": 52.52,
+   "end": 52.9
+  },
+  {
+   "word": "to",
+   "start": 53.18,
+   "end": 53.36
+  },
+  {
+   "word": "fill",
+   "start": 53.36,
+   "end": 53.6
+  },
+  {
+   "word": "just",
+   "start": 53.6,
+   "end": 53.9
+  },
+  {
+   "word": "one",
+   "start": 53.9,
+   "end": 54.24
+  },
+  {
+   "word": "pool.",
+   "start": 54.24,
+   "end": 54.66
+  },
+  {
+   "word": "Subscribe",
+   "start": 55.42,
+   "end": 55.86
+  },
+  {
+   "word": "for",
+   "start": 55.86,
+   "end": 56.14
+  },
+  {
+   "word": "more",
+   "start": 56.14,
+   "end": 56.44
+  },
+  {
+   "word": "weird",
+   "start": 56.44,
+   "end": 56.84
+  },
+  {
+   "word": "what",
+   "start": 56.84,
+   "end": 57.18
+  },
+  {
+   "word": "-ifs.",
+   "start": 57.18,
+   "end": 57.7
+  }
+ ]
+}
