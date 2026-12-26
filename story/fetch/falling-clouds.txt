@@ -1,4 +1,0 @@
-story/falling-clouds/art/raw/cloud-elephants.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/fa9b6e64-ef15-4e49-89d0-26d459cd0087.png
-story/falling-clouds/art/raw/lake-in-sky.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/73f01197-41a5-43c7-8709-2f2d346f2cb3.png
-story/falling-clouds/art/raw/puddle-shrug.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/f5f8e563-6f51-465a-9209-a4877b730350.png
-story/falling-clouds/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/22e53529-2775-43f1-aba7-d7c64797e935.mp3
