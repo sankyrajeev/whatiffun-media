@@ -1,4 +1,0 @@
-story/lifetime-spit/art/raw/spit-jar.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/68535974-00c1-4d3d-bdbe-78697369d2e0.png
-story/lifetime-spit/art/raw/bathtub-spit.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/4b4a260a-95d8-40b7-8fcf-68a22e704543.png
-story/lifetime-spit/art/raw/tanker-spit.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/97801fad-a7b9-4286-b150-4c3e55e9d185.png
-story/lifetime-spit/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/967d9392-5479-4647-ad2a-805305a2c0a9.mp3
