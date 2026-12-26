@@ -1,0 +1,790 @@
+{
+ "text": " What if every cloud on Earth fell out of the sky at once? One puffy white cloud weighs about 500 tonnes. That's a hundred elephants floating over your head. Now add up every cloud on the planet, plus the invisible water vapour around them. The sky holds about 12,900 cubic kilometres of water, nearly 13 trillion tonnes, a whole Lake Superior hanging above us. So, let it go. All of it, at the same moment. Every roof on Earth gets hit in the same second. The water crashes down, then spreads out across the whole planet. So how deep is the flood? Two and a half centimetres, barely over the soles of your shoes. The oceans rise less than four centimetres, and the whole sky is clear and blue. But not for long. The sun lifts the water straight back up and in about 10 days the clouds are back. Subscribe for more weird what ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "if",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": "every",
+   "start": 0.4,
+   "end": 0.88
+  },
+  {
+   "word": "cloud",
+   "start": 0.88,
+   "end": 1.16
+  },
+  {
+   "word": "on",
+   "start": 1.16,
+   "end": 1.38
+  },
+  {
+   "word": "Earth",
+   "start": 1.38,
+   "end": 1.7
+  },
+  {
+   "word": "fell",
+   "start": 1.7,
+   "end": 2.06
+  },
+  {
+   "word": "out",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": "of",
+   "start": 2.24,
+   "end": 2.36
+  },
+  {
+   "word": "the",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": "sky",
+   "start": 2.48,
+   "end": 2.78
+  },
+  {
+   "word": "at",
+   "start": 2.78,
+   "end": 2.96
+  },
+  {
+   "word": "once?",
+   "start": 2.96,
+   "end": 3.4
+  },
+  {
+   "word": "One",
+   "start": 4.12,
+   "end": 4.42
+  },
+  {
+   "word": "puffy",
+   "start": 4.42,
+   "end": 4.84
+  },
+  {
+   "word": "white",
+   "start": 4.84,
+   "end": 5.16
+  },
+  {
+   "word": "cloud",
+   "start": 5.16,
+   "end": 5.6
+  },
+  {
+   "word": "weighs",
+   "start": 5.6,
+   "end": 5.9
+  },
+  {
+   "word": "about",
+   "start": 5.9,
+   "end": 6.22
+  },
+  {
+   "word": "500",
+   "start": 6.22,
+   "end": 6.9
+  },
+  {
+   "word": "tonnes.",
+   "start": 6.9,
+   "end": 7.44
+  },
+  {
+   "word": "That's",
+   "start": 8.08,
+   "end": 8.38
+  },
+  {
+   "word": "a",
+   "start": 8.38,
+   "end": 8.48
+  },
+  {
+   "word": "hundred",
+   "start": 8.48,
+   "end": 8.84
+  },
+  {
+   "word": "elephants",
+   "start": 8.84,
+   "end": 9.42
+  },
+  {
+   "word": "floating",
+   "start": 9.42,
+   "end": 9.76
+  },
+  {
+   "word": "over",
+   "start": 9.76,
+   "end": 10.12
+  },
+  {
+   "word": "your",
+   "start": 10.12,
+   "end": 10.3
+  },
+  {
+   "word": "head.",
+   "start": 10.3,
+   "end": 10.62
+  },
+  {
+   "word": "Now",
+   "start": 11.26,
+   "end": 11.54
+  },
+  {
+   "word": "add",
+   "start": 11.54,
+   "end": 11.84
+  },
+  {
+   "word": "up",
+   "start": 11.84,
+   "end": 12.02
+  },
+  {
+   "word": "every",
+   "start": 12.02,
+   "end": 12.4
+  },
+  {
+   "word": "cloud",
+   "start": 12.4,
+   "end": 12.7
+  },
+  {
+   "word": "on",
+   "start": 12.7,
+   "end": 12.88
+  },
+  {
+   "word": "the",
+   "start": 12.88,
+   "end": 13.0
+  },
+  {
+   "word": "planet,",
+   "start": 13.0,
+   "end": 13.36
+  },
+  {
+   "word": "plus",
+   "start": 13.7,
+   "end": 13.9
+  },
+  {
+   "word": "the",
+   "start": 13.9,
+   "end": 14.16
+  },
+  {
+   "word": "invisible",
+   "start": 14.16,
+   "end": 14.54
+  },
+  {
+   "word": "water",
+   "start": 14.54,
+   "end": 15.0
+  },
+  {
+   "word": "vapour",
+   "start": 15.0,
+   "end": 15.36
+  },
+  {
+   "word": "around",
+   "start": 15.36,
+   "end": 15.7
+  },
+  {
+   "word": "them.",
+   "start": 15.7,
+   "end": 16.08
+  },
+  {
+   "word": "The",
+   "start": 16.56,
+   "end": 16.68
+  },
+  {
+   "word": "sky",
+   "start": 16.68,
+   "end": 17.04
+  },
+  {
+   "word": "holds",
+   "start": 17.04,
+   "end": 17.44
+  },
+  {
+   "word": "about",
+   "start": 17.44,
+   "end": 17.7
+  },
+  {
+   "word": "12",
+   "start": 17.7,
+   "end": 18.12
+  },
+  {
+   "word": ",900",
+   "start": 18.12,
+   "end": 19.1
+  },
+  {
+   "word": "cubic",
+   "start": 19.1,
+   "end": 19.58
+  },
+  {
+   "word": "kilometres",
+   "start": 19.58,
+   "end": 20.08
+  },
+  {
+   "word": "of",
+   "start": 20.08,
+   "end": 20.42
+  },
+  {
+   "word": "water,",
+   "start": 20.42,
+   "end": 20.78
+  },
+  {
+   "word": "nearly",
+   "start": 21.26,
+   "end": 21.46
+  },
+  {
+   "word": "13",
+   "start": 21.46,
+   "end": 22.14
+  },
+  {
+   "word": "trillion",
+   "start": 22.14,
+   "end": 22.62
+  },
+  {
+   "word": "tonnes,",
+   "start": 22.62,
+   "end": 23.1
+  },
+  {
+   "word": "a",
+   "start": 23.68,
+   "end": 23.84
+  },
+  {
+   "word": "whole",
+   "start": 23.84,
+   "end": 24.14
+  },
+  {
+   "word": "Lake",
+   "start": 24.14,
+   "end": 24.38
+  },
+  {
+   "word": "Superior",
+   "start": 24.38,
+   "end": 25.0
+  },
+  {
+   "word": "hanging",
+   "start": 25.0,
+   "end": 25.54
+  },
+  {
+   "word": "above",
+   "start": 25.54,
+   "end": 25.9
+  },
+  {
+   "word": "us.",
+   "start": 25.9,
+   "end": 26.32
+  },
+  {
+   "word": "So,",
+   "start": 26.32,
+   "end": 27.12
+  },
+  {
+   "word": "let",
+   "start": 27.36,
+   "end": 27.64
+  },
+  {
+   "word": "it",
+   "start": 27.64,
+   "end": 27.82
+  },
+  {
+   "word": "go.",
+   "start": 27.82,
+   "end": 28.14
+  },
+  {
+   "word": "All",
+   "start": 28.5,
+   "end": 28.74
+  },
+  {
+   "word": "of",
+   "start": 28.74,
+   "end": 28.88
+  },
+  {
+   "word": "it,",
+   "start": 28.88,
+   "end": 29.06
+  },
+  {
+   "word": "at",
+   "start": 29.24,
+   "end": 29.4
+  },
+  {
+   "word": "the",
+   "start": 29.4,
+   "end": 29.56
+  },
+  {
+   "word": "same",
+   "start": 29.56,
+   "end": 29.82
+  },
+  {
+   "word": "moment.",
+   "start": 29.82,
+   "end": 30.26
+  },
+  {
+   "word": "Every",
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "word": "roof",
+   "start": 31.08,
+   "end": 31.34
+  },
+  {
+   "word": "on",
+   "start": 31.34,
+   "end": 31.58
+  },
+  {
+   "word": "Earth",
+   "start": 31.58,
+   "end": 31.86
+  },
+  {
+   "word": "gets",
+   "start": 31.86,
+   "end": 32.12
+  },
+  {
+   "word": "hit",
+   "start": 32.12,
+   "end": 32.42
+  },
+  {
+   "word": "in",
+   "start": 32.42,
+   "end": 32.6
+  },
+  {
+   "word": "the",
+   "start": 32.6,
+   "end": 32.76
+  },
+  {
+   "word": "same",
+   "start": 32.76,
+   "end": 33.0
+  },
+  {
+   "word": "second.",
+   "start": 33.0,
+   "end": 33.48
+  },
+  {
+   "word": "The",
+   "start": 33.96,
+   "end": 34.08
+  },
+  {
+   "word": "water",
+   "start": 34.08,
+   "end": 34.4
+  },
+  {
+   "word": "crashes",
+   "start": 34.4,
+   "end": 34.92
+  },
+  {
+   "word": "down,",
+   "start": 34.92,
+   "end": 35.36
+  },
+  {
+   "word": "then",
+   "start": 35.62,
+   "end": 35.76
+  },
+  {
+   "word": "spreads",
+   "start": 35.76,
+   "end": 36.14
+  },
+  {
+   "word": "out",
+   "start": 36.14,
+   "end": 36.46
+  },
+  {
+   "word": "across",
+   "start": 36.46,
+   "end": 36.7
+  },
+  {
+   "word": "the",
+   "start": 36.7,
+   "end": 36.96
+  },
+  {
+   "word": "whole",
+   "start": 36.96,
+   "end": 37.22
+  },
+  {
+   "word": "planet.",
+   "start": 37.22,
+   "end": 37.6
+  },
+  {
+   "word": "So",
+   "start": 38.52,
+   "end": 38.66
+  },
+  {
+   "word": "how",
+   "start": 38.66,
+   "end": 39.02
+  },
+  {
+   "word": "deep",
+   "start": 39.02,
+   "end": 39.3
+  },
+  {
+   "word": "is",
+   "start": 39.3,
+   "end": 39.52
+  },
+  {
+   "word": "the",
+   "start": 39.52,
+   "end": 39.68
+  },
+  {
+   "word": "flood?",
+   "start": 39.68,
+   "end": 39.92
+  },
+  {
+   "word": "Two",
+   "start": 40.58,
+   "end": 40.78
+  },
+  {
+   "word": "and",
+   "start": 40.78,
+   "end": 40.9
+  },
+  {
+   "word": "a",
+   "start": 40.9,
+   "end": 41.0
+  },
+  {
+   "word": "half",
+   "start": 41.0,
+   "end": 41.22
+  },
+  {
+   "word": "centimetres,",
+   "start": 41.22,
+   "end": 42.0
+  },
+  {
+   "word": "barely",
+   "start": 42.44,
+   "end": 42.7
+  },
+  {
+   "word": "over",
+   "start": 42.7,
+   "end": 43.04
+  },
+  {
+   "word": "the",
+   "start": 43.04,
+   "end": 43.24
+  },
+  {
+   "word": "soles",
+   "start": 43.24,
+   "end": 43.58
+  },
+  {
+   "word": "of",
+   "start": 43.58,
+   "end": 43.68
+  },
+  {
+   "word": "your",
+   "start": 43.68,
+   "end": 43.84
+  },
+  {
+   "word": "shoes.",
+   "start": 43.84,
+   "end": 44.22
+  },
+  {
+   "word": "The",
+   "start": 44.76,
+   "end": 44.9
+  },
+  {
+   "word": "oceans",
+   "start": 44.9,
+   "end": 45.24
+  },
+  {
+   "word": "rise",
+   "start": 45.24,
+   "end": 45.64
+  },
+  {
+   "word": "less",
+   "start": 45.64,
+   "end": 45.94
+  },
+  {
+   "word": "than",
+   "start": 45.94,
+   "end": 46.2
+  },
+  {
+   "word": "four",
+   "start": 46.2,
+   "end": 46.46
+  },
+  {
+   "word": "centimetres,",
+   "start": 46.46,
+   "end": 47.22
+  },
+  {
+   "word": "and",
+   "start": 47.6,
+   "end": 47.82
+  },
+  {
+   "word": "the",
+   "start": 47.82,
+   "end": 47.96
+  },
+  {
+   "word": "whole",
+   "start": 47.96,
+   "end": 48.2
+  },
+  {
+   "word": "sky",
+   "start": 48.2,
+   "end": 48.58
+  },
+  {
+   "word": "is",
+   "start": 48.58,
+   "end": 48.94
+  },
+  {
+   "word": "clear",
+   "start": 48.94,
+   "end": 49.26
+  },
+  {
+   "word": "and",
+   "start": 49.26,
+   "end": 49.62
+  },
+  {
+   "word": "blue.",
+   "start": 49.62,
+   "end": 49.92
+  },
+  {
+   "word": "But",
+   "start": 49.92,
+   "end": 50.76
+  },
+  {
+   "word": "not",
+   "start": 50.76,
+   "end": 50.92
+  },
+  {
+   "word": "for",
+   "start": 50.92,
+   "end": 51.1
+  },
+  {
+   "word": "long.",
+   "start": 51.1,
+   "end": 51.38
+  },
+  {
+   "word": "The",
+   "start": 51.9,
+   "end": 52.04
+  },
+  {
+   "word": "sun",
+   "start": 52.04,
+   "end": 52.28
+  },
+  {
+   "word": "lifts",
+   "start": 52.28,
+   "end": 52.66
+  },
+  {
+   "word": "the",
+   "start": 52.66,
+   "end": 52.86
+  },
+  {
+   "word": "water",
+   "start": 52.86,
+   "end": 53.18
+  },
+  {
+   "word": "straight",
+   "start": 53.18,
+   "end": 53.56
+  },
+  {
+   "word": "back",
+   "start": 53.56,
+   "end": 53.82
+  },
+  {
+   "word": "up",
+   "start": 53.82,
+   "end": 54.12
+  },
+  {
+   "word": "and",
+   "start": 54.12,
+   "end": 54.56
+  },
+  {
+   "word": "in",
+   "start": 54.56,
+   "end": 54.66
+  },
+  {
+   "word": "about",
+   "start": 54.66,
+   "end": 54.92
+  },
+  {
+   "word": "10",
+   "start": 54.92,
+   "end": 55.24
+  },
+  {
+   "word": "days",
+   "start": 55.24,
+   "end": 55.68
+  },
+  {
+   "word": "the",
+   "start": 55.68,
+   "end": 56.08
+  },
+  {
+   "word": "clouds",
+   "start": 56.08,
+   "end": 56.34
+  },
+  {
+   "word": "are",
+   "start": 56.34,
+   "end": 56.54
+  },
+  {
+   "word": "back.",
+   "start": 56.54,
+   "end": 56.88
+  },
+  {
+   "word": "Subscribe",
+   "start": 57.6,
+   "end": 58.04
+  },
+  {
+   "word": "for",
+   "start": 58.04,
+   "end": 58.34
+  },
+  {
+   "word": "more",
+   "start": 58.34,
+   "end": 58.64
+  },
+  {
+   "word": "weird",
+   "start": 58.64,
+   "end": 59.0
+  },
+  {
+   "word": "what",
+   "start": 59.0,
+   "end": 59.26
+  },
+  {
+   "word": "ifs.",
+   "start": 59.26,
+   "end": 59.74
+  }
+ ]
+}
