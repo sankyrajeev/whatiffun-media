@@ -614,5 +614,9 @@
   "183": {
     "answer": "elephant, rabbit, octopus",
     "what": "three animals made only of movement: every single frame is random gold tiles, so they vanish the moment you pause"
+  },
+  "186": {
+    "answer": "C7",
+    "what": "the spiral that pours inward: all 56 discs ride the same ripple, but only the disc in C7 spins the other way, so its spiral sucks inward while the other 55 pour outward"
   }
 }

@@ -1,0 +1,4 @@
+1. motion: majority OUTWARD | odd cells found: ['C7'] | weakest/median |div| = 0.52
+2. stills: rank of C7 among 56 by single-frame anomaly in 12 stills: [52, 9, 2, 50, 33, 4, 2, 51, 34, 9, 1, 41] | median 21 | most anomalous per still: ['F2', 'C6', 'B7', 'E3', 'F2', 'G1', 'B7', 'B8', 'E2', 'F1', 'C7', 'B8']
+3. 720p/1.5 Mbps: odd cells found: ['C7'] | margin 0.36
+PASS
