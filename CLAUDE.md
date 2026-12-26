@@ -49,7 +49,7 @@ The recipe: ONE machine with a steady beat + ONE thing that keeps JUST missing i
 6. Check: count curve, first-hit time, near misses, loudness per second, then the blind review (must beat No. 184, see above).
 **Idea bank (strike out when used, add three new ones each week):** guillotine drop, a dam wall bursts · spinning propeller in a pipe, the pipe splits · piano hammers, the strings snap · scissors closing on a ribbon of
 cubes, the table collapses · anvil and hammer, the anvil cracks through the floor · stamp press minting coins, a vault door blows open · rotating door that lets out two for one, the room's windows pop · sewing-machine needle,
-the hoop tears · mousetraps snapping, the crate bursts · lightning rod striking on the beat, the bulb explodes · metronome arm batting dice, the case breaks · a clock's minute hand sweeping, the clock face shatters ·
+the hoop tears · mousetraps snapping, the crate bursts · lightning rod striking on the beat, the bulb explodes · metronome arm batting dice, the case breaks · ~~a clock's minute hand sweeping, the clock face shatters~~ (No. 187) ·
 ~~sawblade in a wooden box, the planks give way~~ (No. 185) · a bell clapper, the bell cracks · bear-trap jaws, the chain breaks · a laser gate that clones, the mirror shatters · windmill sails, the snow globe bursts · bubble wand, one giant bubble pops ·
 drum sticks on a drum, the skin rips · a zip opening and closing, the bag bursts · typewriter keys, the page tears · a frozen lake with a pick swinging, the ice gives way · balance scale that tips at the limit · an hourglass whose neck cuts, the glass bursts.
 
