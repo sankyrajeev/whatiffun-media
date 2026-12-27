@@ -1,5 +1,5 @@
 {
- "text": " What if everyone on Earth boiled a kettle at the same time? That's eight billion kettles, all clicking on at once. A British kettle pulls about two and a half thousand watts. Add them up and you need 20 trillion watts, right now. The whole world only uses about three and a half trillion on average. You just asked for six times more. Power stations can't speed up that fast. The grid stumbles, safety switches trip and the lights go out across the planet. Here's the weird part. The tea barely matters. Boiling all that water takes about 1% of a single day's electricity. It's the timing that breaks it. And Britain has nearly done this. In 1990, after England's World Cup penalty shootout, demand jumped by over a million kettlesworth. So engineers watch the TV schedule, and a power station hidden inside a Welsh mountain is ready to kick in within seconds. Subscribe for more weird what-ifs.",
+ "text": "What if everyone on Earth boiled a kettle at the same time? That's eight billion kettles, all clicking on at once. A British kettle pulls about two and a half thousand watts. Add them up and you need 20 trillion watts, right now. The whole world only uses about three and a half trillion on average. You just asked for six times more. Power stations can't speed up that fast. The grid stumbles, safety switches trip and the lights go out across the planet. Here's the weird part. The tea barely matters. Boiling all that water takes about 1% of a single day's electricity. It's the timing that breaks it. And Britain has nearly done this. In 1990, after England's World Cup penalty shoot-out, demand jumped by over a million kettles' worth. So engineers watch the TV schedule, and a power station hidden inside a Welsh mountain is ready to kick in within seconds. Subscribe for more weird what-ifs.",
  "words": [
   {
    "word": "What",
@@ -492,13 +492,8 @@
    "end": 35.72
   },
   {
-   "word": "1",
+   "word": "1%",
    "start": 35.72,
-   "end": 36.12
-  },
-  {
-   "word": "%",
-   "start": 36.12,
    "end": 36.46
   },
   {
@@ -622,7 +617,7 @@
    "end": 46.02
   },
   {
-   "word": "shootout,",
+   "word": "shoot-out,",
    "start": 46.02,
    "end": 46.56
   },
@@ -657,7 +652,7 @@
    "end": 48.78
   },
   {
-   "word": "kettlesworth.",
+   "word": "kettles' worth.",
    "start": 48.78,
    "end": 49.56
   },
@@ -792,13 +787,8 @@
    "end": 59.92
   },
   {
-   "word": "what",
+   "word": "what-ifs.",
    "start": 59.92,
-   "end": 60.3
-  },
-  {
-   "word": "-ifs.",
-   "start": 60.3,
    "end": 60.84
   }
  ]
