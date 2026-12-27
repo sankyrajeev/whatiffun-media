@@ -1,4 +1,0 @@
-story/kettle-world/art/raw/kettle-happy.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/f53de876-a1e1-4593-8021-2189a64363be.png
-story/kettle-world/art/raw/pylon-sparks.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/ed27562a-1899-491d-bba7-a3e6456fd9f6.png
-story/kettle-world/art/raw/mountain-tv.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/1ca52343-054f-4362-b1d5-bda43b90fc84.png
-story/kettle-world/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/ea6be199-d77e-417a-98f9-70cffa634a05.mp3
