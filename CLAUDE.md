@@ -30,6 +30,11 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
    A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
 
+**⛔ MULTIPLY IS STOPPED (owner, 2026-12-27: "The ball split videos are horrible").** Nos. 184, 185, 187, 188. No more balls, dice or coins splitting in a machine until something breaks, in any form; the "last fixed round" (Nos. 189-190) is
+cancelled. This overrides every MULTIPLY line in this file, including rule 4 above and the 2026-12-28 changes list. 18:00 is now a second 3D SPOT IT under rules 1-3, a different object, pattern and colour from the 13:00 one; if it fails the review,
+skip the slot and tell the owner. Lesson: three of the four got 1.7-2.1k plays and 0-1 comments even though the blind reviews kept scoring them higher (No. 188: 8 vs 5). Beating our own weak reel is not a pass: compare against a real hit.
+The block below is history only.
+
 **💥 MULTIPLY, daily at 18:00 (owner, 2026-12-24). First: No. 184 axe-tank, code `src/2026-12-24-axe-tank/` (sim.c physics + launch search, build.py break and loop, scene.js, compose.py).**
 The recipe: ONE machine with a steady beat + ONE thing that keeps JUST missing it + a limit on screen + every hit multiplies + the limit breaks something for real + a seamless loop.
 1. Big live count at the top, one line under it naming the stake ("THE GLASS BREAKS AT 1,000"). No other text but @whatiffun.
