@@ -1,0 +1,29 @@
+art=open('art.js').read().split("if(typeof module")[0]
+html='''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Fake captain design sheet</title>
+<meta name="claude:search" content="Character and colour design sheet for a vintage ink cartoon set in 1906 Germany. Shows seven figures from the front and side, three backgrounds and a locked eight-colour palette, all drawn in code. Also known as a model sheet or turnaround sheet.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@450;700&display=swap">
+<style>:root{color-scheme:light;--ink:#17130F;--paper:#EFE2C4;--blue:#2B4A6F;--stone:#9A917C;--yellow:#F4C543;--red:#D8352A}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--paper);color:var(--ink);font:450 16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(32px,6.4vw,52px)}h2{font-size:clamp(28px,5vw,40px)}h3{font-size:21px}p{margin:6px 0 0;max-width:62ch}
+section{padding:clamp(32px,5vw,60px) max(16px,calc(50vw - 600px))}svg{display:block;width:100%;height:auto}
+.g{position:relative}.g::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .09 0 0 0 0 .07 0 0 0 0 .05 0 0 0 1.1 -.42'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3C/svg%3E")}
+.hero{background:var(--yellow);padding:0}.hero>div:last-child{padding:22px max(16px,calc(50vw - 600px)) 30px}
+.cast{background:var(--blue);color:var(--paper)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:30px 22px;margin-top:24px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--ink);border:4px solid var(--ink)}.cast .grid{display:flex;flex-wrap:wrap;justify-content:center}.cast figure{flex:0 1 380px}figure{margin:0}figcaption{padding-top:10px}
+.places{background:var(--ink);color:var(--paper)}.places .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.pal{display:grid;grid-template-columns:repeat(4,1fr);margin-top:22px;border:4px solid var(--ink)}.pal div{padding:64px 10px 10px;font-size:14px;line-height:1.3}.pal b{display:block}@media(max-width:560px){.pal{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<section class="hero"><div class="g" id="hero"></div><div><h1>He Robbed a Town With a Costume</h1><p>Design sheet: seven looks, three places, eight colours. Everything is drawn in code.</p></div></section>
+<section class="cast"><h2>The cast, front and side</h2><p>These faces, clothes and proportions stay locked in every scene.</p><div class="grid" id="cast"></div></section>
+<section class="places"><h2>The three places</h2><p>Low autumn sun, so every shadow is long and falls to the right.</p><div class="grid" id="places"></div></section>
+<section><h2>The eight colours</h2><p>Red and yellow are the two bright accents. Subtitles use the same yellow.</p><div class="pal g" id="pal"></div></section>
+<script>{'''+art+'''
+const svg=(vb,l,t)=>`<svg viewBox="${vb}" role="img" aria-label="${t}">${draw(l)}</svg>`,$=i=>document.getElementById(i);
+const fig=(k,v,q)=>[T(shadow(B[k][v](q)),{}),B[k][v](q)];
+const cast=[['voigt','The shoemaker','Wilhelm Voigt as he really is: thin, tired, patched jacket, red neck scarf.','yellow','stone'],['captain','The fake captain','The same head in a long blue coat. The coat makes him wider, so he looks bigger and bossier.','yellow','stone'],['soldier','The soldiers','Square jaw, blank stare, spiked helmet. All ten share this one design.','paper','yellow'],['mayor','The mayor','Round, red-nosed and outraged, with a monocle and a gold chain.','stone','yellow'],['clerk','The post office clerk','Tall and nervous, with big ears, a yellow visor and a red pencil.','stone','paper'],['mate','The old cellmate','Short and wide, one gold tooth, eyes that never look at you.','yellow','stone'],['kaiser','The Kaiser','White uniform, eagle helmet and a moustache that points at the sky.','stone','yellow']];
+$('hero').innerHTML=svg(innerWidth>700?'0 520 1080 620':'0 330 1080 960',[BG.street(),[[-250,1.0],[430,1.0]].reverse().map(([x,s])=>T(B.soldier.front({}),{x:540+x*1.05-90,y:1560,s})),T(B.captain.front({look:.0,b:8}),{x:540,y:2020,s:1.42})],'The fake captain with soldiers behind him');
+$('cast').innerHTML=cast.map(([k,n,d,a,b])=>`<figure><div class="pair g">${svg('-235 -1085 470 1130',[FR(-300,-1100,700,1200,C[a]),fig(k,'front',{})],n+', front')}${svg('-215 -1085 470 1130',[FR(-300,-1100,700,1200,C[b]),fig(k,'side',{})],n+', side')}</div><figcaption><h3>${n}</h3><p>${d}</p></figcaption></figure>`).join('');
+$('places').innerHTML=[['street','Berlin street','Where he picks up the soldiers.'],['hall','Köpenick town hall','Red brick, stepped roof, one tower.'],['office',"The mayor's office",'Desk, safe and a big window. The money is here.']].map(([k,n,d])=>`<figure><div class="g">${svg('0 0 1080 1920',BG[k](),n)}</div><figcaption><h3>${n}</h3><p>${d}</p></figcaption></figure>`).join('');
+$('pal').innerHTML=[['ink','Ink'],['paper','Paper'],['blue','Uniform blue'],['stone','Stone'],['brown','Brick brown'],['skin','Skin'],['red','Red, accent'],['yellow','Yellow, accent']].map(([k,n])=>`<div style="background:${C[k]};color:${['ink','blue','brown'].includes(k)?C.paper:C.ink}"><b>${n}</b>${C[k]}</div>`).join('');
+}</script></body></html>'''
+open('design-sheet.html','w').write(html)
