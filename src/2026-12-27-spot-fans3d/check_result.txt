@@ -1,0 +1,4 @@
+1. motion: majority CLOCKWISE | odd cells found: ['B5'] | weakest/median |curl| = 0.88
+2. stills: rank of B5 among 42 by single-frame anomaly in 12 stills: [23, 25, 20, 14, 15, 2, 27, 27, 25, 25, 18, 18] | median 21 | most anomalous per still: ['A2', 'B6', 'D6', 'F6', 'A1', 'A7', 'C7', 'F6', 'A1', 'C1', 'E1', 'E6']
+3. 720p/1.5 Mbps: odd cells found: ['B5'] | margin 0.89
+PASS
