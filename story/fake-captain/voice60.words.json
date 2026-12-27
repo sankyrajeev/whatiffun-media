@@ -1,0 +1,815 @@
+{
+ "text": " A shoemaker is arresting the mayor. His name is Wilhelm Feucht. He's 57, broke, and just out of prison. Police keep throwing him out of town. So he buys a captain's uniform. Second hand. Berlin, 1906. He walks up to real soldiers. Follow me. They do. Nobody asks who he is. He takes ten men to the town of K\u00f6pernik. On the way, he buys them beer. They seize the town hall. all. Mayor, you are under arrest.\" He orders the post office. No calls to Berlin. Then he takes the town's money. Four thousand marks. He even signs a receipt with his old prison boss's name. Stay here, he tells the soldiers. Half an hour. They don't move. He walks to the station, changes his clothes, and vanishes. Ten days later, an old cellmate turns him in. Four years in prison. But the public loves him. The Kaiser sets him free early. They never obeyed the man. They obeyed the coat.",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "shoemaker",
+   "start": 0.18,
+   "end": 0.62
+  },
+  {
+   "word": "is",
+   "start": 0.62,
+   "end": 0.94
+  },
+  {
+   "word": "arresting",
+   "start": 0.94,
+   "end": 1.34
+  },
+  {
+   "word": "the",
+   "start": 1.34,
+   "end": 1.58
+  },
+  {
+   "word": "mayor.",
+   "start": 1.58,
+   "end": 1.84
+  },
+  {
+   "word": "His",
+   "start": 2.4,
+   "end": 2.5
+  },
+  {
+   "word": "name",
+   "start": 2.5,
+   "end": 2.78
+  },
+  {
+   "word": "is",
+   "start": 2.78,
+   "end": 2.98
+  },
+  {
+   "word": "Wilhelm",
+   "start": 2.98,
+   "end": 3.3
+  },
+  {
+   "word": "Feucht.",
+   "start": 3.3,
+   "end": 4.02
+  },
+  {
+   "word": "He's",
+   "start": 4.3,
+   "end": 4.48
+  },
+  {
+   "word": "57,",
+   "start": 4.48,
+   "end": 4.92
+  },
+  {
+   "word": "broke,",
+   "start": 5.34,
+   "end": 5.6
+  },
+  {
+   "word": "and",
+   "start": 5.96,
+   "end": 6.06
+  },
+  {
+   "word": "just",
+   "start": 6.06,
+   "end": 6.28
+  },
+  {
+   "word": "out",
+   "start": 6.28,
+   "end": 6.5
+  },
+  {
+   "word": "of",
+   "start": 6.5,
+   "end": 6.66
+  },
+  {
+   "word": "prison.",
+   "start": 6.66,
+   "end": 6.86
+  },
+  {
+   "word": "Police",
+   "start": 7.52,
+   "end": 7.7
+  },
+  {
+   "word": "keep",
+   "start": 7.7,
+   "end": 7.98
+  },
+  {
+   "word": "throwing",
+   "start": 7.98,
+   "end": 8.3
+  },
+  {
+   "word": "him",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "word": "out",
+   "start": 8.5,
+   "end": 8.66
+  },
+  {
+   "word": "of",
+   "start": 8.66,
+   "end": 8.82
+  },
+  {
+   "word": "town.",
+   "start": 8.82,
+   "end": 9.1
+  },
+  {
+   "word": "So",
+   "start": 9.86,
+   "end": 9.94
+  },
+  {
+   "word": "he",
+   "start": 9.94,
+   "end": 10.14
+  },
+  {
+   "word": "buys",
+   "start": 10.14,
+   "end": 10.32
+  },
+  {
+   "word": "a",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "word": "captain's",
+   "start": 10.54,
+   "end": 10.98
+  },
+  {
+   "word": "uniform.",
+   "start": 10.98,
+   "end": 11.36
+  },
+  {
+   "word": "Second",
+   "start": 11.96,
+   "end": 12.02
+  },
+  {
+   "word": "hand.",
+   "start": 12.02,
+   "end": 12.46
+  },
+  {
+   "word": "Berlin,",
+   "start": 13.04,
+   "end": 13.3
+  },
+  {
+   "word": "1906.",
+   "start": 13.48,
+   "end": 14.24
+  },
+  {
+   "word": "He",
+   "start": 15.06,
+   "end": 15.12
+  },
+  {
+   "word": "walks",
+   "start": 15.12,
+   "end": 15.34
+  },
+  {
+   "word": "up",
+   "start": 15.34,
+   "end": 15.58
+  },
+  {
+   "word": "to",
+   "start": 15.58,
+   "end": 15.74
+  },
+  {
+   "word": "real",
+   "start": 15.74,
+   "end": 16.0
+  },
+  {
+   "word": "soldiers.",
+   "start": 16.0,
+   "end": 16.46
+  },
+  {
+   "word": "Follow",
+   "start": 17.06,
+   "end": 17.2
+  },
+  {
+   "word": "me.",
+   "start": 17.2,
+   "end": 17.52
+  },
+  {
+   "word": "They",
+   "start": 18.1,
+   "end": 18.22
+  },
+  {
+   "word": "do.",
+   "start": 18.22,
+   "end": 18.48
+  },
+  {
+   "word": "Nobody",
+   "start": 19.04,
+   "end": 19.26
+  },
+  {
+   "word": "asks",
+   "start": 19.26,
+   "end": 19.7
+  },
+  {
+   "word": "who",
+   "start": 19.7,
+   "end": 19.94
+  },
+  {
+   "word": "he",
+   "start": 19.94,
+   "end": 20.08
+  },
+  {
+   "word": "is.",
+   "start": 20.08,
+   "end": 20.38
+  },
+  {
+   "word": "He",
+   "start": 20.92,
+   "end": 21.04
+  },
+  {
+   "word": "takes",
+   "start": 21.04,
+   "end": 21.3
+  },
+  {
+   "word": "ten",
+   "start": 21.3,
+   "end": 21.56
+  },
+  {
+   "word": "men",
+   "start": 21.56,
+   "end": 21.8
+  },
+  {
+   "word": "to",
+   "start": 21.8,
+   "end": 22.0
+  },
+  {
+   "word": "the",
+   "start": 22.0,
+   "end": 22.12
+  },
+  {
+   "word": "town",
+   "start": 22.12,
+   "end": 22.36
+  },
+  {
+   "word": "of",
+   "start": 22.36,
+   "end": 22.58
+  },
+  {
+   "word": "K\u00f6pernik.",
+   "start": 22.58,
+   "end": 22.94
+  },
+  {
+   "word": "On",
+   "start": 23.36,
+   "end": 23.54
+  },
+  {
+   "word": "the",
+   "start": 23.54,
+   "end": 23.66
+  },
+  {
+   "word": "way,",
+   "start": 23.66,
+   "end": 23.9
+  },
+  {
+   "word": "he",
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "word": "buys",
+   "start": 24.16,
+   "end": 24.36
+  },
+  {
+   "word": "them",
+   "start": 24.36,
+   "end": 24.6
+  },
+  {
+   "word": "beer.",
+   "start": 24.6,
+   "end": 24.86
+  },
+  {
+   "word": "They",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "word": "seize",
+   "start": 25.6,
+   "end": 25.9
+  },
+  {
+   "word": "the",
+   "start": 25.9,
+   "end": 26.12
+  },
+  {
+   "word": "town",
+   "start": 26.12,
+   "end": 26.32
+  },
+  {
+   "word": "hall.",
+   "start": 26.32,
+   "end": 26.62
+  },
+  {
+   "word": "all.",
+   "start": 26.62,
+   "end": 26.68
+  },
+  {
+   "word": "Mayor,",
+   "start": 27.04,
+   "end": 27.46
+  },
+  {
+   "word": "you",
+   "start": 27.72,
+   "end": 27.86
+  },
+  {
+   "word": "are",
+   "start": 27.86,
+   "end": 28.0
+  },
+  {
+   "word": "under",
+   "start": 28.0,
+   "end": 28.22
+  },
+  {
+   "word": "arrest.\"",
+   "start": 28.22,
+   "end": 29.22
+  },
+  {
+   "word": "He",
+   "start": 29.22,
+   "end": 29.38
+  },
+  {
+   "word": "orders",
+   "start": 29.38,
+   "end": 29.64
+  },
+  {
+   "word": "the",
+   "start": 29.64,
+   "end": 29.86
+  },
+  {
+   "word": "post",
+   "start": 29.86,
+   "end": 30.06
+  },
+  {
+   "word": "office.",
+   "start": 30.06,
+   "end": 30.38
+  },
+  {
+   "word": "No",
+   "start": 30.84,
+   "end": 31.06
+  },
+  {
+   "word": "calls",
+   "start": 31.06,
+   "end": 31.32
+  },
+  {
+   "word": "to",
+   "start": 31.32,
+   "end": 31.6
+  },
+  {
+   "word": "Berlin.",
+   "start": 31.6,
+   "end": 31.86
+  },
+  {
+   "word": "Then",
+   "start": 32.56,
+   "end": 32.78
+  },
+  {
+   "word": "he",
+   "start": 32.78,
+   "end": 32.98
+  },
+  {
+   "word": "takes",
+   "start": 32.98,
+   "end": 33.16
+  },
+  {
+   "word": "the",
+   "start": 33.16,
+   "end": 33.38
+  },
+  {
+   "word": "town's",
+   "start": 33.38,
+   "end": 33.74
+  },
+  {
+   "word": "money.",
+   "start": 33.74,
+   "end": 33.98
+  },
+  {
+   "word": "Four",
+   "start": 34.5,
+   "end": 34.64
+  },
+  {
+   "word": "thousand",
+   "start": 34.64,
+   "end": 35.06
+  },
+  {
+   "word": "marks.",
+   "start": 35.06,
+   "end": 35.48
+  },
+  {
+   "word": "He",
+   "start": 36.02,
+   "end": 36.14
+  },
+  {
+   "word": "even",
+   "start": 36.14,
+   "end": 36.4
+  },
+  {
+   "word": "signs",
+   "start": 36.4,
+   "end": 36.7
+  },
+  {
+   "word": "a",
+   "start": 36.7,
+   "end": 36.84
+  },
+  {
+   "word": "receipt",
+   "start": 36.84,
+   "end": 37.2
+  },
+  {
+   "word": "with",
+   "start": 37.2,
+   "end": 37.78
+  },
+  {
+   "word": "his",
+   "start": 37.78,
+   "end": 37.92
+  },
+  {
+   "word": "old",
+   "start": 37.92,
+   "end": 38.24
+  },
+  {
+   "word": "prison",
+   "start": 38.24,
+   "end": 38.56
+  },
+  {
+   "word": "boss's",
+   "start": 38.56,
+   "end": 38.94
+  },
+  {
+   "word": "name.",
+   "start": 38.94,
+   "end": 39.26
+  },
+  {
+   "word": "Stay",
+   "start": 39.84,
+   "end": 40.08
+  },
+  {
+   "word": "here,",
+   "start": 40.08,
+   "end": 40.48
+  },
+  {
+   "word": "he",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "word": "tells",
+   "start": 40.8,
+   "end": 41.0
+  },
+  {
+   "word": "the",
+   "start": 41.0,
+   "end": 41.22
+  },
+  {
+   "word": "soldiers.",
+   "start": 41.22,
+   "end": 41.52
+  },
+  {
+   "word": "Half",
+   "start": 41.96,
+   "end": 42.12
+  },
+  {
+   "word": "an",
+   "start": 42.12,
+   "end": 42.28
+  },
+  {
+   "word": "hour.",
+   "start": 42.28,
+   "end": 42.54
+  },
+  {
+   "word": "They",
+   "start": 43.06,
+   "end": 43.2
+  },
+  {
+   "word": "don't",
+   "start": 43.2,
+   "end": 43.44
+  },
+  {
+   "word": "move.",
+   "start": 43.44,
+   "end": 43.68
+  },
+  {
+   "word": "He",
+   "start": 44.28,
+   "end": 44.4
+  },
+  {
+   "word": "walks",
+   "start": 44.4,
+   "end": 44.58
+  },
+  {
+   "word": "to",
+   "start": 44.58,
+   "end": 44.82
+  },
+  {
+   "word": "the",
+   "start": 44.82,
+   "end": 44.94
+  },
+  {
+   "word": "station,",
+   "start": 44.94,
+   "end": 45.3
+  },
+  {
+   "word": "changes",
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "word": "his",
+   "start": 45.84,
+   "end": 46.1
+  },
+  {
+   "word": "clothes,",
+   "start": 46.1,
+   "end": 46.44
+  },
+  {
+   "word": "and",
+   "start": 46.76,
+   "end": 46.86
+  },
+  {
+   "word": "vanishes.",
+   "start": 46.86,
+   "end": 47.3
+  },
+  {
+   "word": "Ten",
+   "start": 47.98,
+   "end": 48.14
+  },
+  {
+   "word": "days",
+   "start": 48.14,
+   "end": 48.36
+  },
+  {
+   "word": "later,",
+   "start": 48.36,
+   "end": 48.74
+  },
+  {
+   "word": "an",
+   "start": 48.94,
+   "end": 49.08
+  },
+  {
+   "word": "old",
+   "start": 49.08,
+   "end": 49.32
+  },
+  {
+   "word": "cellmate",
+   "start": 49.32,
+   "end": 49.78
+  },
+  {
+   "word": "turns",
+   "start": 49.78,
+   "end": 50.08
+  },
+  {
+   "word": "him",
+   "start": 50.08,
+   "end": 50.26
+  },
+  {
+   "word": "in.",
+   "start": 50.26,
+   "end": 50.6
+  },
+  {
+   "word": "Four",
+   "start": 51.0,
+   "end": 51.22
+  },
+  {
+   "word": "years",
+   "start": 51.22,
+   "end": 51.5
+  },
+  {
+   "word": "in",
+   "start": 51.5,
+   "end": 51.74
+  },
+  {
+   "word": "prison.",
+   "start": 51.74,
+   "end": 51.98
+  },
+  {
+   "word": "But",
+   "start": 51.98,
+   "end": 52.68
+  },
+  {
+   "word": "the",
+   "start": 52.68,
+   "end": 52.82
+  },
+  {
+   "word": "public",
+   "start": 52.82,
+   "end": 53.1
+  },
+  {
+   "word": "loves",
+   "start": 53.1,
+   "end": 53.44
+  },
+  {
+   "word": "him.",
+   "start": 53.44,
+   "end": 53.74
+  },
+  {
+   "word": "The",
+   "start": 54.22,
+   "end": 54.24
+  },
+  {
+   "word": "Kaiser",
+   "start": 54.24,
+   "end": 54.5
+  },
+  {
+   "word": "sets",
+   "start": 54.5,
+   "end": 54.8
+  },
+  {
+   "word": "him",
+   "start": 54.8,
+   "end": 55.02
+  },
+  {
+   "word": "free",
+   "start": 55.02,
+   "end": 55.26
+  },
+  {
+   "word": "early.",
+   "start": 55.26,
+   "end": 55.64
+  },
+  {
+   "word": "They",
+   "start": 56.22,
+   "end": 56.32
+  },
+  {
+   "word": "never",
+   "start": 56.32,
+   "end": 56.6
+  },
+  {
+   "word": "obeyed",
+   "start": 56.6,
+   "end": 56.96
+  },
+  {
+   "word": "the",
+   "start": 56.96,
+   "end": 57.12
+  },
+  {
+   "word": "man.",
+   "start": 57.12,
+   "end": 57.38
+  },
+  {
+   "word": "They",
+   "start": 57.86,
+   "end": 57.96
+  },
+  {
+   "word": "obeyed",
+   "start": 57.96,
+   "end": 58.3
+  },
+  {
+   "word": "the",
+   "start": 58.3,
+   "end": 58.46
+  },
+  {
+   "word": "coat.",
+   "start": 58.46,
+   "end": 58.7
+  }
+ ]
+}
