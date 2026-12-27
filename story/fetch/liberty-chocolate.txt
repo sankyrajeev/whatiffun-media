@@ -1,0 +1,4 @@
+story/liberty-chocolate/art/raw/liberty-green.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/de9fad29-5113-4097-ad41-464ebdb79b8f.png
+story/liberty-chocolate/art/raw/liberty-choc.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/b933d6c3-8d21-42a5-8c73-d881e285d51a.png
+story/liberty-chocolate/art/raw/liberty-melting.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/55d882b3-0951-43c7-a2d0-e0f7b14dc0fb.png
+story/liberty-chocolate/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/b15d89b3-24b4-4364-80ee-247c92d7f35a.mp3
