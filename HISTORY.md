@@ -442,6 +442,44 @@ Marble music (7 on Instagram at ≥ 1 day): 1.45–1.58k each, 24–29% watched 
 Early skip is unreliable: No. 137 read 28.2% in its first hour and settled at 51.5%; No. 165 reads 2.8% now. Never judge under 24 h.
 Gate score vs plays: Nos. 160 (7.5 vs 7) and 164 (7.5 vs 7) got 0.7k / 0.6k; No. 146 (6 vs 7) 2.8k; No. 155 (6 vs 7) 18k. It does not predict plays.
 
+## Metrics (week of 2026-12-20 → 12-27, pulled 2026-12-27 ~11:00 IST via Metricool + vidIQ; lifetime totals)
+IG followers **2,358** on 12-25 (2,334 on 12-20; +24). YouTube subs **76** (67). IG daily reach: 59.8k (12-20) → 34.2k → 28.8k → 27.5k → 32.3k → 12.7k (12-25).
+W% = avg watch time ÷ length. Reels under 24 h old are marked and not judged. Retention (IGRE27) came back empty.
+Posting gaps: every YouTube quota ERROR this week was re-posted the same afternoon. No. 158 (12-18) never reached YouTube. The re-post burst on 12-20 left seven Shorts
+(No. 162 re-post, Nos. 163–168) at 19–44 views. Story reels now also post to Instagram at 11:30 and 20:30 (7 counted).
+
+| No. | Format — object, rule | Slot IST | IG plays | W% | Skip % | Likes | Comm. | Shares | Saves | YT views |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 165 | MARBLE MUSIC — Joy to the World (27 s) | 10:00 | 1,633 | 23 | 51.6 | 9 | 2 | 3 | 0 | 19 (held back) |
+| 166 | SPOT IT 2D — pigs, one flies | 13:00 | **27,867** | 141 | 37.7 | 93 | 23 | 6 | 4 | 29 (held back) |
+| 167 | SPOT IT 2D — lions, mane pops off | 15:00 | 2,760 | 73 | 50.5 | 12 | 6 | 5 | 1 | 25 (held back) |
+| 168 | SPOT IT 2D — monster trucks, backflip | 18:00 | 1,311 | 103 | 48.0 | 10 | 7 | 1 | 2 | 39 (held back) |
+| 169 | MARBLE MUSIC loop — William Tell (12 s) | 10:00 | 1,472 | 39 | 56.4 | 17 | 1 | 1 | 1 | 1,196 |
+| 170 | SPOT IT 2D — T-rexes, moonwalks | 13:00 | 1,334 | 148 | 48.9 | 7 | 7 | 2 | 0 | 1,204 |
+| 171 | SPOT IT 2D — whales, upside down | 15:00 | 7,484 | 108 | 38.6 | 23 | 7 | 5 | 6 | 1,619 |
+| 172 | SPOT IT 2D — horses, one is a unicorn | 18:00 | 5,067 | 92 | 47.7 | 20 | 6 | 3 | 1 | 1,053 |
+| 173 | MARBLE MUSIC loop — Spring (12 s) | 10:00 | 1,494 | 52 | 51.7 | 8 | 3 | 0 | 0 | 1,334 |
+| 174 | SPOT IT 2D — ladybugs, walks backwards | 13:00 | 982 | 121 | 48.2 | 6 | 2 | 1 | 1 | 1,113 |
+| 175 | SPOT IT 2D — bananas, peel opens | 15:00 | 2,341 | 63 | 50.3 | 9 | 9 | 1 | 0 | 1,010 |
+| 176 | SPOT IT 2D — submarines, upside down | 18:00 | 2,351 | 82 | 52.1 | 11 | 4 | 0 | 0 | 1,068 |
+| 177 | MARBLE MUSIC loop — Sugar Plum Fairy (12 s) | 10:00 | 1,583 | 46 | 54.2 | 9 | 1 | 1 | 0 | 1,007 |
+| 178 | SPOT IT 2D — robots, head launches off | 13:00 | 602 | 68 | 61.4 | 3 | 2 | 2 | 2 | 1,398 |
+| 179 | SPOT IT 2D — bats, one NOT upside down | 15:00 | 841 | 130 | 49.6 | 6 | 2 | 1 | 1 | 1,908 |
+| 180 | SPOT IT 2D — snails, slides backwards | 18:00 | **13,865** | 199 | 38.7 | 26 | 7 | 2 | 3 | 1,224 |
+| 181 | MARBLE MUSIC loop — We Wish You a Merry Christmas (12 s) | 10:00 | 1,507 | 41 | 59.6 | 13 | 3 | 0 | 0 | 1,180 |
+| 182 | 3D SPOT IT — plates, one spins the wrong way | 13:00 | **30,137** | 123 | 34.5 | 122 | **48** | 4 | 7 | 1,124 |
+| 184 | MULTIPLY — axe in a glass tank (16 s) | 18:00 | 1,833 | 48 | 30.5 | 3 | 1 | 0 | 0 | 1,173 |
+| 183 | HIDDEN IN MOTION — pause-to-vanish animals | 13:00 (12-25) | 723 | 52 | 46.9 | 5 | 3 | 0 | 0 | 1,191 |
+| 185 | MULTIPLY — saw in a crate (15 s) | 18:00 | 2,097 | 55 | 27.3 | 9 | 0 | 0 | 0 | 1,536 |
+| 186 | 3D SPOT IT — spiral discs, one turns inward (~22 h) | 13:00 | 437 | 77 | 56.3 | 4 | 4 | 0 | 0 | 1,048 |
+| 187 | MULTIPLY — clock and coins (15 s, ~16 h) | 18:00 | 1,680 | 47 | 41.3 | 9 | 0 | 0 | 0 | 1,004 |
+
+Story reels on Instagram (12-22 → 12-26): ship bubble 344 (82% skip), dancing plague 1,292 (83%), Santa 488 (81%), hair 263 (58%), sugar pyramid 1,315 (54%), mosquito 244 (65%),
+spit 1,415 (47%); 0–1 comments each. Their YouTube long-form versions: 1–84 views.
+Refreshed (lifetime, 12-27): No. 133 1,569 · No. 134 3,871 · No. 135 1,184 · No. 138 15,192 · No. 140 142,354 · No. 142 58,432 · No. 144 7,365 · No. 155 18,852 · No. 158 14,913 · No. 162 35,619 · No. 163 33,045.
+2D puzzles Nos. 166–180 (12): 66.8k IG plays, median 2.35k. Ceiling-breakers (≥ 5k: Nos. 166, 171, 172, 180, 182) all had W% ≥ 92 and 6+ comments; MULTIPLY had the lowest skip
+(27–31%) but ~50% watched and 0–1 comments, and stayed at 1.7–2.1k.
+
 ## Daily learning
 
 - 2026-12-25 (18:00 run): No. 184 axe-tank (MULTIPLY) at ~20 h: 1,689 IG plays, 28.5% skip (our lowest skip in weeks), 1 comment, 0 shares. No. 182 3D plates at ~31 h: 26,012 plays, 34.3% skip, 38 comments. Low skip but low reach on the first MULTIPLY: too early to judge (< 24 h). Today: No. 185 adds visible impacts, a fuller middle, a crate that cracks on the way and a bigger burst; judge both at 48 h against the 5k rule.
