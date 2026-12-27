@@ -97,8 +97,8 @@ const SHOTS=[
  draw:t=>[bg(C.blue),K('820,-20 1100,-20 1100,1940 980,1940'),T(B.kaiser.front({look:.4,b:-6*t,lid:.1}),{x:440,y:2640,s:2.35}),
   T([P('-190,-250 180,-280 210,220 -170,250',C.paper,10),L('-130,-180 120,-200',11),L('-130,-110 130,-128',7),L('-130,-60 120,-78',7),L('-126,-10 60,-24',7),P('70,110 50,230 90,200 120,240 130,110',C.red,7),O(96,90,54,54,C.red,8),P('-196,140 -120,120 -96,170 -110,210 -196,230',C.paper,8),L('-190,180 -120,172',6)],{x:810,y:1330,r:.06,s:1.15}),
  ]},
-{a:56.3,still:1,line:'They never obeyed the man. They obeyed the coat.',f:'Medium',cam:'Slow push-in',mv:'The soldiers’ hands snap up to salute',d:'Nobody inside the uniform. They salute it anyway.',
- draw:t=>{const s={la:-146*t-6*(1-t),lb:128*t+4*(1-t),lh:'open',hs:1.25};return[bg(C.yellow),{...F(ell(540,700,400,400,60),C.paper)},P('-40,1330 1120,1330 1120,2000 -40,2000',C.stone,9),T(shadow(coat(),.2,-.3),{x:540,y:1560,s:1.1}),
+{a:56.05,still:1,line:'They never obeyed the man. They obeyed the coat.',f:'Medium',cam:'Slow push-in',mv:'The soldiers’ hands snap up to salute',d:'Nobody inside the uniform. They salute it anyway.',
+ draw:t=>{const s={la:-150*t-6*(1-t),lb:146*t+4*(1-t),lh:'open',hs:1.05};return[bg(C.yellow),{...F(ell(540,700,400,400,60),C.paper)},P('-40,1330 1120,1330 1120,2000 -40,2000',C.stone,9),T(shadow(coat(),.2,-.3),{x:540,y:1560,s:1.1}),
   ...[-1,1].map(m=>{const v=unarmed({...s,look:m>0?-.9:.9});return[T(shadow(v,.3,-.25),{x:540+m*345,y:1590,s:.9}),T(v,{x:540+m*345,y:1590,s:.9})]}),
   T(post(0,0),{x:540,y:1590,s:1.2}),T(coat({la:-4,lb:0,ra:4,rb:0}),{x:540,y:1500,s:1.16}),T(cap.front(),{x:540,y:700,s:1.16})]}}
 ];

@@ -1,5 +1,5 @@
 # Ink cartoon 1: He Robbed a Town With a Costume (approved 2026-12-27)
-Voice: ElevenLabs George (JBFqnCBsd6RMkjVDRZzb) through vidIQ, plus subtitles. Gates: 1 story yes, 2 script yes, 3 design sheet yes, 4 storyboard waiting.
+Voice: ElevenLabs George (JBFqnCBsd6RMkjVDRZzb) through vidIQ, plus subtitles. Gates: 1 story yes, 2 script yes, 3 design sheet yes, 4 storyboard yes, 5 film built.
 
 A shoemaker is arresting the mayor.
 His name is Wilhelm Voigt. He's fifty-seven, broke, and just out of prison. Police keep throwing him out of town.
