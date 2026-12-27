@@ -232,7 +232,7 @@
    "end": 17.64
   },
   {
-   "word": "thin",
+   "word": "thin,",
    "start": 17.64,
    "end": 17.96
   },
@@ -837,13 +837,8 @@
    "end": 64.64
   },
   {
-   "word": "what",
+   "word": " what-ifs.",
    "start": 64.64,
-   "end": 64.94
-  },
-  {
-   "word": "-ifs.",
-   "start": 64.94,
    "end": 65.42
   }
  ]
