@@ -30,6 +30,15 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 8. **LEARN DAILY.** Before making anything, pull plays + skip rate (Metricool IGRE23, IGRE30) for our reels 24-72 h old, add one line to HISTORY.md under "## Daily learning" (what won, what lost, what changes today), and act on it.
    A mechanic under 5k plays twice at 48 h is dropped. A mechanic over 50k is repeated with a new object within 3 days.
 
+**✨ LOOK FIRST (owner, 2026-12-27, on the ball split videos: "The look. And idea. It needs to look bett[er]"). Applies to every 3D reel, both slots, before any full render.**
+What looked bad in No. 188: a small object in a big empty black frame, plastic-looking materials, ten confetti colours at once, dice too small to read, cracks like white scribble, flat grey shards. The idea was also the same story every day with nothing to work out.
+1. **Fill the frame.** The objects take up at least 80% of the width and most of the height between headline and caption. No large dead black areas.
+2. **Two or three colours, chosen together.** One rich main colour, one metal or neutral, one accent. Never a rainbow.
+3. **Materials that look real.** Visible reflections of a softbox, rounded edges that catch light, fine surface detail, contact shadows, some depth blur. Nothing that reads as plain plastic.
+4. **Look test on ONE full-size frame before building the rest.** Render the same frame in three.js and in Blender Cycles (`src/3d-pipeline/`, `src/marble-music/`) and use the better-looking one, even if it is slower. If Cycles is too slow for the slot, use fewer frames in a shorter seamless loop, not worse materials.
+5. **View it at phone size (360 px wide)** next to No. 182 plates. If it does not look clearly as good or better, change the look or the object. Do not animate it.
+6. **The idea must give people something to do** (find, guess, choose), and be clear in one second. Something that only escalates is not an idea.
+
 **⛔ MULTIPLY IS STOPPED (owner, 2026-12-27: "The ball split videos are horrible").** Nos. 184, 185, 187, 188. No more balls, dice or coins splitting in a machine until something breaks, in any form; the "last fixed round" (Nos. 189-190) is
 cancelled. This overrides every MULTIPLY line in this file, including rule 4 above and the 2026-12-28 changes list. 18:00 is now a second 3D SPOT IT under rules 1-3, a different object, pattern and colour from the 13:00 one; if it fails the review,
 skip the slot and tell the owner. Lesson: three of the four got 1.7-2.1k plays and 0-1 comments even though the blind reviews kept scoring them higher (No. 188: 8 vs 5). Beating our own weak reel is not a pass: compare against a real hit.
