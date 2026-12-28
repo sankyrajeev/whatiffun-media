@@ -1,4 +1,0 @@
-story/whale-mouse/art/raw/whale-big.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/b6434d11-b6c1-4f7f-b8c4-88468f65e20c.png
-story/whale-mouse/art/raw/whale-palm.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/0da30f4b-8058-4be6-963d-2ea503400836.png
-story/whale-mouse/art/raw/sea-otter.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/35c15a77-2fb9-4f31-98a8-958b2392e11f.png
-story/whale-mouse/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/fc5a945c-456c-41d2-908f-402d127ce612.mp3
