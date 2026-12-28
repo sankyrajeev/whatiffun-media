@@ -1,0 +1,4 @@
+story/car-to-space/art/raw/car-up.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/56a3c886-2914-4f96-a8ac-7d94753a5be9.png
+story/car-to-space/art/raw/family-car.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/4ae11c76-8dbe-4a2b-b888-099461d1d748.png
+story/car-to-space/art/raw/voyager.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/fe72b80d-4c2b-4baf-a0dc-328df50d2f7f.png
+story/car-to-space/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/59ea9a0e-9de0-4e56-9149-acbb0cb6220f.mp3

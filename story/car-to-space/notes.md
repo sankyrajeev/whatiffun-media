@@ -1,0 +1,18 @@
+# What if your car could drive straight up into space? (STORY A, 2026-12-28, kind: Earth and space)
+
+Assumption said aloud: a steady 100 km/h, nonstop. Maths in maths.py.
+
+| Fact | Value | Sources |
+|---|---|---|
+| Edge of space (Kármán line) | 100 km → 1 hour at 100 km/h | [Space.com](https://www.space.com/karman-line-where-does-space-begin) (FAI uses 100 km), [Scientific American](https://www.scientificamerican.com/article/where-does-outer-space-begin) ("generally accepted demarcation line is 100 kilometers") |
+| Hoyle quote | "Space isn't remote at all. It's only an hour's drive away if your car could go straight upwards." (The Observer, 1979) | [On Verticality](https://onverticality.com/blog/fred-hoyle-quote), [BrainyQuote](https://www.brainyquote.com/quotes/fred_hoyle_131119), [Wikipedia](https://en.wikipedia.org/wiki/Fred_Hoyle) |
+| Moon, average distance | 384,400 km → 3,844 h = 160 days | [Royal Museums Greenwich](https://www.rmg.co.uk/stories/space-astronomy/how-far-away-moon), [Sky at Night](https://www.skyatnightmagazine.com/space-science/how-long-does-take-get-moon), [Space.com](https://www.space.com/how-long-does-it-take-to-get-to-the-moon) (166 days at 60 mph); [Science Focus](https://www.sciencefocus.com/space/if-you-could-drive-a-car-upwards-at-60mph-how-long-would-it-take-to-get-to-the-moon) (just under six months at 60 mph) |
+| Apollo 11 to the Moon | 75 h 49 min ("about three days"; Space.com's 4 d 6 h is to lunar orbit/landing timing, so we say "about three") | [Sky at Night](https://www.skyatnightmagazine.com/space-science/how-long-does-take-get-moon), [Space.com](https://www.space.com/how-long-does-it-take-to-get-to-the-moon) ("around 3 days") |
+| Sun, 1 au | 149,597,870.7 km → 170.7 years | [NASA JPL SSD](https://ssd.jpl.nasa.gov/glossary/au.html), [Space.com](https://www.space.com/17081-how-far-is-earth-from-the-sun.html) |
+| Proxima Centauri | 4.24 ly = 4.01e13 km → 45.8 million years | [NASA Voyager light-day page](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/), [NASA Imagine](https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html), [Wikipedia](https://en.wikipedia.org/wiki/Proxima_Centauri) |
+| Voyager 1 speed | ~61,000 km/h (17 km/s) | [NASA](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/), [Space Daily](https://spacedaily.com/m-the-voyagers-fly-astonishingly-fast-yet-space-is-so-vast-it-makes-a-mockery-of-their-speed-aimed-at-the-nearest-star-one-would-still-take-around-77000-years-to-arrive-though-in-truth-neither-is-e/) (38,026.79 mph, Aug 2024) |
+| Voyager 1 one light-day | reached 18 Nov 2026 (launched 1977) | [NASA](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/), [Tom's Hardware](https://www.tomshardware.com/tech-industry/after-nearly-fifty-years-voyager-1-spacecraft-approaches-one-light-day-milestone-25-9-billion-km-distance-from-earth-ensures-one-day-of-latency-for-commands) |
+| Voyager to Proxima | NASA Goddard: "over 73,000 years"; Sky at Night: "more than 72,000"; our maths 75,000 → said "more than seventy thousand" | [Space Daily](https://spacedaily.com/m-the-voyagers-fly-astonishingly-fast-yet-space-is-so-vast-it-makes-a-mockery-of-their-speed-aimed-at-the-nearest-star-one-would-still-take-around-77000-years-to-arrive-though-in-truth-neither-is-e/), [Sky at Night](https://www.skyatnightmagazine.com/space-missions/how-long-voyager-1-one-lightyear-away) |
+
+Left out: NASA/US 80 km boundary (we use the FAI 100 km); "fastest" for Voyager (Parker Solar Probe is faster), so it's "the farthest thing we have ever built".
+Not a retelling: Science Focus answers only the Moon leg at 60 mph; ours escalates Moon → Sun → star and ends on Voyager.
