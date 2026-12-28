@@ -1,0 +1,790 @@
+{
+ "text": " What if your car could drive straight up into space? Set the cruise control to 100 km an hour and aim at the sky. One hour later, you cross the line where space begins. The astronomer Fred Hoyle once said it, space is only an hour's drive away. The moon takes longer. It's 384,000 km. So, driving day and night, you get there in 160 days. Apollo 11 did it in about three. Next, the sun. That drive takes 171 years. Your great-great-grandchildren would have to finish it. And the nearest star, Proxima Centauri? 46 million years. Now the twist. Voyager 1, the farthest thing we have ever built, flies at about 61,000 km an hour. It left Earth in 1977. Last month it finally reached one light day from home. Even at that speed it would need more than 70,000 years to reach that star. Subscribe for more weird what-ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "word": "your",
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "word": "car",
+   "start": 0.58,
+   "end": 0.94
+  },
+  {
+   "word": "could",
+   "start": 0.94,
+   "end": 1.22
+  },
+  {
+   "word": "drive",
+   "start": 1.22,
+   "end": 1.46
+  },
+  {
+   "word": "straight",
+   "start": 1.46,
+   "end": 1.92
+  },
+  {
+   "word": "up",
+   "start": 1.92,
+   "end": 2.16
+  },
+  {
+   "word": "into",
+   "start": 2.16,
+   "end": 2.42
+  },
+  {
+   "word": "space?",
+   "start": 2.42,
+   "end": 2.82
+  },
+  {
+   "word": "Set",
+   "start": 3.66,
+   "end": 3.78
+  },
+  {
+   "word": "the",
+   "start": 3.78,
+   "end": 3.96
+  },
+  {
+   "word": "cruise",
+   "start": 3.96,
+   "end": 4.2
+  },
+  {
+   "word": "control",
+   "start": 4.2,
+   "end": 4.6
+  },
+  {
+   "word": "to",
+   "start": 4.6,
+   "end": 4.82
+  },
+  {
+   "word": "100",
+   "start": 4.82,
+   "end": 5.28
+  },
+  {
+   "word": "km",
+   "start": 5.28,
+   "end": 5.64
+  },
+  {
+   "word": "an",
+   "start": 5.64,
+   "end": 5.94
+  },
+  {
+   "word": "hour",
+   "start": 5.94,
+   "end": 6.2
+  },
+  {
+   "word": "and",
+   "start": 6.2,
+   "end": 6.54
+  },
+  {
+   "word": "aim",
+   "start": 6.54,
+   "end": 6.84
+  },
+  {
+   "word": "at",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "word": "the",
+   "start": 7.04,
+   "end": 7.14
+  },
+  {
+   "word": "sky.",
+   "start": 7.14,
+   "end": 7.5
+  },
+  {
+   "word": "One",
+   "start": 8.16,
+   "end": 8.42
+  },
+  {
+   "word": "hour",
+   "start": 8.42,
+   "end": 8.58
+  },
+  {
+   "word": "later,",
+   "start": 8.58,
+   "end": 9.02
+  },
+  {
+   "word": "you",
+   "start": 9.22,
+   "end": 9.48
+  },
+  {
+   "word": "cross",
+   "start": 9.48,
+   "end": 9.7
+  },
+  {
+   "word": "the",
+   "start": 9.7,
+   "end": 9.94
+  },
+  {
+   "word": "line",
+   "start": 9.94,
+   "end": 10.18
+  },
+  {
+   "word": "where",
+   "start": 10.18,
+   "end": 10.44
+  },
+  {
+   "word": "space",
+   "start": 10.44,
+   "end": 10.76
+  },
+  {
+   "word": "begins.",
+   "start": 10.76,
+   "end": 11.2
+  },
+  {
+   "word": "The",
+   "start": 11.94,
+   "end": 12.04
+  },
+  {
+   "word": "astronomer",
+   "start": 12.04,
+   "end": 12.42
+  },
+  {
+   "word": "Fred",
+   "start": 12.42,
+   "end": 12.86
+  },
+  {
+   "word": "Hoyle",
+   "start": 12.86,
+   "end": 13.22
+  },
+  {
+   "word": "once",
+   "start": 13.22,
+   "end": 13.54
+  },
+  {
+   "word": "said",
+   "start": 13.54,
+   "end": 13.84
+  },
+  {
+   "word": "it,",
+   "start": 13.84,
+   "end": 14.44
+  },
+  {
+   "word": "space",
+   "start": 14.7,
+   "end": 14.82
+  },
+  {
+   "word": "is",
+   "start": 14.82,
+   "end": 15.16
+  },
+  {
+   "word": "only",
+   "start": 15.16,
+   "end": 15.46
+  },
+  {
+   "word": "an",
+   "start": 15.46,
+   "end": 15.68
+  },
+  {
+   "word": "hour's",
+   "start": 15.68,
+   "end": 16.12
+  },
+  {
+   "word": "drive",
+   "start": 16.12,
+   "end": 16.4
+  },
+  {
+   "word": "away.",
+   "start": 16.4,
+   "end": 16.74
+  },
+  {
+   "word": "The",
+   "start": 17.32,
+   "end": 17.46
+  },
+  {
+   "word": "moon",
+   "start": 17.46,
+   "end": 17.72
+  },
+  {
+   "word": "takes",
+   "start": 17.72,
+   "end": 18.02
+  },
+  {
+   "word": "longer.",
+   "start": 18.02,
+   "end": 18.48
+  },
+  {
+   "word": "It's",
+   "start": 19.02,
+   "end": 19.32
+  },
+  {
+   "word": "384",
+   "start": 19.32,
+   "end": 20.12
+  },
+  {
+   "word": ",000",
+   "start": 20.12,
+   "end": 21.1
+  },
+  {
+   "word": "km.",
+   "start": 21.1,
+   "end": 21.44
+  },
+  {
+   "word": "So,",
+   "start": 22.02,
+   "end": 22.38
+  },
+  {
+   "word": "driving",
+   "start": 22.48,
+   "end": 22.86
+  },
+  {
+   "word": "day",
+   "start": 22.86,
+   "end": 23.12
+  },
+  {
+   "word": "and",
+   "start": 23.12,
+   "end": 23.34
+  },
+  {
+   "word": "night,",
+   "start": 23.34,
+   "end": 23.58
+  },
+  {
+   "word": "you",
+   "start": 23.88,
+   "end": 24.02
+  },
+  {
+   "word": "get",
+   "start": 24.02,
+   "end": 24.18
+  },
+  {
+   "word": "there",
+   "start": 24.18,
+   "end": 24.42
+  },
+  {
+   "word": "in",
+   "start": 24.42,
+   "end": 24.62
+  },
+  {
+   "word": "160",
+   "start": 24.62,
+   "end": 25.32
+  },
+  {
+   "word": "days.",
+   "start": 25.32,
+   "end": 25.96
+  },
+  {
+   "word": "Apollo",
+   "start": 26.58,
+   "end": 26.82
+  },
+  {
+   "word": "11",
+   "start": 26.82,
+   "end": 27.24
+  },
+  {
+   "word": "did",
+   "start": 27.24,
+   "end": 27.54
+  },
+  {
+   "word": "it",
+   "start": 27.54,
+   "end": 27.72
+  },
+  {
+   "word": "in",
+   "start": 27.72,
+   "end": 27.88
+  },
+  {
+   "word": "about",
+   "start": 27.88,
+   "end": 28.12
+  },
+  {
+   "word": "three.",
+   "start": 28.12,
+   "end": 28.52
+  },
+  {
+   "word": "Next,",
+   "start": 28.52,
+   "end": 29.54
+  },
+  {
+   "word": "the",
+   "start": 29.8,
+   "end": 29.96
+  },
+  {
+   "word": "sun.",
+   "start": 29.96,
+   "end": 30.22
+  },
+  {
+   "word": "That",
+   "start": 30.76,
+   "end": 31.0
+  },
+  {
+   "word": "drive",
+   "start": 31.0,
+   "end": 31.28
+  },
+  {
+   "word": "takes",
+   "start": 31.28,
+   "end": 31.56
+  },
+  {
+   "word": "171",
+   "start": 31.56,
+   "end": 32.46
+  },
+  {
+   "word": "years.",
+   "start": 32.46,
+   "end": 33.22
+  },
+  {
+   "word": "Your",
+   "start": 33.76,
+   "end": 33.92
+  },
+  {
+   "word": "great",
+   "start": 33.92,
+   "end": 34.22
+  },
+  {
+   "word": "-great",
+   "start": 34.22,
+   "end": 34.56
+  },
+  {
+   "word": "-grandchildren",
+   "start": 34.56,
+   "end": 35.22
+  },
+  {
+   "word": "would",
+   "start": 35.22,
+   "end": 35.42
+  },
+  {
+   "word": "have",
+   "start": 35.42,
+   "end": 35.56
+  },
+  {
+   "word": "to",
+   "start": 35.56,
+   "end": 35.74
+  },
+  {
+   "word": "finish",
+   "start": 35.74,
+   "end": 35.96
+  },
+  {
+   "word": "it.",
+   "start": 35.96,
+   "end": 36.32
+  },
+  {
+   "word": "And",
+   "start": 36.82,
+   "end": 36.94
+  },
+  {
+   "word": "the",
+   "start": 36.94,
+   "end": 37.06
+  },
+  {
+   "word": "nearest",
+   "start": 37.06,
+   "end": 37.32
+  },
+  {
+   "word": "star,",
+   "start": 37.32,
+   "end": 37.76
+  },
+  {
+   "word": "Proxima",
+   "start": 38.12,
+   "end": 38.4
+  },
+  {
+   "word": "Centauri?",
+   "start": 38.4,
+   "end": 38.82
+  },
+  {
+   "word": "46",
+   "start": 39.54,
+   "end": 40.14
+  },
+  {
+   "word": "million",
+   "start": 40.14,
+   "end": 40.6
+  },
+  {
+   "word": "years.",
+   "start": 40.6,
+   "end": 41.18
+  },
+  {
+   "word": "Now",
+   "start": 41.88,
+   "end": 42.14
+  },
+  {
+   "word": "the",
+   "start": 42.14,
+   "end": 42.32
+  },
+  {
+   "word": "twist.",
+   "start": 42.32,
+   "end": 42.64
+  },
+  {
+   "word": "Voyager",
+   "start": 43.32,
+   "end": 43.64
+  },
+  {
+   "word": "1,",
+   "start": 43.64,
+   "end": 44.08
+  },
+  {
+   "word": "the",
+   "start": 44.38,
+   "end": 44.52
+  },
+  {
+   "word": "farthest",
+   "start": 44.52,
+   "end": 44.98
+  },
+  {
+   "word": "thing",
+   "start": 44.98,
+   "end": 45.22
+  },
+  {
+   "word": "we",
+   "start": 45.22,
+   "end": 45.38
+  },
+  {
+   "word": "have",
+   "start": 45.38,
+   "end": 45.52
+  },
+  {
+   "word": "ever",
+   "start": 45.52,
+   "end": 45.84
+  },
+  {
+   "word": "built,",
+   "start": 45.84,
+   "end": 46.22
+  },
+  {
+   "word": "flies",
+   "start": 46.36,
+   "end": 46.8
+  },
+  {
+   "word": "at",
+   "start": 46.8,
+   "end": 47.08
+  },
+  {
+   "word": "about",
+   "start": 47.08,
+   "end": 47.32
+  },
+  {
+   "word": "61",
+   "start": 47.32,
+   "end": 47.86
+  },
+  {
+   "word": ",000",
+   "start": 47.86,
+   "end": 48.6
+  },
+  {
+   "word": "km",
+   "start": 48.6,
+   "end": 48.86
+  },
+  {
+   "word": "an",
+   "start": 48.86,
+   "end": 49.22
+  },
+  {
+   "word": "hour.",
+   "start": 49.22,
+   "end": 49.5
+  },
+  {
+   "word": "It",
+   "start": 49.98,
+   "end": 50.18
+  },
+  {
+   "word": "left",
+   "start": 50.18,
+   "end": 50.44
+  },
+  {
+   "word": "Earth",
+   "start": 50.44,
+   "end": 50.72
+  },
+  {
+   "word": "in",
+   "start": 50.72,
+   "end": 51.02
+  },
+  {
+   "word": "1977.",
+   "start": 51.02,
+   "end": 51.9
+  },
+  {
+   "word": "Last",
+   "start": 52.8,
+   "end": 53.04
+  },
+  {
+   "word": "month",
+   "start": 53.04,
+   "end": 53.32
+  },
+  {
+   "word": "it",
+   "start": 53.32,
+   "end": 53.58
+  },
+  {
+   "word": "finally",
+   "start": 53.58,
+   "end": 53.98
+  },
+  {
+   "word": "reached",
+   "start": 53.98,
+   "end": 54.38
+  },
+  {
+   "word": "one",
+   "start": 54.38,
+   "end": 54.76
+  },
+  {
+   "word": "light",
+   "start": 54.76,
+   "end": 55.04
+  },
+  {
+   "word": "day",
+   "start": 55.04,
+   "end": 55.26
+  },
+  {
+   "word": "from",
+   "start": 55.26,
+   "end": 55.48
+  },
+  {
+   "word": "home.",
+   "start": 55.48,
+   "end": 55.84
+  },
+  {
+   "word": "Even",
+   "start": 56.44,
+   "end": 56.7
+  },
+  {
+   "word": "at",
+   "start": 56.7,
+   "end": 56.86
+  },
+  {
+   "word": "that",
+   "start": 56.86,
+   "end": 57.08
+  },
+  {
+   "word": "speed",
+   "start": 57.08,
+   "end": 57.54
+  },
+  {
+   "word": "it",
+   "start": 57.54,
+   "end": 57.9
+  },
+  {
+   "word": "would",
+   "start": 57.9,
+   "end": 58.02
+  },
+  {
+   "word": "need",
+   "start": 58.02,
+   "end": 58.2
+  },
+  {
+   "word": "more",
+   "start": 58.2,
+   "end": 58.48
+  },
+  {
+   "word": "than",
+   "start": 58.48,
+   "end": 58.68
+  },
+  {
+   "word": "70",
+   "start": 58.68,
+   "end": 59.18
+  },
+  {
+   "word": ",000",
+   "start": 59.18,
+   "end": 59.72
+  },
+  {
+   "word": "years",
+   "start": 59.72,
+   "end": 60.08
+  },
+  {
+   "word": "to",
+   "start": 60.08,
+   "end": 60.34
+  },
+  {
+   "word": "reach",
+   "start": 60.34,
+   "end": 60.54
+  },
+  {
+   "word": "that",
+   "start": 60.54,
+   "end": 60.8
+  },
+  {
+   "word": "star.",
+   "start": 60.8,
+   "end": 61.28
+  },
+  {
+   "word": "Subscribe",
+   "start": 61.98,
+   "end": 62.38
+  },
+  {
+   "word": "for",
+   "start": 62.38,
+   "end": 62.64
+  },
+  {
+   "word": "more",
+   "start": 62.64,
+   "end": 62.92
+  },
+  {
+   "word": "weird",
+   "start": 62.92,
+   "end": 63.32
+  },
+  {
+   "word": "what",
+   "start": 63.32,
+   "end": 63.6
+  },
+  {
+   "word": "-ifs.",
+   "start": 63.6,
+   "end": 64.1
+  }
+ ]
+}
