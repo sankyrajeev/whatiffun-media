@@ -247,7 +247,7 @@
    "end": 17.46
   },
   {
-   "word": "moon",
+   "word": " Moon",
    "start": 17.46,
    "end": 17.72
   },
@@ -382,7 +382,7 @@
    "end": 29.96
   },
   {
-   "word": "sun.",
+   "word": " Sun.",
    "start": 29.96,
    "end": 30.22
   },
@@ -417,18 +417,8 @@
    "end": 33.92
   },
   {
-   "word": "great",
+   "word": "great-great-grandchildren",
    "start": 33.92,
-   "end": 34.22
-  },
-  {
-   "word": "-great",
-   "start": 34.22,
-   "end": 34.56
-  },
-  {
-   "word": "-grandchildren",
-   "start": 34.56,
    "end": 35.22
   },
   {
@@ -657,13 +647,8 @@
    "end": 54.76
   },
   {
-   "word": "light",
+   "word": " light-day",
    "start": 54.76,
-   "end": 55.04
-  },
-  {
-   "word": "day",
-   "start": 55.04,
    "end": 55.26
   },
   {
@@ -777,13 +762,8 @@
    "end": 63.32
   },
   {
-   "word": "what",
+   "word": "what-ifs.",
    "start": 63.32,
-   "end": 63.6
-  },
-  {
-   "word": "-ifs.",
-   "start": 63.6,
    "end": 64.1
   }
  ]

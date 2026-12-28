@@ -1,0 +1,331 @@
+{
+ "title": "What if your car could drive straight up into space?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "DRIVE YOUR CAR",
+  "l2": "STRAIGHT TO SPACE?",
+  "img": "car-up.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "Your car could drive",
+   "l2": "straight up?",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "car-up.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "kicker": "CRUISE CONTROL",
+   "l1": "Point it at the sky",
+   "num": "100 km/h",
+   "num_at": 15,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.42,
+     "x": -0.42,
+     "y": 0.0,
+     "move": "none"
+    },
+    {
+     "img": "car-up.png",
+     "h": 0.95,
+     "x": 0.2,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 24,
+   "kicker": "ONE HOUR LATER",
+   "l1": "Space begins",
+   "num": "100 km up",
+   "num_at": 32,
+   "art": [
+    {
+     "img": "car-up.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  },
+  {
+   "at": 34,
+   "kicker": "FRED HOYLE SAID IT",
+   "l1": "Space is only",
+   "l2": "an hour's drive away",
+   "l2_at": 43,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.55,
+     "x": -0.35,
+     "y": 0.0,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 3.0
+    },
+    {
+     "img": "car-up.png",
+     "h": 0.9,
+     "x": 0.3,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.3
+    }
+   ]
+  },
+  {
+   "at": 48,
+   "kicker": "NEXT STOP",
+   "l1": "The Moon",
+   "num": "384,000 km",
+   "num_at": 53,
+   "art": [
+    {
+     "img": "moon.png",
+     "h": 0.6,
+     "x": 0.3,
+     "y": -0.2,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 3.0
+    },
+    {
+     "img": "car-up.png",
+     "h": 0.8,
+     "x": -0.3,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "kicker": "NONSTOP",
+   "l1": "Driving day and night",
+   "num": "160 days",
+   "num_at": 65,
+   "art": [
+    {
+     "img": "moon.png",
+     "h": 0.6,
+     "x": 0.3,
+     "y": -0.2,
+     "move": "none"
+    },
+    {
+     "img": "car-up.png",
+     "h": 0.8,
+     "x": -0.3,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 67,
+   "kicker": "APOLLO 11",
+   "l1": "Apollo 11 took",
+   "num": "about 3 days",
+   "num_at": 69,
+   "art": [
+    {
+     "img": "moon.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 1.5
+    }
+   ]
+  },
+  {
+   "at": 75,
+   "kicker": "THE SUN",
+   "l1": "150 million km",
+   "num": "171 years",
+   "num_at": 80,
+   "art": [
+    {
+     "img": "falling-clouds-sun.png",
+     "h": 0.7,
+     "x": 0.3,
+     "y": -0.15,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.0
+    },
+    {
+     "img": "car-up.png",
+     "h": 0.8,
+     "x": -0.32,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 82,
+   "kicker": "ROAD TRIP",
+   "l1": "Your great-grandkids",
+   "l2": "finish the drive",
+   "l2_at": 86,
+   "art": [
+    {
+     "img": "family-car.png",
+     "h": 0.85,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 0.8
+    }
+   ]
+  },
+  {
+   "at": 89,
+   "kicker": "NEAREST STAR",
+   "l1": "Proxima Centauri",
+   "num": "46 million years",
+   "num_at": 95,
+   "art": [
+    {
+     "img": "red-star.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 98,
+   "kicker": "THE TWIST",
+   "l1": "Voyager 1",
+   "l2": "farthest we've built",
+   "l2_at": 104,
+   "art": [
+    {
+     "img": "voyager.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 110,
+   "kicker": "ITS SPEED",
+   "l1": "610 times your car",
+   "num": "61,000 km/h",
+   "num_at": 113,
+   "art": [
+    {
+     "img": "car-up.png",
+     "h": 0.6,
+     "x": -0.4,
+     "move": "none",
+     "dim_at": 113
+    },
+    {
+     "img": "voyager.png",
+     "h": 0.85,
+     "x": 0.25,
+     "in_at": 112,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 118,
+   "kicker": "LEFT IN 1977",
+   "l1": "Last month it reached",
+   "l2": "one light-day away",
+   "l2_at": 128,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.35,
+     "x": -0.45,
+     "y": -0.15,
+     "move": "none"
+    },
+    {
+     "img": "voyager.png",
+     "h": 0.8,
+     "x": 0.25,
+     "y": -0.05,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 132,
+   "kicker": "EVEN SO",
+   "l1": "To that star:",
+   "num": "70,000+ years",
+   "num_at": 141,
+   "art": [
+    {
+     "img": "voyager.png",
+     "h": 0.7,
+     "x": -0.32,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 2.6
+    },
+    {
+     "img": "red-star.png",
+     "h": 0.55,
+     "x": 0.38,
+     "y": -0.15,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 148,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird what-ifs",
+   "l2_at": 150,
+   "art": [
+    {
+     "img": "car-up.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.03,
+     "per": 1.0
+    }
+   ]
+  }
+ ]
+}
