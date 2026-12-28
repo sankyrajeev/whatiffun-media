@@ -1,0 +1,245 @@
+{
+ "title": "What if a blue whale shrank to the size of a mouse?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "BLUE WHALE",
+  "l2": "SIZE OF A MOUSE?",
+  "img": "whale-palm.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "A blue whale shrank",
+   "l2": "to mouse size?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "whale-big.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 3.2
+    }
+   ]
+  },
+  {
+   "at": 12,
+   "kicker": "THE REAL ONE",
+   "l1": "A real blue whale",
+   "l2": "can weigh",
+   "l2_at": 16,
+   "num": "200 tons",
+   "num_at": 18,
+   "art": [
+    {
+     "img": "whale-big.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 3.6
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "kicker": "AS HEAVY AS",
+   "l1": "Thirty-three",
+   "l2": "elephants",
+   "l2_at": 25,
+   "num": "33",
+   "num_at": 24,
+   "art": [
+    {
+     "img": "elephant.png",
+     "h": 0.2,
+     "move": "none",
+     "grid": {
+      "n": 33,
+      "cols": 8,
+      "h": 0.19
+     },
+     "in_at": 24
+    }
+   ]
+  },
+  {
+   "at": 26,
+   "kicker": "ITS HEART",
+   "l1": "The size of a car",
+   "l2": "beats twice a minute",
+   "l2_at": 41,
+   "num": "2 a minute",
+   "num_at": 43,
+   "art": [
+    {
+     "img": "heart.png",
+     "h": 0.75,
+     "move": "pulse",
+     "amp": 0.05,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 46,
+   "kicker": "NOW SHRINK IT",
+   "l1": "Nine million",
+   "l2": "times smaller",
+   "l2_at": 50,
+   "num": "20 grams",
+   "num_at": 54,
+   "art": [
+    {
+     "img": "whale-big.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 3.0,
+     "out_at": 54
+    },
+    {
+     "img": "whale-palm.png",
+     "h": 0.98,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 2.0,
+     "in_at": 56
+    }
+   ]
+  },
+  {
+   "at": 61,
+   "kicker": "TINY = FAST",
+   "l1": "A mouse's heart",
+   "l2": "races like this",
+   "l2_at": 77,
+   "num": "500 a minute",
+   "num_at": 72,
+   "art": [
+    {
+     "img": "heart.png",
+     "h": 0.6,
+     "move": "pulse",
+     "amp": 0.06,
+     "per": 0.12
+    }
+   ]
+  },
+  {
+   "at": 84,
+   "kicker": "THEN THE COLD",
+   "l1": "Water steals heat",
+   "l2": "faster than air",
+   "l2_at": 96,
+   "num": "25\u00d7",
+   "num_at": 95,
+   "art": [
+    {
+     "img": "whale-palm.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 0.4
+    }
+   ]
+  },
+  {
+   "at": 101,
+   "kicker": "SKIN PER GRAM",
+   "l1": "A tiny body has",
+   "l2": "way more skin",
+   "l2_at": 106,
+   "num": "200\u00d7",
+   "num_at": 105,
+   "art": [
+    {
+     "img": "whale-palm.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 0.35
+    }
+   ]
+  },
+  {
+   "at": 112,
+   "kicker": "BY OUR MATHS",
+   "l1": "Its own weight",
+   "l2": "in krill, every day",
+   "l2_at": 123,
+   "num": "20 g a day",
+   "num_at": 121,
+   "art": [
+    {
+     "img": "krill.png",
+     "h": 0.12,
+     "move": "none",
+     "grid": {
+      "n": 12,
+      "cols": 4,
+      "h": 0.16
+     },
+     "in_at": 119
+    }
+   ]
+  },
+  {
+   "at": 131,
+   "kicker": "STANFORD FOUND",
+   "l1": "No tiny mammals",
+   "l2": "live in the sea",
+   "l2_at": 137,
+   "art": [
+    {
+     "img": "whale-palm.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.02,
+     "per": 0.35,
+     "dim_at": 140
+    }
+   ]
+  },
+  {
+   "at": 143,
+   "kicker": "THE SMALLEST ONE",
+   "l1": "The sea otter",
+   "l2": "eats a quarter a day",
+   "l2_at": 156,
+   "num": "25%",
+   "num_at": 158,
+   "art": [
+    {
+     "img": "sea-otter.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 164,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird what-ifs",
+   "l2_at": 166,
+   "art": [
+    {
+     "img": "whale-big.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 3.2
+    }
+   ]
+  }
+ ]
+}

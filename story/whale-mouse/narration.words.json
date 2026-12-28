@@ -392,7 +392,7 @@
    "end": 28.8
   },
   {
-   "word": "whales",
+   "word": " whale's",
    "start": 28.8,
    "end": 29.2
   },
@@ -497,7 +497,7 @@
    "end": 36.74
   },
   {
-   "word": "air",
+   "word": " air.",
    "start": 36.74,
    "end": 37.16
   },
@@ -572,7 +572,7 @@
    "end": 42.84
   },
   {
-   "word": "maths",
+   "word": " maths,",
    "start": 42.84,
    "end": 43.2
   },
@@ -632,7 +632,7 @@
    "end": 46.1
   },
   {
-   "word": "day",
+   "word": " day,",
    "start": 46.1,
    "end": 46.46
   },
@@ -772,7 +772,7 @@
    "end": 56.46
   },
   {
-   "word": "Earth",
+   "word": " Earth,",
    "start": 56.46,
    "end": 56.82
   },
@@ -842,13 +842,8 @@
    "end": 61.6
   },
   {
-   "word": "what",
+   "word": " what-ifs.",
    "start": 61.6,
-   "end": 61.9
-  },
-  {
-   "word": "-ifs.",
-   "start": 61.9,
    "end": 62.38
   }
  ]
