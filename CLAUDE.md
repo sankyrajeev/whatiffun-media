@@ -15,6 +15,15 @@ random chaos with decoys, elegant physical objects became clip-art cartoons, and
 1. **PATTERN FIRST.** Every object moves in ONE synchronised wave, swirl or ripple that is beautiful with no puzzle at all. NO random phase, NO decoys, NO speed jitter, no scenery.
 2. **HARD BY DESIGN.** The odd one shares the pattern exactly and breaks one property all the time that you only see by looking straight at it (spin direction, rhythm, order).
    **A single still must never reveal it.** Never a flash event twice a loop, never a gag.
+   **🧠 VERY HARD (owner, 2026-12-28: "make the puzzle very hard"). Both slots, from 12-29; overrides every softer difficulty line in this file.**
+   a. **56-72 objects**, each still at least 95 px wide at 1080 px. Hard because there is a lot to check, never because things are tiny, dark or blurred. (The held 30-pinwheel board is too easy.)
+   b. **One hidden property only.** Size, colour, brightness, speed, tilt, shadow and timing of the odd one are identical to its neighbours. No sound clue and no hint in the caption.
+   c. **The shared wave hides it.** The whole board moves in one big visible wave (tilt or height), so the eye follows the wave and not the odd one. Still no decoys and no random phase.
+   d. **Fair.** The odd one is wrong for the whole loop, so once you look straight at it for about a second you are 100% sure. Never a trick, never a tiny change of amount.
+   e. **Placement:** not in the outer ring, not in the middle 3x3, and not the same letter or number as the last four answers.
+   f. **Measure it** in check.py: only the test for the hidden property finds the odd cell. On plain signals (brightness, colour, amount of movement, flicker) it must rank between 25% and 75% of the board.
+   g. **Find test:** give a fresh reviewer motion crops of the full board, without the answer. If it names the right cell from the first 6 seconds, it is too easy: make it harder once and test again. Given a close crop of that one cell and a neighbour, it must be able to tell which is wrong.
+   h. The pill says something true, such as "MOST PEOPLE GIVE UP" only if comments back it; otherwise "PAUSING WON'T HELP YOU".
 3. **REAL 3D, premium.** three.js in headless Chrome: about 1.5 s a frame at 1080x1920, so a 4 s seamless cycle looped x3 renders in ~3 minutes. Start from `src/2026-12-24-spot-plates3d/`
    (scene.js, render.mjs, compose.py, params.json; `npm i three puppeteer-core` in /tmp/tops). Lacquer, brass, glass, porcelain, soft shadows, near-black room. NO cartoon characters, NO clip-art, NO emoji art, NO bright flat panels.
 4. **TWO reels a day, 13:00 and 18:00**, not four. 15:00 and MARBLE MUSIC (1.45-1.6k every time for two weeks) are paused. Never fill a slot with a weak reel: skip it and tell the owner.

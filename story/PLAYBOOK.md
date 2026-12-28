@@ -1,5 +1,7 @@
 # Story videos — playbook (read fully before making one)
 
+**ONE WHAT-IF A DAY (owner, 2026-12-28: "What ifs can be bought to one"). Only STORY A runs: Instagram 11:30, YouTube 13:40. STORY B is paused; ignore every STORY B line and "two a day" below. Pick a different kind of what-if from yesterday's.**
+
 **YouTube time change (2026-12-24, overrides the times below): STORY A goes to YouTube at 13:40 IST, not 11:00 (Metricool's shared YouTube quota resets at 13:30). Its Instagram Reel stays at 11:30. STORY B is unchanged.**
 
 Owner, 2026-11-21, after approving "What if the Eiffel Tower was made of human bones?" (16:9 + 9:16 in our look):
