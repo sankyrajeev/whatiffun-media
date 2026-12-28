@@ -1,0 +1,4 @@
+1. motion: majority CLOCKWISE | odd cells found: ['E2'] | weakest/median |curl| = 0.97
+2. stills: rank of E2 among 42 by single-frame anomaly in 12 stills: [15, 20, 30, 8, 15, 25, 19, 19, 16, 5, 14, 22] | median 17 | most anomalous per still: ['A1', 'E5', 'D5', 'A2', 'D3', 'A2', 'A1', 'B3', 'D1', 'B7', 'A3', 'F4']
+3. 720p/1.5 Mbps: odd cells found: ['E2'] | margin 0.96
+PASS
