@@ -1,0 +1,248 @@
+{
+ "title": "What if you saved up every blink and did them all at once?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "SAVE EVERY BLINK",
+  "l2": "ALL AT ONCE?",
+  "img": "blink-jar.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "You saved every blink",
+   "l2": "and did them at once?",
+   "l2_at": 7,
+   "art": [
+    {
+     "img": "blink-jar.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 13,
+   "kicker": "EVERY MINUTE",
+   "l1": "You blink about",
+   "num": "15 times",
+   "num_at": 16,
+   "art": [
+    {
+     "img": "eye-open.png",
+     "h": 0.4,
+     "y": -0.25,
+     "move": "pulse",
+     "amp": 0.04,
+     "per": 0.9,
+     "out_at": 17
+    },
+    {
+     "img": "eye-closed.png",
+     "h": 0.25,
+     "y": -0.3,
+     "move": "none",
+     "in_at": 17
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "kicker": "ADD THEM UP",
+   "l1": "14,000 a day",
+   "l2": "In 80 years:",
+   "l2_at": 26,
+   "num": "400 million+",
+   "num_at": 31,
+   "art": [
+    {
+     "img": "eye-closed.png",
+     "in_at": 21,
+     "grid": {
+      "n": 24,
+      "cols": 6,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "at": 33,
+   "kicker": "ALL THAT DARKNESS",
+   "l1": "Awake, eyes shut for",
+   "num": "10% of the time",
+   "num_at": 44,
+   "art": [
+    {
+     "img": "eye-closed.png",
+     "h": 0.3,
+     "y": -0.3,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 51,
+   "kicker": "SAVE ONE DAY",
+   "l1": "One day, all at once:",
+   "num": "1.5 hours",
+   "num_at": 64,
+   "art": [
+    {
+     "img": "blink-jar.png",
+     "h": 0.9,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.6
+    }
+   ]
+  },
+  {
+   "at_s": 23.85,
+   "kicker": "THAT'S",
+   "l1": "A whole movie,",
+   "l2": "eyes closed.",
+   "l2_at": 73,
+   "art": [
+    {
+     "img": "blind-walker.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.03,
+     "per": 1.4
+    }
+   ]
+  },
+  {
+   "at_s": 26.4,
+   "kicker": "SAVE ONE YEAR",
+   "l1": "Blind for",
+   "num": "24 days straight",
+   "num_at": 82,
+   "art": [
+    {
+     "img": "blind-walker.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.045,
+     "per": 1.1
+    }
+   ]
+  },
+  {
+   "at": 85,
+   "kicker": "SAVE A WHOLE LIFE",
+   "l1": "Darkness in one go:",
+   "num": "5+ years",
+   "num_at": 93,
+   "art": [
+    {
+     "img": "blink-jar.png",
+     "h": 0.95,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "kicker": "THE STRANGE PART",
+   "l1": "You never",
+   "l2": "notice any of it.",
+   "l2_at": 105,
+   "art": [
+    {
+     "img": "smiley-head.png",
+     "h": 0.6,
+     "y": -0.15,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 109,
+   "kicker": "SCIENTISTS IN LONDON",
+   "l1": "Your brain switches",
+   "l2": "off vision mid-blink",
+   "l2_at": 115,
+   "art": [
+    {
+     "img": "eye-open.png",
+     "h": 0.4,
+     "y": -0.25,
+     "move": "none",
+     "out_at": 122
+    },
+    {
+     "img": "eye-closed.png",
+     "h": 0.25,
+     "y": -0.3,
+     "move": "none",
+     "in_at": 122
+    }
+   ]
+  },
+  {
+   "at": 124,
+   "kicker": "A STUDY IN JAPAN",
+   "l1": "Each blink may be",
+   "l2": "a tiny brain rest",
+   "l2_at": 141,
+   "art": [
+    {
+     "img": "brain-break.png",
+     "h": 0.85,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 147,
+   "kicker": "ALL AT ONCE?",
+   "l1": "You'd lose",
+   "num": "400 million breaks",
+   "num_at": 155,
+   "art": [
+    {
+     "img": "brain-break.png",
+     "h": 0.85,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 2.4,
+     "dim_at": 154
+    }
+   ]
+  },
+  {
+   "at": 159,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird what-ifs",
+   "l2_at": 162,
+   "art": [
+    {
+     "img": "blink-jar.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 3.0
+    }
+   ]
+  }
+ ]
+}
