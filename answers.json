@@ -1,626 +1,630 @@
 {
-  "17": {
-    "answer": "E7",
-    "what": "the slightly longer pendulum"
-  },
-  "20": {
-    "answer": "F4",
-    "what": "the slower metronome"
-  },
-  "21": {
-    "answer": "B6",
-    "what": "the top spinning the other way"
-  },
-  "24": {
-    "answer": "K6",
-    "what": "the flame leaning into the wind"
-  },
-  "25": {
-    "answer": "C5",
-    "what": "the spring with the heavier weight"
-  },
-  "28": {
-    "answer": "I3",
-    "what": "the compass with the sticky pivot"
-  },
-  "29": {
-    "answer": "E3",
-    "what": "the hourglass whose sand flows up"
-  },
-  "33": {
-    "answer": "E4",
-    "what": "the lantern on the shorter cord"
-  },
-  "35": {
-    "answer": "E6",
-    "what": "the clock running backwards"
-  },
-  "36": {
-    "answer": "C6",
-    "what": "the glass whose tea tilts with the glass instead of staying level"
-  },
-  "37": {
-    "answer": "G4",
-    "what": "the door that opens from the left in a row where every other door opens from the right"
-  },
-  "39": {
-    "answer": "F5",
-    "what": "the swing that loops all the way over the top while every other swing turns back"
-  },
-  "40": {
-    "answer": "E6",
-    "what": "the carousel whose chairs swing inward toward the pole instead of flying outward"
-  },
-  "41": {
-    "answer": "C4",
-    "what": "the hammer that bounces back up and strikes a second time every cycle while every other hammer hits once"
-  },
-  "43": {
-    "answer": "D7",
-    "what": "the fan that keeps turning the whole time while every other fan comes to a dead stop every few seconds"
-  },
-  "44": {
-    "answer": "B6",
-    "what": "the lamp whose pawn's shadow leans toward the light instead of away from it"
-  },
-  "45": {
-    "answer": "D6",
-    "what": "the pancake that goes up and comes down flat without ever turning over while every other pancake flips"
-  },
-  "47": {
-    "answer": "E5",
-    "what": "the padlock whose shackle springs open every time its key turns while every other lock stays shut"
-  },
-  "48": {
-    "answer": "C15",
-    "what": "the gear turning the same way as both its neighbours, so its teeth grind straight through theirs (meshed gears must turn opposite ways)"
-  },
-  "49": {
-    "answer": "F3",
-    "what": "the umbrella that blows inside out into a cup every time it opens, while every other umbrella just flattens for a moment and springs back"
-  },
-  "50": {
-    "answer": "F4",
-    "what": "the coin that comes down standing on its edge every single toss while every other coin lands flat"
-  },
-  "51": {
-    "answer": "G5",
-    "what": "the watering can whose water falls UP: its stream curls into the air instead of dropping into the bowl (gravity reversed)"
-  },
-  "52": {
-    "answer": "D7",
-    "what": "the arrow that punches straight through its target and ends up sticking out of the BACK of it, pointing the wrong way, while every other arrow sticks in the front"
-  },
-  "53": {
-    "answer": "E5",
-    "what": "the toaster that only ever pops ONE slice: its second slice stays down in the glowing slot while every other toaster pops both"
-  },
-  "54": {
-    "answer": "E3",
-    "what": "the hot-air balloon that DROPS every time its burner fires and floats up while the burner is off, while every other balloon shoots up on the flame and slowly sinks (hot air rises, so it breaks physics)"
-  },
-  "55": {
-    "answer": "52",
-    "what": "metronome (2) + gear (10) × hourglass (5): the multiplication comes first, so 2 + 50 = 52, not 60"
-  },
-  "56": {
-    "answer": "D4",
-    "what": "the yo-yo that drops to the bottom of its string and never climbs back up: it just keeps spinning down there while every other yo-yo returns to the hand"
-  },
-  "57": {
-    "answer": "D6",
-    "what": "the die that lands on SEVEN pips (two columns of three plus a centre pip) every single roll, a face no real die has, while every other die lands on 1 to 6"
-  },
-  "58": {
-    "answer": "F4",
-    "what": "the hourglass whose sand falls UP: after every flip its full bulb is at the bottom, the grains climb through the neck and pile on the ceiling of the top bulb, while every other hourglass drains downward"
-  },
-  "59": {
-    "answer": "C6",
-    "what": "the bell whose clapper is stuck: it swings just like the other 51 but its clapper never hits the rim, so it never flashes, never sends out sound rings and only gives a dull clonk"
-  },
-  "60": {
-    "answer": "F3",
-    "what": "the rubber stamp that prints its R backwards (a mirrored Я) every time it comes down, while the other 63 print a normal R"
-  },
-  "61": {
-    "answer": "E5",
-    "what": "the windsock that streams INTO the wind (to the left, back toward where the wind comes from) every time a gust fills it, while all the other 55 stream downwind to the right"
-  },
-  "62": {
-    "answer": "B6",
-    "what": "the boom gate that opens DOWNWARD: every 2.4 s its striped arm dips into the road (and its counterweight rises) while all the other 55 gates lift their arms up"
-  },
-  "63": {
-    "answer": "D6",
-    "what": "the swing that never stops: every other swing gets a push, dies away and hangs dead still, while D6 keeps swinging the whole time"
-  },
-  "64": {
-    "answer": "C7",
-    "what": "the windscreen wiper that never turns back: every other wiper sweeps back and forth, while C7 keeps going round the same way, diving down through the bonnet and coming up the other side"
-  },
-  "65": {
-    "answer": "F4",
-    "what": "the toaster whose toast does a full somersault every time it pops, while the other 47 slices pop straight up and drop back in"
-  },
-  "66": {
-    "answer": "F3",
-    "what": "the wind turbine that spins anticlockwise: every gust whips the other 60 round clockwise, while F3's amber blade goes round the other way"
-  },
-  "67": {
-    "answer": "G4",
-    "what": "the pedal bin that opens twice: every other lid flips up once and slams shut, while G4 slams and flips straight open again every time"
-  },
-  "68": {
-    "answer": "C5",
-    "what": "the washing machine that never stops: every other machine spins its laundry, winds down and stops dead, while C5 keeps spinning the whole time"
-  },
-  "69": {
-    "answer": "E5",
-    "what": "the tap that breaks physics: every other tap drips down into its basin, while E5's drops jump out of the basin and fall UP into the spout"
-  },
-  "70": {
-    "answer": "D6",
-    "what": "the plunger that turns inside out: every other plunger pops off its drain and lands on its cup, while D6's rubber cup flips into an upside-down bowl every time it pops"
-  },
-  "71": {
-    "answer": "E6",
-    "what": "the Ferris wheel that turns the other way: all 47 other wheels turn clockwise, while E6 turns anti-clockwise the whole time"
-  },
-  "72": {
-    "answer": "E5",
-    "what": "the cuckoo clock that pops out twice: every other cuckoo pops out once per cycle, while E5's bird pops out, ducks back in and pops out again every 2.4 s"
-  },
-  "73": {
-    "answer": "F3",
-    "what": "the rocking chair that never stops: every other chair gets a push, rocks two big swings and then stands still, while F3 rocks at full swing the whole time"
-  },
-  "74": {
-    "answer": "C5",
-    "what": "the bottle that lands on its cap: every other bottle flips a full turn and lands upright, while C5 only turns half way, so every other flip it lands upside down on its cap"
-  },
-  "75": {
-    "answer": "E4",
-    "what": "the chimney whose smoke falls: every other chimney's smoke rises into the sky, while E4's smoke slides down its roof and pools on the ground"
-  },
-  "76": {
-    "answer": "D7",
-    "what": "the book that flips backwards: every other book turns its pages right to left, while D7 turns its pages left to right"
-  },
-  "77": {
-    "answer": "E3",
-    "what": "the tulip that opens inside out: every other tulip opens its petals up into a cup, while E3's petals fold right back and hang down round its stem every 2.4 s"
-  },
-  "78": {
-    "answer": "E3",
-    "what": "the wiper that goes too far: every other wiper stops at the edge of its windscreen, while E3's swings right past its stop, off the glass and down over the bonnet, twice every loop"
-  },
-  "79": {
-    "answer": "G6",
-    "what": "the garage that opens the wrong way: every other roller door rolls UP into its frame, while G6's door slides DOWN through the floor and hangs over the driveway, twice every loop"
-  },
-  "80": {
-    "answer": "C7",
-    "what": "the stapler that staples twice: every other stapler slams once per stroke, while C7's arm flies straight back up and fires a second staple, twice every loop"
-  },
-  "81": {
-    "answer": "F7",
-    "what": "the drinking bird that stops mid-air: every other bird rocks non-stop and only rests with its beak in the water, while F7 freezes tilted halfway down with its beak in empty air for half a second, twice every loop"
-  },
-  "82": {
-    "answer": "B8",
-    "what": "the sprinkler that breaks physics: every other sprinkler's water arcs up and falls back onto its lawn, while B8's water reaches the top of its arc and keeps rising, curling up into the sky twice every loop"
-  },
-  "83": {
-    "answer": "C8",
-    "what": "the record that spins backwards: every other record turns clockwise the whole time (some just stop for a moment and start again), while C8 swings half a turn the wrong way, anticlockwise, twice every loop"
-  },
-  "84": {
-    "answer": "G3",
-    "what": "the toaster that flips its toast: every other toaster pops its slice straight up (some wobble or tilt a little), while G3 sends its toast into a full somersault, twice every loop"
-  },
-  "85": {
-    "answer": "B6",
-    "what": "the barrier that swings over the top: every other barrier lifts to straight up and drops back down (a few bounce a little past upright and settle), while B6 swings right over its own post to the other side for a split second, twice every loop"
-  },
-  "86": {
-    "answer": "H4",
-    "what": "the jack-in-the-box that pops up twice: every other box pops its star up once and holds it (a few stars just dip on their springs with the lid still open), while H4's star shoots up, drops straight back in, the lid slams shut and it pops right out again, twice every loop"
-  },
-  "87": {
-    "answer": "D10",
-    "what": "the goldfish that escapes its tank: every other fish turns back at the glass (a few just bump their noses on it), while D10's fish swims straight through the glass, out into the gap between the tanks and back in, twice every loop"
-  },
-  "88": {
-    "answer": "B8",
-    "what": "the parachute that turns inside out: every other parachute keeps its dome up (a few get squashed flat by a gust and puff back), while twice a loop B8's canopy flips into a bowl hanging below the rim"
-  },
-  "89": {
-    "answer": "F7",
-    "what": "the ceiling fan that spins backwards: every other fan turns clockwise (a few slow down and pick up again), while twice a loop F7 swings about half a turn anticlockwise before carrying on"
-  },
-  "90": {
-    "answer": "E8",
-    "what": "the seesaw that never stops: every other seesaw thumps down on its tyre and rests for about a second before tipping back (a few bounce twice first), while E8 touches down and swings straight back, all loop long"
-  },
-  "91": {
-    "answer": "G3",
-    "what": "the lift that opens twice: every other lift opens, holds, shuts and rests (a few doors bounce a little way open on their rubber edge and shut again), while twice a loop G3 shuts and immediately slides fully open again for a split second"
-  },
-  "92": {
-    "answer": "C8",
-    "what": "the prize wheel that spins backwards: every other wheel turns clockwise (a few slow almost to a stop and pick up again), while twice a loop C8 swings about half a turn anticlockwise, its flapper flipping to the other side"
-  },
-  "93": {
-    "answer": "F3",
-    "what": "the rocking horse that never stops: every other horse rocks, settles level and rests for a second or so before it rocks again (a few start up or settle at the same moment), while F3 never rests: twice a loop, just as its swing dies down, it surges straight back to a full rock"
-  },
-  "94": {
-    "answer": "B6",
-    "what": "the drawbridge that opens downward: every other bridge lifts its leaves UP and closes (a few land hard and bounce a little below the deck), while twice a loop B6 swings both leaves DOWN into the canal for a split second and back"
-  },
-  "95": {
-    "answer": "B9",
-    "what": "the car boot that slams twice: every other car opens its boot, holds it and slams it shut once (a few lids bounce a little way up and drop again), while twice a loop B9 slams, flies fully open again and slams a second time"
-  },
-  "96": {
-    "answer": "E8",
-    "what": "the revolving door that turns the wrong way: every other door is pushed and coasts the same way (front wings sweeping left to right; a few hit their stop and rock back a few degrees), while twice a loop E8 sweeps about 75 degrees the WRONG way in 0.6 s and is then pushed on forwards"
-  },
-  "97": {
-    "answer": "B7",
-    "what": "the punching bag that never stops: every other bag is punched, swings, dies down and hangs still for a second or so before the next punch (a few are punched or settle at the same moment), while B7 never hangs still: twice a loop, just as its swing dies down, it surges straight back to a full swing with no glove touching it"
-  },
-  "98": {
-    "answer": "F8",
-    "what": "the shop shutter that goes through the floor: every other shutter rolls down, clangs onto the pavement (a few bounce a little) and rolls back up, while twice a loop F8 doesn't stop at the ground — it slides straight down through the pavement over the shop below for half a second, then pops back up"
-  },
-  "99": {
-    "answer": "E9",
-    "what": "the mousetrap that snaps twice: every other trap snaps once (a few bars bounce high and drop back), then gets slowly reset, while twice a loop E9 snaps, its bar flies straight back to the set side and snaps a second time"
-  },
-  "100": {
-    "answer": "C7",
-    "what": "the fridge that opens the wrong side: every other fridge door is hinged on the left and swings open to the left (a few just peek open for a moment), while twice a loop C7's door swings open from the RIGHT side, the handle side, for half a second and snaps shut"
-  },
-  "101": {
-    "answer": "G3",
-    "what": "the office chair that never stops: every other chair gets a push (a swoosh and a little hop), spins, slows down and sits still for a moment, while G3 never sits still: twice a loop, just as its spin dies to a slow creep, it speeds straight back up with nobody pushing it"
-  },
-  "102": {
-    "answer": "G6",
-    "what": "the snow globe that breaks physics: every other globe only gets snow in the air when it is flipped over, then the snow drifts down and settles, while twice a loop G6 sits perfectly still and its snow falls UP and packs against the top of the glass"
-  },
-  "103": {
-    "answer": "G7",
-    "what": "the toilet lid that slams twice: every other lid drops, slams shut (a few bounce up a little and fall back) and stays down until it is lifted again, while twice a loop G7's lid slams, flies all the way back up to the tank and slams a SECOND time"
-  },
-  "104": {
-    "answer": "F7",
-    "what": "the dump truck that tips the wrong way: every other truck tips its bed backwards (the front end rises behind the cab) and pours its sand out of the tail into the grate (a few do a quick half-dump), while twice a loop F7's bed tips FORWARD, hinged at the cab end, so its tail rises and the sand spills over its own cab"
-  },
-  "105": {
-    "answer": "B7",
-    "what": "the microwave that never stops: every other microwave runs (window lit, the mug circling on the plate), dings, goes DARK and rests until its start button flashes, while B7 never goes dark: twice a loop, just as its run ends, its light dims and the plate slows, then it brightens and speeds straight back up with no button press"
-  },
-  "106": {
-    "answer": "C3",
-    "what": "the piggy bank that spits it back out: every other pig swallows each coin that drops into its slot (a few coins clink off a pig's back and bounce before dropping in), while twice a loop C3's coin goes all the way into the slot and 0.3 s later pops back UP out of the slot and drops in again"
-  },
-  "107": {
-    "answer": "E8",
-    "what": "the cash drawer that opens twice: every other register's drawer springs out with a bell, hangs open and is pushed shut (a few bounce back out a little and close again), while twice a loop E8's drawer springs out, snaps shut and springs fully out AGAIN"
-  },
-  "108": {
-    "answer": "F3",
-    "what": "the drawbridge that lifts the wrong way: every other bridge lifts its deck from the tower end (the far tip rises; a few do a quick half-second lift), while twice a loop F3's deck hinges at the FAR bank and its tower end rises, leaning back over its own tower"
-  },
-  "109": {
-    "answer": "C8",
-    "what": "the spinning top that never falls: every other top spins, slows, wobbles wider and wider and topples onto its side before being launched again (some wobble wide and fall at the very same moment), while twice a loop C8 wobbles wide exactly like a top about to fall, then straightens up and speeds back up, never touching the mat"
-  },
-  "110": {
-    "answer": "D8",
-    "what": "the claw machine that lets you win: every other claw grabs a teddy and drops it on the way back (some right at the chute's rim, where it bounces back onto the pile), while twice a loop D8's claw carries its teddy all the way and drops it INTO the prize chute"
-  },
-  "111": {
-    "answer": "B6",
-    "what": "the hamster that runs backwards: every other hamster sprints forwards (its wheel turning clockwise), then stops dead, gets carried up the back of its wheel and swings back down (some swinging back at the very same moment), while twice a loop B6 keeps running facing right but its legs go the other way and its wheel spins hard the WRONG way"
-  },
-  "112": {
-    "answer": "C8",
-    "what": "the laptop that opens twice: every other laptop swings its lid open once, stays open, then shuts (some lids bounce back up a little as they shut), while twice a loop C8 flips open, slams shut and flips open again in half a second"
-  },
-  "113": {
-    "answer": "F7",
-    "what": "the windmill that never stops: every other windmill is caught by a gust, spins, slows down and coasts to a full stop (some stopping at the very same moment), while twice a loop F7 slows to a crawl like a mill about to stop - then spins back up with no gust at all, never standing still"
-  },
-  "114": {
-    "answer": "B5",
-    "what": "the swing that goes all the way round: every other swing swings back and forth non-stop (some swing so high their rider goes above the bar for an instant, then falls back), while twice a loop B5 swings up, right OVER the top bar and down the other side in a full 360 loop, then carries on swinging"
-  },
-  "115": {
-    "answer": "G7",
-    "what": "the prize wheel that spins the wrong way: every other wheel is spun clockwise, clicks over its pegs, slows, stops and gets kicked back a little by its flapper (some rocking back at the very same moment), while twice a loop G7, in the middle of a spin, whirls ANTICLOCKWISE for half a second, its flapper flicking the other way, then carries on clockwise"
-  },
-  "116": {
-    "answer": "B7",
-    "what": "the lift that shuts twice: every other lift opens, holds and shuts once (some doors bounce a little as they shut), while twice a loop B7 shuts, springs wide open again and shuts a second time in about half a second"
-  },
-  "117": {
-    "answer": "C8",
-    "what": "the crane that drops its load: every other crane hoists, carries and gently lowers its crate on the hook (some lower fast and bounce on the cable, some set down at the very same moment), while twice a loop C8's crate slips out of its slings just as it starts lowering, falls free, bounces and tips over, and the empty hook comes down after it"
-  },
-  "118": {
-    "answer": "E7",
-    "what": "the cat that lands on its head: every other cat hops, flips all the way round and lands on its feet (some do a double flip, some teeter hard, many are upside down for an instant in mid-air), while twice a loop E7's flip stops half-way and it lands upside down on its head for a moment, then hops back onto its feet"
-  },
-  "119": {
-    "answer": "G6",
-    "what": "the hot-air balloon that sinks when it burns: every other balloon rises every time its burner flares (some drop fast with the burner OFF, which is just venting), while twice a loop G6's flame flares and it drops instead of rising — hot air pushing it down breaks physics"
-  },
-  "120": {
-    "answer": "F7",
-    "what": "the lighthouse that spins backwards: every other lamp's beam sweeps across the front from left to right (some stall mid-sweep, some whip round fast), while twice a loop F7's beam sweeps across the front from right to left for about half a second"
-  },
-  "121": {
-    "answer": "In the Hall of the Mountain King",
-    "what": "Edvard Grieg, 1875 (from Peer Gynt)"
-  },
-  "122": {
-    "answer": "E8",
-    "what": "the bridge that lifts through its own top: every other bridge lifts its deck up to its stop just under the top beam and lowers it again (some rush up fast, some hit the stop and bounce down a little), while twice a loop E8's deck keeps rising, passes straight through the top beam and sits on top of it for a moment before dropping back"
-  },
-  "123": {
-    "answer": "F4",
-    "what": "the cable car that loops the loop: every other cabin glides from pylon to pylon and swings on its hanger when it starts and stops (some brake hard and swing up almost sideways), while twice a loop F4's cabin swings all the way over its own cable in a full circle as it pulls in"
-  },
-  "124": {
-    "answer": "B7",
-    "what": "the bucket that tips twice: every other bucket fills up, tips over once, dumps its water and swings back upright (some rebound hard the other way, some lurch half-over and fall back without pouring), while twice a loop B7 dumps its water, swings back upright and immediately tips right over again, empty"
-  },
-  "125": {
-    "answer": "Ode to Joy",
-    "what": "Ludwig van Beethoven, 1824 (the finale of his Ninth Symphony)"
-  },
-  "126": {
-    "answer": "G3",
-    "what": "the rocket that lands upside down: every other rocket lifts off, hovers and lands back on its pad engine-first (some tumble hard in the air and right themselves, some bounce on landing), while twice a loop G3 flips over just before touchdown and lands on its nose with its flame pointing up, then flips back"
-  },
-  "127": {
-    "answer": "C8",
-    "what": "the frog that jumps backwards: every other frog turns around to face the other lily pad before it leaps (some leap extra high, some glance back and forth first), while twice a loop C8 skips the turn and leaps tail-first, legs kicking the wrong way"
-  },
-  "128": {
-    "answer": "E8",
-    "what": "the car that runs the red light: every other car rolls up, stops at the white line while its light is red and pulls away on green (some cruise straight through on green), while twice a loop the car in E8 drives straight over the line and through the crossing while its light is still red"
-  },
-  "129": {
-    "answer": "Für Elise",
-    "what": "Ludwig van Beethoven, 1810"
-  },
-  "130": {
-    "answer": "F7",
-    "what": "the rubber duck that sinks: every other duck floats, rocking on the waves and dunking its head (some tip right over tail-up, some hop out of the water), while twice a loop the duck in F7 goes completely under the water with a trail of bubbles and then bobs back up"
-  },
-  "131": {
-    "answer": "G3",
-    "what": "the digger that dumps on itself: every other digger scoops earth from the trench, swings round and tips it on the heap behind it (some lift the full bucket high over their cab and hold it there first), while twice a loop the digger in G3 lifts its bucket over its own cab and tips the earth onto its own roof"
-  },
-  "132": {
-    "answer": "F4",
-    "what": "the firework that bursts twice: every other firework climbs from its rooftop and bursts once (some burst with an extra inner ring, some crackle into glitter as they fade), while twice a loop the firework in F4 bursts and then, half a second later and with no new rocket, bursts again from the same spot"
-  },
-  "133": {
-    "answer": "Canon in D",
-    "what": "Johann Pachelbel, c. 1680"
-  },
-  "134": {
-    "answer": "E8",
-    "what": "the penguin that slides uphill: every other penguin waddles up its snow ramp and belly-slides back DOWN (some slip and slide back down feet first, some hop up, some lie paddling at the bottom), while twice a loop the penguin in E8 flops on its belly at the bottom and slides UP to the top of its ramp"
-  },
-  "135": {
-    "answer": "B7",
-    "what": "the curtain that opens upwards: every other curtain parts sideways and closes again (some only peek open, some snap open and shut, some billow at the hem), while twice a loop the curtain in B7 flies straight UP and drops back down"
-  },
-  "136": {
-    "answer": "E3",
-    "what": "the boat that sails through a shut gate: every other boat waits until its violet gate swings open along the bank (some stall at the red light, some gates slam shut right behind them or swing half shut and back), while twice a loop the boat in E3 glides straight through its gate while it is still shut, red light on"
-  },
-  "137": {
-    "answer": "Rondo alla Turca (Turkish March)",
-    "what": "Wolfgang Amadeus Mozart, 1783"
-  },
-  "138": {
-    "answer": "B8",
-    "what": "the mole that pops up upside down: every other mole pops up head first and looks around (some turn their backs, some wave their paws, some hop right out), while twice a loop the mole in B8 pops up feet first, tail and pink feet in the air, face upside down at the rim"
-  },
-  "139": {
-    "answer": "E8",
-    "what": "the sheep that goes under its pole: every other sheep hops over its raspberry pole (some only just skim it, some leap extra high, some crouch long or trot up and back off), while twice a loop the sheep in E8 squashes flat and scuttles underneath it"
-  },
-  "140": {
-    "answer": "F3",
-    "what": "the goldfish that swims backwards: every other goldfish swims head first across its bowl and turns round at the glass (some turn back half way, some dart, some wiggle round and back, one stops to blow a bubble), while twice a loop the goldfish in F3 glides the whole way across its bowl TAIL first"
-  },
-  "141": {
-    "answer": "Jingle Bells",
-    "what": "James Lord Pierpont, 1857"
-  },
-  "142": {
-    "answer": "D9",
-    "what": "the plane that lands on its roof: every other plane lands on its wheels (some barrel-roll in the air, some bounce or dive steeply), while twice a loop the plane in D9 rolls over and touches down UPSIDE DOWN, skidding on its roof before hopping back onto its wheels"
-  },
-  "143": {
-    "answer": "C11",
-    "what": "the train that goes over the hill: every other train runs through the tunnel in its hill (some puff a big smoke cloud over the hilltop, some back out and go in again, some dash), while twice a loop the train in C11 climbs up and drives over the top of its hill instead"
-  },
-  "144": {
-    "answer": "E4",
-    "what": "the bus that skips its stop: every other bus brakes, stops at its red bus-stop sign and opens its doors (some stop only for a blink, some creep forward and stop again), while twice a loop the bus in E4 drives straight past its stop without slowing, doors shut"
-  },
-  "145": {
-    "answer": "Eine kleine Nachtmusik",
-    "what": "Wolfgang Amadeus Mozart, 1787"
-  },
-  "146": {
-    "answer": "B8",
-    "what": "the dolphin that dives in tail first: every other dolphin leaps out of the sea and dives back in nose first (some do a full somersault, some leap extra high), while twice a loop the dolphin in B8 stops at the top, stands upright nose to the sky and drops into the water TAIL first"
-  },
-  "147": {
-    "answer": "G3",
-    "what": "the firefighter that slides UP the pole: every other firefighter drops out of the hole, slides down the brass pole, lands and runs off (some bounce back up a little after landing, some stop half way and kick their legs), while twice a loop the firefighter in G3 lands and then shoots straight back UP the pole into the hole"
-  },
-  "148": {
-    "answer": "E7",
-    "what": "the sled that lands upside down: every other kid hits the snow jump and lands on the runners (some do a full backflip, one does big air, one wobbles), while twice a loop the kid in E7 does only half a flip and lands UPSIDE DOWN, head in the snow under the sled, skids for half a second, then rolls back over"
-  },
-  "149": {
-    "answer": "Can-Can (Galop infernal)",
-    "what": "Jacques Offenbach, 1858"
-  },
-  "150": {
-    "answer": "C9",
-    "what": "the dog that lands on its back: every other dog chases its frisbee, leaps and catches it and lands on its feet (some do a full backflip, some miss and fetch it from the grass, some leap extra high), while twice a loop the dog in C9 turns only half way over and lands FLAT ON ITS BACK, legs kicking in the air, frisbee in its mouth, then rolls back over"
-  },
-  "151": {
-    "answer": "B8",
-    "what": "the kangaroo that hops backwards: every other kangaroo bounds forwards across its strip, turns round and hops back (some turn and hop straight back the other way, some hop on the spot), while twice a loop the kangaroo in B8 keeps facing forwards and does one hop BACKWARDS, tail first — something real kangaroos can't do"
-  },
-  "152": {
-    "answer": "D10",
-    "what": "the chicken that crosses on red: every other chicken waits at the kerb while its road glows red (pecking, bobbing; a few step off the kerb and straight back) and walks across the zebra when it turns green (some dash across fast), while twice a loop the chicken in D10 dashes across while its light is still RED"
-  },
-  "153": {
-    "answer": "The Entertainer",
-    "what": "Scott Joplin, 1902"
-  },
-  "154": {
-    "answer": "F3",
-    "what": "the diver that falls upwards: every other diver bounces on the board, dives in head first, swims to the ladder and climbs back up (some climb out very fast, some spring high on the board, some somersault), while twice a loop the diver in F3 flies back UP out of the water feet first, like a rewind, and lands on its board"
-  },
-  "155": {
-    "answer": "E8",
-    "what": "the crab that walks forwards: every other crab scuttles sideways (some turn a quarter and scuttle up or down, still sideways for them), while twice a loop the crab in E8 takes a step straight forwards, the way its eyes point"
-  },
-  "156": {
-    "answer": "B7",
-    "what": "the runner that false starts: every row is one heat of 6 that crouches in the blocks together and sprints when its row's starter flash fires (some flinch in the blocks, some react late), while twice a loop the runner in B7 leaves the blocks before its heat's flash, with the rest of its row still crouched"
-  },
-  "157": {
-    "answer": "Carol of the Bells",
-    "what": "Mykola Leontovych, 1916"
-  },
-  "158": {
-    "answer": "F7",
-    "what": "the owl whose head does a full spin: every other owl only tilts its head left and right, about a quarter turn at most, while twice a loop the owl in F7 spins its head all the way round, right through upside down"
-  },
-  "159": {
-    "answer": "B3",
-    "what": "the turtle that jumps out of its shell: every other turtle stays inside, even when its whole shell hops into the air, while twice a loop the turtle in B3 leaps right out in its spotty shorts and drops back in"
-  },
-  "160": {
-    "answer": "E7",
-    "what": "the Santa who uses the front door: every other Santa only ever pops out of his chimney, and the doors are for the green elves, while twice a loop the Santa in E7 comes bouncing out of the door"
-  },
-  "161": {
-    "answer": "Deck the Halls",
-    "what": "traditional Welsh carol (Nos Galan), 1794"
-  },
-  "162": {
-    "answer": "G5",
-    "what": "the snowman whose head comes off: every other snowman only tosses his top hat into the air (some flip it, some leap with it on) and his head always stays on his body, while twice a loop the snowman in G5 pops his whole HEAD off with the hat still on it, then catches it again"
-  },
-  "163": {
-    "answer": "D8",
-    "what": "the ice-cream van that grows legs: every other van stays on its wheels when it hops (some jump, some pull a wheelie, some rise up on springs), while twice a loop the van in D8 stands up on two legs in stripy socks and red sneakers"
-  },
-  "164": {
-    "answer": "C6",
-    "what": "the giraffe whose neck stretches: every other giraffe only sways, dips its head, rears up or jumps and its neck always stays the same length, while twice a loop the giraffe in C6 keeps its feet on the ground and its neck shoots up to more than twice as long"
-  },
-  "165": {
-    "answer": "Joy to the World",
-    "what": "Lowell Mason, 1839"
-  },
-  "166": {
-    "answer": "F4",
-    "what": "the pig that flies: every other pig only leaps, rears up or kicks its heels (the white doves fluttering past are just birds), while twice a loop the pig in F4 sprouts two white wings and flaps up into the air"
-  },
-  "167": {
-    "answer": "E7",
-    "what": "the lion that wears a wig: every other lion only shakes its mane, roars or leaps and its mane always stays on its head, while twice a loop the mane of the lion in E7 flies right off and shows its little bald head"
-  },
-  "168": {
-    "answer": "F3",
-    "what": "the monster truck that does a backflip: every other truck only jumps, pulls a wheelie or stands on its nose and always comes back down the same way, while twice a loop the truck in F3 goes all the way round in the air"
-  },
-  "169": {
-    "answer": "William Tell Overture (Finale)",
-    "what": "Gioachino Rossini, 1829"
-  },
-  "170": {
-    "answer": "D8",
-    "what": "the T-rex that moonwalks: every other T-rex always stomps face first (some turn back half way, some dash, some stop to roar), while twice a loop the T-rex in D8 slides the whole way across tail first"
-  },
-  "171": {
-    "answer": "B7",
-    "what": "the whale that swims upside down: every other whale only breaches, dives or leaps and always stays belly down, while twice a loop the whale in B7 rolls right over and swims with its white belly in the air"
-  },
-  "172": {
-    "answer": "C7",
-    "what": "the horse that is a unicorn: every other horse only nods, whinnies, rears up or throws a carrot in the air (those orange \"horns\" are just carrots), while twice a loop the horse in C7 grows a golden horn and a rainbow mane"
-  },
-  "173": {
-    "answer": "Spring (The Four Seasons)",
-    "what": "Antonio Vivaldi, 1725"
-  },
-  "174": {
-    "answer": "F7",
-    "what": "the ladybug that walks backwards: every other ladybug always walks head first (they turn round at each end, dash, spin or flutter their wings), while twice a loop the ladybug in F7 skips its turn and scuttles across tail first"
-  },
-  "175": {
-    "answer": "E7",
-    "what": "the banana that peels itself: every other banana only sways, hops, twirls or squats (the ones turning edge-on just look thin), while twice a loop the banana in E7 flops its peel open and zips it back up"
-  },
-  "176": {
-    "answer": "E3",
-    "what": "the submarine that flips upside down: every other submarine stays tower-up (they glide, dive nose-down, turn round end-on or dash), while twice a loop the submarine in E3 rolls over and cruises upside down with its tower underneath"
-  },
-  "177": {
-    "answer": "Dance of the Sugar Plum Fairy",
-    "what": "Pyotr Ilyich Tchaikovsky, The Nutcracker, 1892"
-  },
-  "178": {
-    "answer": "F6",
-    "what": "the robot that pops its head off: every other robot only hops, waves its arms, turns its head round or boings its springy antenna and its head always stays on, while twice a loop the robot in F6 launches its whole head off its neck, flips it in the air and catches it again"
-  },
-  "179": {
-    "answer": "C8",
-    "what": "the bat that isn't upside down: every other bat only hangs by its feet, flapping, swinging, twirling or bouncing, while twice a loop the bat in C8 lets go, flips the right way up with its ears up for a split second, and grabs on again"
-  },
-  "180": {
-    "answer": "E9",
-    "what": "the snail that slides backwards: every other snail always slides head first (they turn round with a little hop at each end, zip forward, tuck into their shells or rear up), while twice a loop the snail in E9 skips its turn and zips back across its lane tail first"
-  },
-  "181": {
-    "answer": "We Wish You a Merry Christmas",
-    "what": "traditional English carol (18th–19th century)"
-  },
-  "182": {
-    "answer": "E6",
-    "what": "the plate spinning the wrong way: all 56 plates wobble in exactly the same wave, but only the plate in E6 spins the opposite way"
-  },
-  "183": {
-    "answer": "elephant, rabbit, octopus",
-    "what": "three animals made only of movement: every single frame is random gold tiles, so they vanish the moment you pause"
-  },
-  "186": {
-    "answer": "C7",
-    "what": "the spiral that pours inward: all 56 discs ride the same ripple, but only the disc in C7 spins the other way, so its spiral sucks inward while the other 55 pour outward"
-  },
-  "189": {
-    "answer": "C6",
-    "what": "the pendulum that swings 11 times while the others swing 12"
-  }
+ "17": {
+  "answer": "E7",
+  "what": "the slightly longer pendulum"
+ },
+ "20": {
+  "answer": "F4",
+  "what": "the slower metronome"
+ },
+ "21": {
+  "answer": "B6",
+  "what": "the top spinning the other way"
+ },
+ "24": {
+  "answer": "K6",
+  "what": "the flame leaning into the wind"
+ },
+ "25": {
+  "answer": "C5",
+  "what": "the spring with the heavier weight"
+ },
+ "28": {
+  "answer": "I3",
+  "what": "the compass with the sticky pivot"
+ },
+ "29": {
+  "answer": "E3",
+  "what": "the hourglass whose sand flows up"
+ },
+ "33": {
+  "answer": "E4",
+  "what": "the lantern on the shorter cord"
+ },
+ "35": {
+  "answer": "E6",
+  "what": "the clock running backwards"
+ },
+ "36": {
+  "answer": "C6",
+  "what": "the glass whose tea tilts with the glass instead of staying level"
+ },
+ "37": {
+  "answer": "G4",
+  "what": "the door that opens from the left in a row where every other door opens from the right"
+ },
+ "39": {
+  "answer": "F5",
+  "what": "the swing that loops all the way over the top while every other swing turns back"
+ },
+ "40": {
+  "answer": "E6",
+  "what": "the carousel whose chairs swing inward toward the pole instead of flying outward"
+ },
+ "41": {
+  "answer": "C4",
+  "what": "the hammer that bounces back up and strikes a second time every cycle while every other hammer hits once"
+ },
+ "43": {
+  "answer": "D7",
+  "what": "the fan that keeps turning the whole time while every other fan comes to a dead stop every few seconds"
+ },
+ "44": {
+  "answer": "B6",
+  "what": "the lamp whose pawn's shadow leans toward the light instead of away from it"
+ },
+ "45": {
+  "answer": "D6",
+  "what": "the pancake that goes up and comes down flat without ever turning over while every other pancake flips"
+ },
+ "47": {
+  "answer": "E5",
+  "what": "the padlock whose shackle springs open every time its key turns while every other lock stays shut"
+ },
+ "48": {
+  "answer": "C15",
+  "what": "the gear turning the same way as both its neighbours, so its teeth grind straight through theirs (meshed gears must turn opposite ways)"
+ },
+ "49": {
+  "answer": "F3",
+  "what": "the umbrella that blows inside out into a cup every time it opens, while every other umbrella just flattens for a moment and springs back"
+ },
+ "50": {
+  "answer": "F4",
+  "what": "the coin that comes down standing on its edge every single toss while every other coin lands flat"
+ },
+ "51": {
+  "answer": "G5",
+  "what": "the watering can whose water falls UP: its stream curls into the air instead of dropping into the bowl (gravity reversed)"
+ },
+ "52": {
+  "answer": "D7",
+  "what": "the arrow that punches straight through its target and ends up sticking out of the BACK of it, pointing the wrong way, while every other arrow sticks in the front"
+ },
+ "53": {
+  "answer": "E5",
+  "what": "the toaster that only ever pops ONE slice: its second slice stays down in the glowing slot while every other toaster pops both"
+ },
+ "54": {
+  "answer": "E3",
+  "what": "the hot-air balloon that DROPS every time its burner fires and floats up while the burner is off, while every other balloon shoots up on the flame and slowly sinks (hot air rises, so it breaks physics)"
+ },
+ "55": {
+  "answer": "52",
+  "what": "metronome (2) + gear (10) × hourglass (5): the multiplication comes first, so 2 + 50 = 52, not 60"
+ },
+ "56": {
+  "answer": "D4",
+  "what": "the yo-yo that drops to the bottom of its string and never climbs back up: it just keeps spinning down there while every other yo-yo returns to the hand"
+ },
+ "57": {
+  "answer": "D6",
+  "what": "the die that lands on SEVEN pips (two columns of three plus a centre pip) every single roll, a face no real die has, while every other die lands on 1 to 6"
+ },
+ "58": {
+  "answer": "F4",
+  "what": "the hourglass whose sand falls UP: after every flip its full bulb is at the bottom, the grains climb through the neck and pile on the ceiling of the top bulb, while every other hourglass drains downward"
+ },
+ "59": {
+  "answer": "C6",
+  "what": "the bell whose clapper is stuck: it swings just like the other 51 but its clapper never hits the rim, so it never flashes, never sends out sound rings and only gives a dull clonk"
+ },
+ "60": {
+  "answer": "F3",
+  "what": "the rubber stamp that prints its R backwards (a mirrored Я) every time it comes down, while the other 63 print a normal R"
+ },
+ "61": {
+  "answer": "E5",
+  "what": "the windsock that streams INTO the wind (to the left, back toward where the wind comes from) every time a gust fills it, while all the other 55 stream downwind to the right"
+ },
+ "62": {
+  "answer": "B6",
+  "what": "the boom gate that opens DOWNWARD: every 2.4 s its striped arm dips into the road (and its counterweight rises) while all the other 55 gates lift their arms up"
+ },
+ "63": {
+  "answer": "D6",
+  "what": "the swing that never stops: every other swing gets a push, dies away and hangs dead still, while D6 keeps swinging the whole time"
+ },
+ "64": {
+  "answer": "C7",
+  "what": "the windscreen wiper that never turns back: every other wiper sweeps back and forth, while C7 keeps going round the same way, diving down through the bonnet and coming up the other side"
+ },
+ "65": {
+  "answer": "F4",
+  "what": "the toaster whose toast does a full somersault every time it pops, while the other 47 slices pop straight up and drop back in"
+ },
+ "66": {
+  "answer": "F3",
+  "what": "the wind turbine that spins anticlockwise: every gust whips the other 60 round clockwise, while F3's amber blade goes round the other way"
+ },
+ "67": {
+  "answer": "G4",
+  "what": "the pedal bin that opens twice: every other lid flips up once and slams shut, while G4 slams and flips straight open again every time"
+ },
+ "68": {
+  "answer": "C5",
+  "what": "the washing machine that never stops: every other machine spins its laundry, winds down and stops dead, while C5 keeps spinning the whole time"
+ },
+ "69": {
+  "answer": "E5",
+  "what": "the tap that breaks physics: every other tap drips down into its basin, while E5's drops jump out of the basin and fall UP into the spout"
+ },
+ "70": {
+  "answer": "D6",
+  "what": "the plunger that turns inside out: every other plunger pops off its drain and lands on its cup, while D6's rubber cup flips into an upside-down bowl every time it pops"
+ },
+ "71": {
+  "answer": "E6",
+  "what": "the Ferris wheel that turns the other way: all 47 other wheels turn clockwise, while E6 turns anti-clockwise the whole time"
+ },
+ "72": {
+  "answer": "E5",
+  "what": "the cuckoo clock that pops out twice: every other cuckoo pops out once per cycle, while E5's bird pops out, ducks back in and pops out again every 2.4 s"
+ },
+ "73": {
+  "answer": "F3",
+  "what": "the rocking chair that never stops: every other chair gets a push, rocks two big swings and then stands still, while F3 rocks at full swing the whole time"
+ },
+ "74": {
+  "answer": "C5",
+  "what": "the bottle that lands on its cap: every other bottle flips a full turn and lands upright, while C5 only turns half way, so every other flip it lands upside down on its cap"
+ },
+ "75": {
+  "answer": "E4",
+  "what": "the chimney whose smoke falls: every other chimney's smoke rises into the sky, while E4's smoke slides down its roof and pools on the ground"
+ },
+ "76": {
+  "answer": "D7",
+  "what": "the book that flips backwards: every other book turns its pages right to left, while D7 turns its pages left to right"
+ },
+ "77": {
+  "answer": "E3",
+  "what": "the tulip that opens inside out: every other tulip opens its petals up into a cup, while E3's petals fold right back and hang down round its stem every 2.4 s"
+ },
+ "78": {
+  "answer": "E3",
+  "what": "the wiper that goes too far: every other wiper stops at the edge of its windscreen, while E3's swings right past its stop, off the glass and down over the bonnet, twice every loop"
+ },
+ "79": {
+  "answer": "G6",
+  "what": "the garage that opens the wrong way: every other roller door rolls UP into its frame, while G6's door slides DOWN through the floor and hangs over the driveway, twice every loop"
+ },
+ "80": {
+  "answer": "C7",
+  "what": "the stapler that staples twice: every other stapler slams once per stroke, while C7's arm flies straight back up and fires a second staple, twice every loop"
+ },
+ "81": {
+  "answer": "F7",
+  "what": "the drinking bird that stops mid-air: every other bird rocks non-stop and only rests with its beak in the water, while F7 freezes tilted halfway down with its beak in empty air for half a second, twice every loop"
+ },
+ "82": {
+  "answer": "B8",
+  "what": "the sprinkler that breaks physics: every other sprinkler's water arcs up and falls back onto its lawn, while B8's water reaches the top of its arc and keeps rising, curling up into the sky twice every loop"
+ },
+ "83": {
+  "answer": "C8",
+  "what": "the record that spins backwards: every other record turns clockwise the whole time (some just stop for a moment and start again), while C8 swings half a turn the wrong way, anticlockwise, twice every loop"
+ },
+ "84": {
+  "answer": "G3",
+  "what": "the toaster that flips its toast: every other toaster pops its slice straight up (some wobble or tilt a little), while G3 sends its toast into a full somersault, twice every loop"
+ },
+ "85": {
+  "answer": "B6",
+  "what": "the barrier that swings over the top: every other barrier lifts to straight up and drops back down (a few bounce a little past upright and settle), while B6 swings right over its own post to the other side for a split second, twice every loop"
+ },
+ "86": {
+  "answer": "H4",
+  "what": "the jack-in-the-box that pops up twice: every other box pops its star up once and holds it (a few stars just dip on their springs with the lid still open), while H4's star shoots up, drops straight back in, the lid slams shut and it pops right out again, twice every loop"
+ },
+ "87": {
+  "answer": "D10",
+  "what": "the goldfish that escapes its tank: every other fish turns back at the glass (a few just bump their noses on it), while D10's fish swims straight through the glass, out into the gap between the tanks and back in, twice every loop"
+ },
+ "88": {
+  "answer": "B8",
+  "what": "the parachute that turns inside out: every other parachute keeps its dome up (a few get squashed flat by a gust and puff back), while twice a loop B8's canopy flips into a bowl hanging below the rim"
+ },
+ "89": {
+  "answer": "F7",
+  "what": "the ceiling fan that spins backwards: every other fan turns clockwise (a few slow down and pick up again), while twice a loop F7 swings about half a turn anticlockwise before carrying on"
+ },
+ "90": {
+  "answer": "E8",
+  "what": "the seesaw that never stops: every other seesaw thumps down on its tyre and rests for about a second before tipping back (a few bounce twice first), while E8 touches down and swings straight back, all loop long"
+ },
+ "91": {
+  "answer": "G3",
+  "what": "the lift that opens twice: every other lift opens, holds, shuts and rests (a few doors bounce a little way open on their rubber edge and shut again), while twice a loop G3 shuts and immediately slides fully open again for a split second"
+ },
+ "92": {
+  "answer": "C8",
+  "what": "the prize wheel that spins backwards: every other wheel turns clockwise (a few slow almost to a stop and pick up again), while twice a loop C8 swings about half a turn anticlockwise, its flapper flipping to the other side"
+ },
+ "93": {
+  "answer": "F3",
+  "what": "the rocking horse that never stops: every other horse rocks, settles level and rests for a second or so before it rocks again (a few start up or settle at the same moment), while F3 never rests: twice a loop, just as its swing dies down, it surges straight back to a full rock"
+ },
+ "94": {
+  "answer": "B6",
+  "what": "the drawbridge that opens downward: every other bridge lifts its leaves UP and closes (a few land hard and bounce a little below the deck), while twice a loop B6 swings both leaves DOWN into the canal for a split second and back"
+ },
+ "95": {
+  "answer": "B9",
+  "what": "the car boot that slams twice: every other car opens its boot, holds it and slams it shut once (a few lids bounce a little way up and drop again), while twice a loop B9 slams, flies fully open again and slams a second time"
+ },
+ "96": {
+  "answer": "E8",
+  "what": "the revolving door that turns the wrong way: every other door is pushed and coasts the same way (front wings sweeping left to right; a few hit their stop and rock back a few degrees), while twice a loop E8 sweeps about 75 degrees the WRONG way in 0.6 s and is then pushed on forwards"
+ },
+ "97": {
+  "answer": "B7",
+  "what": "the punching bag that never stops: every other bag is punched, swings, dies down and hangs still for a second or so before the next punch (a few are punched or settle at the same moment), while B7 never hangs still: twice a loop, just as its swing dies down, it surges straight back to a full swing with no glove touching it"
+ },
+ "98": {
+  "answer": "F8",
+  "what": "the shop shutter that goes through the floor: every other shutter rolls down, clangs onto the pavement (a few bounce a little) and rolls back up, while twice a loop F8 doesn't stop at the ground — it slides straight down through the pavement over the shop below for half a second, then pops back up"
+ },
+ "99": {
+  "answer": "E9",
+  "what": "the mousetrap that snaps twice: every other trap snaps once (a few bars bounce high and drop back), then gets slowly reset, while twice a loop E9 snaps, its bar flies straight back to the set side and snaps a second time"
+ },
+ "100": {
+  "answer": "C7",
+  "what": "the fridge that opens the wrong side: every other fridge door is hinged on the left and swings open to the left (a few just peek open for a moment), while twice a loop C7's door swings open from the RIGHT side, the handle side, for half a second and snaps shut"
+ },
+ "101": {
+  "answer": "G3",
+  "what": "the office chair that never stops: every other chair gets a push (a swoosh and a little hop), spins, slows down and sits still for a moment, while G3 never sits still: twice a loop, just as its spin dies to a slow creep, it speeds straight back up with nobody pushing it"
+ },
+ "102": {
+  "answer": "G6",
+  "what": "the snow globe that breaks physics: every other globe only gets snow in the air when it is flipped over, then the snow drifts down and settles, while twice a loop G6 sits perfectly still and its snow falls UP and packs against the top of the glass"
+ },
+ "103": {
+  "answer": "G7",
+  "what": "the toilet lid that slams twice: every other lid drops, slams shut (a few bounce up a little and fall back) and stays down until it is lifted again, while twice a loop G7's lid slams, flies all the way back up to the tank and slams a SECOND time"
+ },
+ "104": {
+  "answer": "F7",
+  "what": "the dump truck that tips the wrong way: every other truck tips its bed backwards (the front end rises behind the cab) and pours its sand out of the tail into the grate (a few do a quick half-dump), while twice a loop F7's bed tips FORWARD, hinged at the cab end, so its tail rises and the sand spills over its own cab"
+ },
+ "105": {
+  "answer": "B7",
+  "what": "the microwave that never stops: every other microwave runs (window lit, the mug circling on the plate), dings, goes DARK and rests until its start button flashes, while B7 never goes dark: twice a loop, just as its run ends, its light dims and the plate slows, then it brightens and speeds straight back up with no button press"
+ },
+ "106": {
+  "answer": "C3",
+  "what": "the piggy bank that spits it back out: every other pig swallows each coin that drops into its slot (a few coins clink off a pig's back and bounce before dropping in), while twice a loop C3's coin goes all the way into the slot and 0.3 s later pops back UP out of the slot and drops in again"
+ },
+ "107": {
+  "answer": "E8",
+  "what": "the cash drawer that opens twice: every other register's drawer springs out with a bell, hangs open and is pushed shut (a few bounce back out a little and close again), while twice a loop E8's drawer springs out, snaps shut and springs fully out AGAIN"
+ },
+ "108": {
+  "answer": "F3",
+  "what": "the drawbridge that lifts the wrong way: every other bridge lifts its deck from the tower end (the far tip rises; a few do a quick half-second lift), while twice a loop F3's deck hinges at the FAR bank and its tower end rises, leaning back over its own tower"
+ },
+ "109": {
+  "answer": "C8",
+  "what": "the spinning top that never falls: every other top spins, slows, wobbles wider and wider and topples onto its side before being launched again (some wobble wide and fall at the very same moment), while twice a loop C8 wobbles wide exactly like a top about to fall, then straightens up and speeds back up, never touching the mat"
+ },
+ "110": {
+  "answer": "D8",
+  "what": "the claw machine that lets you win: every other claw grabs a teddy and drops it on the way back (some right at the chute's rim, where it bounces back onto the pile), while twice a loop D8's claw carries its teddy all the way and drops it INTO the prize chute"
+ },
+ "111": {
+  "answer": "B6",
+  "what": "the hamster that runs backwards: every other hamster sprints forwards (its wheel turning clockwise), then stops dead, gets carried up the back of its wheel and swings back down (some swinging back at the very same moment), while twice a loop B6 keeps running facing right but its legs go the other way and its wheel spins hard the WRONG way"
+ },
+ "112": {
+  "answer": "C8",
+  "what": "the laptop that opens twice: every other laptop swings its lid open once, stays open, then shuts (some lids bounce back up a little as they shut), while twice a loop C8 flips open, slams shut and flips open again in half a second"
+ },
+ "113": {
+  "answer": "F7",
+  "what": "the windmill that never stops: every other windmill is caught by a gust, spins, slows down and coasts to a full stop (some stopping at the very same moment), while twice a loop F7 slows to a crawl like a mill about to stop - then spins back up with no gust at all, never standing still"
+ },
+ "114": {
+  "answer": "B5",
+  "what": "the swing that goes all the way round: every other swing swings back and forth non-stop (some swing so high their rider goes above the bar for an instant, then falls back), while twice a loop B5 swings up, right OVER the top bar and down the other side in a full 360 loop, then carries on swinging"
+ },
+ "115": {
+  "answer": "G7",
+  "what": "the prize wheel that spins the wrong way: every other wheel is spun clockwise, clicks over its pegs, slows, stops and gets kicked back a little by its flapper (some rocking back at the very same moment), while twice a loop G7, in the middle of a spin, whirls ANTICLOCKWISE for half a second, its flapper flicking the other way, then carries on clockwise"
+ },
+ "116": {
+  "answer": "B7",
+  "what": "the lift that shuts twice: every other lift opens, holds and shuts once (some doors bounce a little as they shut), while twice a loop B7 shuts, springs wide open again and shuts a second time in about half a second"
+ },
+ "117": {
+  "answer": "C8",
+  "what": "the crane that drops its load: every other crane hoists, carries and gently lowers its crate on the hook (some lower fast and bounce on the cable, some set down at the very same moment), while twice a loop C8's crate slips out of its slings just as it starts lowering, falls free, bounces and tips over, and the empty hook comes down after it"
+ },
+ "118": {
+  "answer": "E7",
+  "what": "the cat that lands on its head: every other cat hops, flips all the way round and lands on its feet (some do a double flip, some teeter hard, many are upside down for an instant in mid-air), while twice a loop E7's flip stops half-way and it lands upside down on its head for a moment, then hops back onto its feet"
+ },
+ "119": {
+  "answer": "G6",
+  "what": "the hot-air balloon that sinks when it burns: every other balloon rises every time its burner flares (some drop fast with the burner OFF, which is just venting), while twice a loop G6's flame flares and it drops instead of rising — hot air pushing it down breaks physics"
+ },
+ "120": {
+  "answer": "F7",
+  "what": "the lighthouse that spins backwards: every other lamp's beam sweeps across the front from left to right (some stall mid-sweep, some whip round fast), while twice a loop F7's beam sweeps across the front from right to left for about half a second"
+ },
+ "121": {
+  "answer": "In the Hall of the Mountain King",
+  "what": "Edvard Grieg, 1875 (from Peer Gynt)"
+ },
+ "122": {
+  "answer": "E8",
+  "what": "the bridge that lifts through its own top: every other bridge lifts its deck up to its stop just under the top beam and lowers it again (some rush up fast, some hit the stop and bounce down a little), while twice a loop E8's deck keeps rising, passes straight through the top beam and sits on top of it for a moment before dropping back"
+ },
+ "123": {
+  "answer": "F4",
+  "what": "the cable car that loops the loop: every other cabin glides from pylon to pylon and swings on its hanger when it starts and stops (some brake hard and swing up almost sideways), while twice a loop F4's cabin swings all the way over its own cable in a full circle as it pulls in"
+ },
+ "124": {
+  "answer": "B7",
+  "what": "the bucket that tips twice: every other bucket fills up, tips over once, dumps its water and swings back upright (some rebound hard the other way, some lurch half-over and fall back without pouring), while twice a loop B7 dumps its water, swings back upright and immediately tips right over again, empty"
+ },
+ "125": {
+  "answer": "Ode to Joy",
+  "what": "Ludwig van Beethoven, 1824 (the finale of his Ninth Symphony)"
+ },
+ "126": {
+  "answer": "G3",
+  "what": "the rocket that lands upside down: every other rocket lifts off, hovers and lands back on its pad engine-first (some tumble hard in the air and right themselves, some bounce on landing), while twice a loop G3 flips over just before touchdown and lands on its nose with its flame pointing up, then flips back"
+ },
+ "127": {
+  "answer": "C8",
+  "what": "the frog that jumps backwards: every other frog turns around to face the other lily pad before it leaps (some leap extra high, some glance back and forth first), while twice a loop C8 skips the turn and leaps tail-first, legs kicking the wrong way"
+ },
+ "128": {
+  "answer": "E8",
+  "what": "the car that runs the red light: every other car rolls up, stops at the white line while its light is red and pulls away on green (some cruise straight through on green), while twice a loop the car in E8 drives straight over the line and through the crossing while its light is still red"
+ },
+ "129": {
+  "answer": "Für Elise",
+  "what": "Ludwig van Beethoven, 1810"
+ },
+ "130": {
+  "answer": "F7",
+  "what": "the rubber duck that sinks: every other duck floats, rocking on the waves and dunking its head (some tip right over tail-up, some hop out of the water), while twice a loop the duck in F7 goes completely under the water with a trail of bubbles and then bobs back up"
+ },
+ "131": {
+  "answer": "G3",
+  "what": "the digger that dumps on itself: every other digger scoops earth from the trench, swings round and tips it on the heap behind it (some lift the full bucket high over their cab and hold it there first), while twice a loop the digger in G3 lifts its bucket over its own cab and tips the earth onto its own roof"
+ },
+ "132": {
+  "answer": "F4",
+  "what": "the firework that bursts twice: every other firework climbs from its rooftop and bursts once (some burst with an extra inner ring, some crackle into glitter as they fade), while twice a loop the firework in F4 bursts and then, half a second later and with no new rocket, bursts again from the same spot"
+ },
+ "133": {
+  "answer": "Canon in D",
+  "what": "Johann Pachelbel, c. 1680"
+ },
+ "134": {
+  "answer": "E8",
+  "what": "the penguin that slides uphill: every other penguin waddles up its snow ramp and belly-slides back DOWN (some slip and slide back down feet first, some hop up, some lie paddling at the bottom), while twice a loop the penguin in E8 flops on its belly at the bottom and slides UP to the top of its ramp"
+ },
+ "135": {
+  "answer": "B7",
+  "what": "the curtain that opens upwards: every other curtain parts sideways and closes again (some only peek open, some snap open and shut, some billow at the hem), while twice a loop the curtain in B7 flies straight UP and drops back down"
+ },
+ "136": {
+  "answer": "E3",
+  "what": "the boat that sails through a shut gate: every other boat waits until its violet gate swings open along the bank (some stall at the red light, some gates slam shut right behind them or swing half shut and back), while twice a loop the boat in E3 glides straight through its gate while it is still shut, red light on"
+ },
+ "137": {
+  "answer": "Rondo alla Turca (Turkish March)",
+  "what": "Wolfgang Amadeus Mozart, 1783"
+ },
+ "138": {
+  "answer": "B8",
+  "what": "the mole that pops up upside down: every other mole pops up head first and looks around (some turn their backs, some wave their paws, some hop right out), while twice a loop the mole in B8 pops up feet first, tail and pink feet in the air, face upside down at the rim"
+ },
+ "139": {
+  "answer": "E8",
+  "what": "the sheep that goes under its pole: every other sheep hops over its raspberry pole (some only just skim it, some leap extra high, some crouch long or trot up and back off), while twice a loop the sheep in E8 squashes flat and scuttles underneath it"
+ },
+ "140": {
+  "answer": "F3",
+  "what": "the goldfish that swims backwards: every other goldfish swims head first across its bowl and turns round at the glass (some turn back half way, some dart, some wiggle round and back, one stops to blow a bubble), while twice a loop the goldfish in F3 glides the whole way across its bowl TAIL first"
+ },
+ "141": {
+  "answer": "Jingle Bells",
+  "what": "James Lord Pierpont, 1857"
+ },
+ "142": {
+  "answer": "D9",
+  "what": "the plane that lands on its roof: every other plane lands on its wheels (some barrel-roll in the air, some bounce or dive steeply), while twice a loop the plane in D9 rolls over and touches down UPSIDE DOWN, skidding on its roof before hopping back onto its wheels"
+ },
+ "143": {
+  "answer": "C11",
+  "what": "the train that goes over the hill: every other train runs through the tunnel in its hill (some puff a big smoke cloud over the hilltop, some back out and go in again, some dash), while twice a loop the train in C11 climbs up and drives over the top of its hill instead"
+ },
+ "144": {
+  "answer": "E4",
+  "what": "the bus that skips its stop: every other bus brakes, stops at its red bus-stop sign and opens its doors (some stop only for a blink, some creep forward and stop again), while twice a loop the bus in E4 drives straight past its stop without slowing, doors shut"
+ },
+ "145": {
+  "answer": "Eine kleine Nachtmusik",
+  "what": "Wolfgang Amadeus Mozart, 1787"
+ },
+ "146": {
+  "answer": "B8",
+  "what": "the dolphin that dives in tail first: every other dolphin leaps out of the sea and dives back in nose first (some do a full somersault, some leap extra high), while twice a loop the dolphin in B8 stops at the top, stands upright nose to the sky and drops into the water TAIL first"
+ },
+ "147": {
+  "answer": "G3",
+  "what": "the firefighter that slides UP the pole: every other firefighter drops out of the hole, slides down the brass pole, lands and runs off (some bounce back up a little after landing, some stop half way and kick their legs), while twice a loop the firefighter in G3 lands and then shoots straight back UP the pole into the hole"
+ },
+ "148": {
+  "answer": "E7",
+  "what": "the sled that lands upside down: every other kid hits the snow jump and lands on the runners (some do a full backflip, one does big air, one wobbles), while twice a loop the kid in E7 does only half a flip and lands UPSIDE DOWN, head in the snow under the sled, skids for half a second, then rolls back over"
+ },
+ "149": {
+  "answer": "Can-Can (Galop infernal)",
+  "what": "Jacques Offenbach, 1858"
+ },
+ "150": {
+  "answer": "C9",
+  "what": "the dog that lands on its back: every other dog chases its frisbee, leaps and catches it and lands on its feet (some do a full backflip, some miss and fetch it from the grass, some leap extra high), while twice a loop the dog in C9 turns only half way over and lands FLAT ON ITS BACK, legs kicking in the air, frisbee in its mouth, then rolls back over"
+ },
+ "151": {
+  "answer": "B8",
+  "what": "the kangaroo that hops backwards: every other kangaroo bounds forwards across its strip, turns round and hops back (some turn and hop straight back the other way, some hop on the spot), while twice a loop the kangaroo in B8 keeps facing forwards and does one hop BACKWARDS, tail first — something real kangaroos can't do"
+ },
+ "152": {
+  "answer": "D10",
+  "what": "the chicken that crosses on red: every other chicken waits at the kerb while its road glows red (pecking, bobbing; a few step off the kerb and straight back) and walks across the zebra when it turns green (some dash across fast), while twice a loop the chicken in D10 dashes across while its light is still RED"
+ },
+ "153": {
+  "answer": "The Entertainer",
+  "what": "Scott Joplin, 1902"
+ },
+ "154": {
+  "answer": "F3",
+  "what": "the diver that falls upwards: every other diver bounces on the board, dives in head first, swims to the ladder and climbs back up (some climb out very fast, some spring high on the board, some somersault), while twice a loop the diver in F3 flies back UP out of the water feet first, like a rewind, and lands on its board"
+ },
+ "155": {
+  "answer": "E8",
+  "what": "the crab that walks forwards: every other crab scuttles sideways (some turn a quarter and scuttle up or down, still sideways for them), while twice a loop the crab in E8 takes a step straight forwards, the way its eyes point"
+ },
+ "156": {
+  "answer": "B7",
+  "what": "the runner that false starts: every row is one heat of 6 that crouches in the blocks together and sprints when its row's starter flash fires (some flinch in the blocks, some react late), while twice a loop the runner in B7 leaves the blocks before its heat's flash, with the rest of its row still crouched"
+ },
+ "157": {
+  "answer": "Carol of the Bells",
+  "what": "Mykola Leontovych, 1916"
+ },
+ "158": {
+  "answer": "F7",
+  "what": "the owl whose head does a full spin: every other owl only tilts its head left and right, about a quarter turn at most, while twice a loop the owl in F7 spins its head all the way round, right through upside down"
+ },
+ "159": {
+  "answer": "B3",
+  "what": "the turtle that jumps out of its shell: every other turtle stays inside, even when its whole shell hops into the air, while twice a loop the turtle in B3 leaps right out in its spotty shorts and drops back in"
+ },
+ "160": {
+  "answer": "E7",
+  "what": "the Santa who uses the front door: every other Santa only ever pops out of his chimney, and the doors are for the green elves, while twice a loop the Santa in E7 comes bouncing out of the door"
+ },
+ "161": {
+  "answer": "Deck the Halls",
+  "what": "traditional Welsh carol (Nos Galan), 1794"
+ },
+ "162": {
+  "answer": "G5",
+  "what": "the snowman whose head comes off: every other snowman only tosses his top hat into the air (some flip it, some leap with it on) and his head always stays on his body, while twice a loop the snowman in G5 pops his whole HEAD off with the hat still on it, then catches it again"
+ },
+ "163": {
+  "answer": "D8",
+  "what": "the ice-cream van that grows legs: every other van stays on its wheels when it hops (some jump, some pull a wheelie, some rise up on springs), while twice a loop the van in D8 stands up on two legs in stripy socks and red sneakers"
+ },
+ "164": {
+  "answer": "C6",
+  "what": "the giraffe whose neck stretches: every other giraffe only sways, dips its head, rears up or jumps and its neck always stays the same length, while twice a loop the giraffe in C6 keeps its feet on the ground and its neck shoots up to more than twice as long"
+ },
+ "165": {
+  "answer": "Joy to the World",
+  "what": "Lowell Mason, 1839"
+ },
+ "166": {
+  "answer": "F4",
+  "what": "the pig that flies: every other pig only leaps, rears up or kicks its heels (the white doves fluttering past are just birds), while twice a loop the pig in F4 sprouts two white wings and flaps up into the air"
+ },
+ "167": {
+  "answer": "E7",
+  "what": "the lion that wears a wig: every other lion only shakes its mane, roars or leaps and its mane always stays on its head, while twice a loop the mane of the lion in E7 flies right off and shows its little bald head"
+ },
+ "168": {
+  "answer": "F3",
+  "what": "the monster truck that does a backflip: every other truck only jumps, pulls a wheelie or stands on its nose and always comes back down the same way, while twice a loop the truck in F3 goes all the way round in the air"
+ },
+ "169": {
+  "answer": "William Tell Overture (Finale)",
+  "what": "Gioachino Rossini, 1829"
+ },
+ "170": {
+  "answer": "D8",
+  "what": "the T-rex that moonwalks: every other T-rex always stomps face first (some turn back half way, some dash, some stop to roar), while twice a loop the T-rex in D8 slides the whole way across tail first"
+ },
+ "171": {
+  "answer": "B7",
+  "what": "the whale that swims upside down: every other whale only breaches, dives or leaps and always stays belly down, while twice a loop the whale in B7 rolls right over and swims with its white belly in the air"
+ },
+ "172": {
+  "answer": "C7",
+  "what": "the horse that is a unicorn: every other horse only nods, whinnies, rears up or throws a carrot in the air (those orange \"horns\" are just carrots), while twice a loop the horse in C7 grows a golden horn and a rainbow mane"
+ },
+ "173": {
+  "answer": "Spring (The Four Seasons)",
+  "what": "Antonio Vivaldi, 1725"
+ },
+ "174": {
+  "answer": "F7",
+  "what": "the ladybug that walks backwards: every other ladybug always walks head first (they turn round at each end, dash, spin or flutter their wings), while twice a loop the ladybug in F7 skips its turn and scuttles across tail first"
+ },
+ "175": {
+  "answer": "E7",
+  "what": "the banana that peels itself: every other banana only sways, hops, twirls or squats (the ones turning edge-on just look thin), while twice a loop the banana in E7 flops its peel open and zips it back up"
+ },
+ "176": {
+  "answer": "E3",
+  "what": "the submarine that flips upside down: every other submarine stays tower-up (they glide, dive nose-down, turn round end-on or dash), while twice a loop the submarine in E3 rolls over and cruises upside down with its tower underneath"
+ },
+ "177": {
+  "answer": "Dance of the Sugar Plum Fairy",
+  "what": "Pyotr Ilyich Tchaikovsky, The Nutcracker, 1892"
+ },
+ "178": {
+  "answer": "F6",
+  "what": "the robot that pops its head off: every other robot only hops, waves its arms, turns its head round or boings its springy antenna and its head always stays on, while twice a loop the robot in F6 launches its whole head off its neck, flips it in the air and catches it again"
+ },
+ "179": {
+  "answer": "C8",
+  "what": "the bat that isn't upside down: every other bat only hangs by its feet, flapping, swinging, twirling or bouncing, while twice a loop the bat in C8 lets go, flips the right way up with its ears up for a split second, and grabs on again"
+ },
+ "180": {
+  "answer": "E9",
+  "what": "the snail that slides backwards: every other snail always slides head first (they turn round with a little hop at each end, zip forward, tuck into their shells or rear up), while twice a loop the snail in E9 skips its turn and zips back across its lane tail first"
+ },
+ "181": {
+  "answer": "We Wish You a Merry Christmas",
+  "what": "traditional English carol (18th–19th century)"
+ },
+ "182": {
+  "answer": "E6",
+  "what": "the plate spinning the wrong way: all 56 plates wobble in exactly the same wave, but only the plate in E6 spins the opposite way"
+ },
+ "183": {
+  "answer": "elephant, rabbit, octopus",
+  "what": "three animals made only of movement: every single frame is random gold tiles, so they vanish the moment you pause"
+ },
+ "186": {
+  "answer": "C7",
+  "what": "the spiral that pours inward: all 56 discs ride the same ripple, but only the disc in C7 spins the other way, so its spiral sucks inward while the other 55 pour outward"
+ },
+ "189": {
+  "answer": "C6",
+  "what": "the pendulum that swings 11 times while the others swing 12"
+ },
+ "190": {
+  "answer": "D4",
+  "what": "the moon orbiting the wrong way"
+ }
 }
