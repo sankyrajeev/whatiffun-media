@@ -2,6 +2,8 @@
 
 **ONE WHAT-IF A DAY (owner, 2026-12-28: "What ifs can be bought to one"). Only STORY A runs: Instagram 11:30, YouTube 13:40. STORY B is paused; ignore every STORY B line and "two a day" below. Pick a different kind of what-if from yesterday's.**
 
+**INSTAGRAM = TRIAL REEL (owner said yes, 2026-12-29). The 9:16 cut goes out as `TRIAL_REEL`, so followers mostly see puzzles. Overrides every "normal Reel" line below. If Metricool rejects it, do not post a normal Reel; tell the owner.**
+
 **YouTube time change (2026-12-24, overrides the times below): STORY A goes to YouTube at 13:40 IST, not 11:00 (Metricool's shared YouTube quota resets at 13:30). Its Instagram Reel stays at 11:30. STORY B is unchanged.**
 
 Owner, 2026-11-21, after approving "What if the Eiffel Tower was made of human bones?" (16:9 + 9:16 in our look):
@@ -18,8 +20,8 @@ made of human bones"), weird stuff. He chose **vidIQ only** for drawings and voi
 | STORY A (task fires ~08:20) | one story, both formats | YouTube 16:9 regular video at **11:00** + its 9:16 as an Instagram Reel at **11:30** |
 | STORY B (task fires ~12:20) | one story, both formats | YouTube 16:9 at **16:00** + its 9:16 as an Instagram Reel at **20:30** |
 
-Owner, 2026-12-24: "Post the what ifs as videos on Instagram too" — every what-if goes to Instagram as a normal Reel
-(not a trial reel), A's at 11:30 and B's at 20:30.
+Owner, 2026-12-24: "Post the what ifs as videos on Instagram too" — every what-if goes to Instagram (as a trial reel
+since 2026-12-29), A's at 11:30 and B's at 20:30.
 YouTube best-time data (Metricool, 2026-11-21): 16:00 is the daily peak, 10:00–15:00 next; 20:00+ is weak.
 A and B on the same day use DIFFERENT kinds of weird what-if (see Topics). Never repeat a topic in `story/HISTORY.md`.
 
@@ -93,8 +95,8 @@ another or a stranger twist. Title: start with "What If", ≤ 70 characters, the
     madeForKids false, category "ENTERTAINMENT" (EDUCATION for fact stories), tags 8–12 plain keywords}.
     text (the YouTube description) = 2–3 plain lines on the story, blank line, "Sources:" + the links from notes.md,
     blank line, "#whatif #storytime #whatiffun" (3 hashtags).
-12. **Instagram (both A and B)**: schedule YOUR story's 9:16 cut as a normal Instagram Reel — A at 11:30 IST, B at 20:30 IST:
-    providers [instagram], instagramData {type "REEL", showReelOnFeed true}, caption = `<title>`, blank line, one or two calm
+12. **Instagram (both A and B)**: schedule YOUR story's 9:16 cut as an Instagram TRIAL REEL — A at 11:30 IST, B at 20:30 IST:
+    providers [instagram], instagramData {type "TRIAL_REEL"}, caption = `<title>`, blank line, one or two calm
     lines setting it up, "Sound on. 🎧", blank line, exactly 5 hashtags ending #whatiffun (e.g. #whatif #facts #science
     #storytime #whatiffun). First check Metricool: if a non-draft Instagram post is already within 45 minutes of that time, move
     yours to the nearest free half hour. Read it back later; if it shows ERROR, re-post once 45+ minutes later.
