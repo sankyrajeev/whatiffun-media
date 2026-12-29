@@ -618,5 +618,9 @@
   "186": {
     "answer": "C7",
     "what": "the spiral that pours inward: all 56 discs ride the same ripple, but only the disc in C7 spins the other way, so its spiral sucks inward while the other 55 pour outward"
+  },
+  "189": {
+    "answer": "C6",
+    "what": "the pendulum that swings 11 times while the others swing 12"
   }
 }
