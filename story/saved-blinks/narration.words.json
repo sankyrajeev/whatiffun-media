@@ -1,0 +1,830 @@
+{
+ "text": " What if you saved up every blink and did them all at once? You blink about 15 times a minute. That's 14,000 blinks a day. In 80 years, more than 400 million. Add all that darkness together and your eyes are shut about 10% of the time you're awake. So save one day of blinks and spend them at once. That's an hour and a half of black. A whole movie, eyes closed. Save a year and you're blind for 24 days straight. Save a whole life and it's more than five years of darkness in one go. The strange part? You never notice any of it. Scientists in London found your brain switches off parts of its vision during every blink. And you blink far more than your eyes need. A study in Japan found each blink may give your brain a tiny rest. Do them all at once and you'd lose 400 million little breaks. Subscribe for more weird what-ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "if",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "word": "you",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "word": "saved",
+   "start": 0.56,
+   "end": 0.84
+  },
+  {
+   "word": "up",
+   "start": 0.84,
+   "end": 1.02
+  },
+  {
+   "word": "every",
+   "start": 1.02,
+   "end": 1.5
+  },
+  {
+   "word": "blink",
+   "start": 1.5,
+   "end": 1.84
+  },
+  {
+   "word": "and",
+   "start": 1.84,
+   "end": 2.26
+  },
+  {
+   "word": "did",
+   "start": 2.26,
+   "end": 2.4
+  },
+  {
+   "word": "them",
+   "start": 2.4,
+   "end": 2.58
+  },
+  {
+   "word": "all",
+   "start": 2.58,
+   "end": 2.82
+  },
+  {
+   "word": "at",
+   "start": 2.82,
+   "end": 3.0
+  },
+  {
+   "word": "once?",
+   "start": 3.0,
+   "end": 3.4
+  },
+  {
+   "word": "You",
+   "start": 4.02,
+   "end": 4.24
+  },
+  {
+   "word": "blink",
+   "start": 4.24,
+   "end": 4.46
+  },
+  {
+   "word": "about",
+   "start": 4.46,
+   "end": 4.76
+  },
+  {
+   "word": "15",
+   "start": 4.76,
+   "end": 5.24
+  },
+  {
+   "word": "times",
+   "start": 5.24,
+   "end": 5.62
+  },
+  {
+   "word": "a",
+   "start": 5.62,
+   "end": 5.84
+  },
+  {
+   "word": "minute.",
+   "start": 5.84,
+   "end": 6.08
+  },
+  {
+   "word": "That's",
+   "start": 6.56,
+   "end": 6.94
+  },
+  {
+   "word": "14",
+   "start": 6.94,
+   "end": 7.36
+  },
+  {
+   "word": ",000",
+   "start": 7.36,
+   "end": 8.12
+  },
+  {
+   "word": "blinks",
+   "start": 8.12,
+   "end": 8.38
+  },
+  {
+   "word": "a",
+   "start": 8.38,
+   "end": 8.54
+  },
+  {
+   "word": "day.",
+   "start": 8.54,
+   "end": 8.84
+  },
+  {
+   "word": "In",
+   "start": 9.38,
+   "end": 9.56
+  },
+  {
+   "word": "80",
+   "start": 9.56,
+   "end": 9.88
+  },
+  {
+   "word": "years,",
+   "start": 9.88,
+   "end": 10.32
+  },
+  {
+   "word": "more",
+   "start": 10.6,
+   "end": 10.78
+  },
+  {
+   "word": "than",
+   "start": 10.78,
+   "end": 10.96
+  },
+  {
+   "word": "400",
+   "start": 10.96,
+   "end": 11.48
+  },
+  {
+   "word": "million.",
+   "start": 11.48,
+   "end": 11.94
+  },
+  {
+   "word": "Add",
+   "start": 12.66,
+   "end": 12.94
+  },
+  {
+   "word": "all",
+   "start": 12.94,
+   "end": 13.2
+  },
+  {
+   "word": "that",
+   "start": 13.2,
+   "end": 13.42
+  },
+  {
+   "word": "darkness",
+   "start": 13.42,
+   "end": 13.84
+  },
+  {
+   "word": "together",
+   "start": 13.84,
+   "end": 14.26
+  },
+  {
+   "word": "and",
+   "start": 14.26,
+   "end": 14.78
+  },
+  {
+   "word": "your",
+   "start": 14.78,
+   "end": 14.94
+  },
+  {
+   "word": "eyes",
+   "start": 14.94,
+   "end": 15.24
+  },
+  {
+   "word": "are",
+   "start": 15.24,
+   "end": 15.38
+  },
+  {
+   "word": "shut",
+   "start": 15.38,
+   "end": 15.66
+  },
+  {
+   "word": "about",
+   "start": 15.66,
+   "end": 15.94
+  },
+  {
+   "word": "10",
+   "start": 15.94,
+   "end": 16.3
+  },
+  {
+   "word": "%",
+   "start": 16.3,
+   "end": 16.5
+  },
+  {
+   "word": "of",
+   "start": 16.5,
+   "end": 16.82
+  },
+  {
+   "word": "the",
+   "start": 16.82,
+   "end": 16.96
+  },
+  {
+   "word": "time",
+   "start": 16.96,
+   "end": 17.22
+  },
+  {
+   "word": "you're",
+   "start": 17.22,
+   "end": 17.44
+  },
+  {
+   "word": "awake.",
+   "start": 17.44,
+   "end": 17.82
+  },
+  {
+   "word": "So",
+   "start": 18.36,
+   "end": 18.6
+  },
+  {
+   "word": "save",
+   "start": 18.6,
+   "end": 18.92
+  },
+  {
+   "word": "one",
+   "start": 18.92,
+   "end": 19.28
+  },
+  {
+   "word": "day",
+   "start": 19.28,
+   "end": 19.5
+  },
+  {
+   "word": "of",
+   "start": 19.5,
+   "end": 19.68
+  },
+  {
+   "word": "blinks",
+   "start": 19.68,
+   "end": 20.02
+  },
+  {
+   "word": "and",
+   "start": 20.02,
+   "end": 20.32
+  },
+  {
+   "word": "spend",
+   "start": 20.32,
+   "end": 20.58
+  },
+  {
+   "word": "them",
+   "start": 20.58,
+   "end": 20.74
+  },
+  {
+   "word": "at",
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "word": "once.",
+   "start": 20.86,
+   "end": 21.28
+  },
+  {
+   "word": "That's",
+   "start": 21.72,
+   "end": 22.1
+  },
+  {
+   "word": "an",
+   "start": 22.1,
+   "end": 22.22
+  },
+  {
+   "word": "hour",
+   "start": 22.22,
+   "end": 22.48
+  },
+  {
+   "word": "and",
+   "start": 22.48,
+   "end": 22.62
+  },
+  {
+   "word": "a",
+   "start": 22.62,
+   "end": 22.72
+  },
+  {
+   "word": "half",
+   "start": 22.72,
+   "end": 22.98
+  },
+  {
+   "word": "of",
+   "start": 22.98,
+   "end": 23.2
+  },
+  {
+   "word": "black.",
+   "start": 23.2,
+   "end": 23.52
+  },
+  {
+   "word": "A",
+   "start": 24.02,
+   "end": 24.22
+  },
+  {
+   "word": "whole",
+   "start": 24.22,
+   "end": 24.48
+  },
+  {
+   "word": "movie,",
+   "start": 24.48,
+   "end": 24.92
+  },
+  {
+   "word": "eyes",
+   "start": 25.2,
+   "end": 25.5
+  },
+  {
+   "word": "closed.",
+   "start": 25.5,
+   "end": 25.9
+  },
+  {
+   "word": "Save",
+   "start": 25.9,
+   "end": 26.9
+  },
+  {
+   "word": "a",
+   "start": 26.9,
+   "end": 27.1
+  },
+  {
+   "word": "year",
+   "start": 27.1,
+   "end": 27.34
+  },
+  {
+   "word": "and",
+   "start": 27.34,
+   "end": 27.82
+  },
+  {
+   "word": "you're",
+   "start": 27.82,
+   "end": 28.06
+  },
+  {
+   "word": "blind",
+   "start": 28.06,
+   "end": 28.32
+  },
+  {
+   "word": "for",
+   "start": 28.32,
+   "end": 28.58
+  },
+  {
+   "word": "24",
+   "start": 28.58,
+   "end": 29.14
+  },
+  {
+   "word": "days",
+   "start": 29.14,
+   "end": 29.5
+  },
+  {
+   "word": "straight.",
+   "start": 29.5,
+   "end": 30.02
+  },
+  {
+   "word": "Save",
+   "start": 30.64,
+   "end": 30.9
+  },
+  {
+   "word": "a",
+   "start": 30.9,
+   "end": 31.04
+  },
+  {
+   "word": "whole",
+   "start": 31.04,
+   "end": 31.24
+  },
+  {
+   "word": "life",
+   "start": 31.24,
+   "end": 31.62
+  },
+  {
+   "word": "and",
+   "start": 31.62,
+   "end": 32.06
+  },
+  {
+   "word": "it's",
+   "start": 32.06,
+   "end": 32.24
+  },
+  {
+   "word": "more",
+   "start": 32.24,
+   "end": 32.42
+  },
+  {
+   "word": "than",
+   "start": 32.42,
+   "end": 32.6
+  },
+  {
+   "word": "five",
+   "start": 32.6,
+   "end": 32.92
+  },
+  {
+   "word": "years",
+   "start": 32.92,
+   "end": 33.22
+  },
+  {
+   "word": "of",
+   "start": 33.22,
+   "end": 33.44
+  },
+  {
+   "word": "darkness",
+   "start": 33.44,
+   "end": 33.86
+  },
+  {
+   "word": "in",
+   "start": 33.86,
+   "end": 34.14
+  },
+  {
+   "word": "one",
+   "start": 34.14,
+   "end": 34.38
+  },
+  {
+   "word": "go.",
+   "start": 34.38,
+   "end": 34.74
+  },
+  {
+   "word": "The",
+   "start": 35.34,
+   "end": 35.52
+  },
+  {
+   "word": "strange",
+   "start": 35.52,
+   "end": 35.82
+  },
+  {
+   "word": "part?",
+   "start": 35.82,
+   "end": 36.2
+  },
+  {
+   "word": "You",
+   "start": 36.64,
+   "end": 36.86
+  },
+  {
+   "word": "never",
+   "start": 36.86,
+   "end": 37.1
+  },
+  {
+   "word": "notice",
+   "start": 37.1,
+   "end": 37.5
+  },
+  {
+   "word": "any",
+   "start": 37.5,
+   "end": 37.78
+  },
+  {
+   "word": "of",
+   "start": 37.78,
+   "end": 37.98
+  },
+  {
+   "word": "it.",
+   "start": 37.98,
+   "end": 38.3
+  },
+  {
+   "word": "Scientists",
+   "start": 38.9,
+   "end": 39.22
+  },
+  {
+   "word": "in",
+   "start": 39.22,
+   "end": 39.54
+  },
+  {
+   "word": "London",
+   "start": 39.54,
+   "end": 39.84
+  },
+  {
+   "word": "found",
+   "start": 39.84,
+   "end": 40.24
+  },
+  {
+   "word": "your",
+   "start": 40.24,
+   "end": 40.5
+  },
+  {
+   "word": "brain",
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "word": "switches",
+   "start": 40.8,
+   "end": 41.24
+  },
+  {
+   "word": "off",
+   "start": 41.24,
+   "end": 41.52
+  },
+  {
+   "word": "parts",
+   "start": 41.52,
+   "end": 41.86
+  },
+  {
+   "word": "of",
+   "start": 41.86,
+   "end": 42.06
+  },
+  {
+   "word": "its",
+   "start": 42.06,
+   "end": 42.22
+  },
+  {
+   "word": "vision",
+   "start": 42.22,
+   "end": 42.52
+  },
+  {
+   "word": "during",
+   "start": 42.52,
+   "end": 42.9
+  },
+  {
+   "word": "every",
+   "start": 42.9,
+   "end": 43.38
+  },
+  {
+   "word": "blink.",
+   "start": 43.38,
+   "end": 43.68
+  },
+  {
+   "word": "And",
+   "start": 44.16,
+   "end": 44.4
+  },
+  {
+   "word": "you",
+   "start": 44.4,
+   "end": 44.54
+  },
+  {
+   "word": "blink",
+   "start": 44.54,
+   "end": 44.78
+  },
+  {
+   "word": "far",
+   "start": 44.78,
+   "end": 45.14
+  },
+  {
+   "word": "more",
+   "start": 45.14,
+   "end": 45.42
+  },
+  {
+   "word": "than",
+   "start": 45.42,
+   "end": 45.62
+  },
+  {
+   "word": "your",
+   "start": 45.62,
+   "end": 45.76
+  },
+  {
+   "word": "eyes",
+   "start": 45.76,
+   "end": 46.04
+  },
+  {
+   "word": "need.",
+   "start": 46.04,
+   "end": 46.48
+  },
+  {
+   "word": "A",
+   "start": 46.86,
+   "end": 47.12
+  },
+  {
+   "word": "study",
+   "start": 47.12,
+   "end": 47.36
+  },
+  {
+   "word": "in",
+   "start": 47.36,
+   "end": 47.6
+  },
+  {
+   "word": "Japan",
+   "start": 47.6,
+   "end": 47.94
+  },
+  {
+   "word": "found",
+   "start": 47.94,
+   "end": 48.34
+  },
+  {
+   "word": "each",
+   "start": 48.34,
+   "end": 48.64
+  },
+  {
+   "word": "blink",
+   "start": 48.64,
+   "end": 49.02
+  },
+  {
+   "word": "may",
+   "start": 49.02,
+   "end": 49.34
+  },
+  {
+   "word": "give",
+   "start": 49.34,
+   "end": 49.5
+  },
+  {
+   "word": "your",
+   "start": 49.5,
+   "end": 49.72
+  },
+  {
+   "word": "brain",
+   "start": 49.72,
+   "end": 50.04
+  },
+  {
+   "word": "a",
+   "start": 50.04,
+   "end": 50.26
+  },
+  {
+   "word": "tiny",
+   "start": 50.26,
+   "end": 50.56
+  },
+  {
+   "word": "rest.",
+   "start": 50.56,
+   "end": 51.06
+  },
+  {
+   "word": "Do",
+   "start": 51.42,
+   "end": 51.72
+  },
+  {
+   "word": "them",
+   "start": 51.72,
+   "end": 51.88
+  },
+  {
+   "word": "all",
+   "start": 51.88,
+   "end": 52.02
+  },
+  {
+   "word": "at",
+   "start": 52.02,
+   "end": 52.18
+  },
+  {
+   "word": "once",
+   "start": 52.18,
+   "end": 52.52
+  },
+  {
+   "word": "and",
+   "start": 52.52,
+   "end": 52.94
+  },
+  {
+   "word": "you'd",
+   "start": 52.94,
+   "end": 53.2
+  },
+  {
+   "word": "lose",
+   "start": 53.2,
+   "end": 53.42
+  },
+  {
+   "word": "400",
+   "start": 53.42,
+   "end": 53.96
+  },
+  {
+   "word": "million",
+   "start": 53.96,
+   "end": 54.52
+  },
+  {
+   "word": "little",
+   "start": 54.52,
+   "end": 54.8
+  },
+  {
+   "word": "breaks.",
+   "start": 54.8,
+   "end": 55.2
+  },
+  {
+   "word": "Subscribe",
+   "start": 55.92,
+   "end": 56.52
+  },
+  {
+   "word": "for",
+   "start": 56.52,
+   "end": 56.82
+  },
+  {
+   "word": "more",
+   "start": 56.82,
+   "end": 57.08
+  },
+  {
+   "word": "weird",
+   "start": 57.08,
+   "end": 57.48
+  },
+  {
+   "word": "what",
+   "start": 57.48,
+   "end": 57.76
+  },
+  {
+   "word": "-ifs.",
+   "start": 57.76,
+   "end": 58.24
+  }
+ ]
+}
