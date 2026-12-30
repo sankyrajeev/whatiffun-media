@@ -1,4 +1,0 @@
-story/champagne-world/art/raw/popper.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/c96dc345-49ab-418e-8fd5-42e60c529c1e.png
-story/champagne-world/art/raw/bottle.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/7d8671d9-f269-415a-9be6-2c2ba61f0e94.png
-story/champagne-world/art/raw/flute.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/9e28e37b-54ff-4988-a470-44fe78cb422d.png
-story/champagne-world/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/c53f2ca8-5bbe-43db-b055-2859b49adfd4.mp3
