@@ -1,0 +1,14 @@
+# What if everyone on Earth popped champagne at once? (STORY A, 2026-12-30, kind: everyone at once)
+
+Maths in maths.py.
+
+- People: 8.2 billion (US Census / UN, as in kettle-world).
+- Pressure 5–6 atm: [Science Focus](https://www.sciencefocus.com/science/how-much-pressure-is-there-in-a-champagne-bottle), [Hypertextbook (Langmuir 6 atm; USA Today "two to three times the pressure in your car's tires")](https://hypertextbook.com/facts/2003/PeterHui.shtml), [Live Science "three times the pressure of a car tire"](https://www.livescience.com/5988-champagne-corks-dangerous.html), [Compound Interest 5–6 atm](https://www.compoundchem.com/2014/12/30/champagne/). Said "up to three times".
+- Supersonic gas at the neck on uncorking (2022 study, Physics of Fluids): [Popular Science](https://www.popsci.com/science/pop-champagne-physics/), [Smithsonian](https://www.smithsonianmag.com/smart-news/what-really-happens-when-you-pop-champagne-according-to-science-180980218/).
+- 266 million bottles shipped in 2025 (Comité Champagne): [Wine Industry Advisor](https://wineindustryadvisor.com/2026/01/21/champagne-266-million-bottles-shipped-in-2025/), [The Drinks Business](https://www.thedrinksbusiness.com/2026/01/global-champagne-shipments-fall-by-2-in-2025/). 8.2 bn / 266 M = 30.8 years.
+- Cork 48 mm long before insertion: [Maisons de Champagne](https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage), [GW Kent 30.5 x 48 mm](https://www.gwkent.com/champagne-corks-305-x-48-mm-1000-corks.html); [Wikipedia](https://en.wikipedia.org/wiki/Wine_cork) 50 mm. End to end 393,600–410,000 km vs Moon 384,400 km (RMG / NASA, see car-to-space notes) → "all the way to the Moon".
+- ~1 million bubbles per 100 mL flute (Liger-Belair): [Physics World](https://physicsworld.com/a/six-secrets-of-champagne/), [Smithsonian/Knowable](https://www.smithsonianmag.com/innovation/the-science-behind-champagne-bubbles-180979272/). (Compound Interest says 20 million; we used the researcher's own lower figure.)
+- ~5 L of CO2 gas per bottle: [ScienceDaily](https://www.sciencedaily.com/releases/2012/09/120905122817.htm), [Chemistry World](https://chemistryworld.com/features/raising-a-glass-to-champagne/4989.article), [Compound Interest](https://www.compoundchem.com/2014/12/30/champagne/) (7.5 g). Mass 7.5–9.2 g/bottle → 61,500–75,400 t total.
+- Human CO2 2025: 38.1 Gt fossil ([UEA](https://www.uea.ac.uk/about/news/article/fossil-fuel-co2-emissions-hit-record-high-in-2025)), 42.2 Gt all human ([CSIRO](https://www.csiro.au/en/news/all/news/2025/november/global-carbon-budget-2025)) → 80,300 t per minute (all human) → the toast is 0.77–0.94 of one minute: "less than humans already make in a single minute".
+- Not a retelling: no well-known video asks this (search 2026-12-30).
+- Left out cork speed (AAO 50 mph vs Vice 25–34 mph conflict).
