@@ -1,0 +1,292 @@
+{
+ "title": "What if everyone on Earth popped champagne at once?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "8 BILLION BOTTLES",
+  "l2": "POPPED AT ONCE?",
+  "img": "popper.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "Everyone on Earth",
+   "l2": "popped champagne?",
+   "l2_at": 5,
+   "art": [
+    {
+     "img": "popper.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.014,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "kicker": "ALL AT ONCE",
+   "l1": "One bottle each:",
+   "num": "8.2 billion",
+   "num_at": 10,
+   "art": [
+    {
+     "img": "bottle.png",
+     "in_at": 12,
+     "grid": {
+      "n": 24,
+      "cols": 8,
+      "h": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "at": 19,
+   "kicker": "INSIDE EACH BOTTLE",
+   "l1": "Gas pressure up to",
+   "num": "3\u00d7 a car tyre",
+   "num_at": 26,
+   "art": [
+    {
+     "img": "bottle.png",
+     "h": 0.95,
+     "x": -0.3,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.0
+    },
+    {
+     "img": "tyre.png",
+     "h": 0.45,
+     "x": 0.35,
+     "y": 0.0,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.8,
+     "in_at": 32
+    }
+   ]
+  },
+  {
+   "at": 34,
+   "kicker": "POP!",
+   "l1": "The gas escapes",
+   "l2": "faster than sound",
+   "l2_at": 45,
+   "art": [
+    {
+     "img": "popper.png",
+     "h": 0.98,
+     "move": "pulse",
+     "amp": 0.03,
+     "per": 0.7
+    }
+   ]
+  },
+  {
+   "at": 48,
+   "kicker": "8 BILLION",
+   "l1": "tiny sonic booms",
+   "l2": "at the same time",
+   "l2_at": 51,
+   "art": [
+    {
+     "img": "popper.png",
+     "in_at": 49,
+     "grid": {
+      "n": 16,
+      "cols": 8,
+      "h": 0.42
+     }
+    }
+   ]
+  },
+  {
+   "at": 53,
+   "kicker": "WHERE FROM?",
+   "l1": "All of Champagne ships",
+   "num": "266 million a year",
+   "num_at": 66,
+   "art": [
+    {
+     "img": "bottle.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.012,
+     "per": 2.2
+    }
+   ]
+  },
+  {
+   "at": 70,
+   "kicker": "ONE TOAST EACH",
+   "l1": "would use up",
+   "num": "30 years of it",
+   "num_at": 77,
+   "art": [
+    {
+     "img": "bottle.png",
+     "in_at": 71,
+     "grid": {
+      "n": 30,
+      "cols": 10,
+      "h": 0.28
+     },
+     "dim_at": 80
+    }
+   ]
+  },
+  {
+   "at": 81,
+   "kicker": "LINE UP THE CORKS",
+   "l1": "End to end, they'd",
+   "l2": "reach the Moon",
+   "l2_at": 91,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.42,
+     "x": -0.45,
+     "y": -0.05,
+     "move": "none"
+    },
+    {
+     "img": "cork.png",
+     "in_at": 85,
+     "grid": {
+      "n": 6,
+      "cols": 6,
+      "h": 0.2
+     }
+    },
+    {
+     "img": "moon.png",
+     "h": 0.48,
+     "x": 0.45,
+     "y": -0.15,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 2.0,
+     "in_at": 95
+    }
+   ]
+  },
+  {
+   "at": 98,
+   "kicker": "POUR IT OUT",
+   "l1": "Every glass fizzes",
+   "num": "1 million bubbles",
+   "num_at": 108,
+   "art": [
+    {
+     "img": "flute.png",
+     "h": 0.95,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 110,
+   "kicker": "EACH BOTTLE",
+   "l1": "lets out around",
+   "num": "5 litres of gas",
+   "num_at": 115,
+   "art": [
+    {
+     "img": "bottle.png",
+     "h": 0.85,
+     "x": -0.25,
+     "y": 0.05,
+     "move": "none"
+    },
+    {
+     "img": "gas-cloud.png",
+     "h": 0.5,
+     "x": 0.3,
+     "y": -0.3,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 2.0,
+     "in_at": 116
+    }
+   ]
+  },
+  {
+   "at": 119,
+   "kicker": "ADD IT ALL UP",
+   "l1": "Less gas than humans",
+   "l2": "make in one minute",
+   "l2_at": 133,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.5,
+     "y": -0.02,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.0
+    },
+    {
+     "img": "gas-cloud.png",
+     "h": 0.35,
+     "x": 0.38,
+     "y": -0.35,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 2.0
+    }
+   ]
+  },
+  {
+   "at": 138,
+   "kicker": "THE BIGGEST TOAST",
+   "l1": "and Earth would",
+   "l2": "barely notice",
+   "l2_at": 146,
+   "art": [
+    {
+     "img": "earth.png",
+     "h": 0.6,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 2.4
+    },
+    {
+     "img": "smiley-head.png",
+     "h": 0.28,
+     "x": 0.4,
+     "y": -0.3,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 1.6,
+     "in_at": 145
+    }
+   ]
+  },
+  {
+   "at": 148,
+   "kicker": "SUBSCRIBE",
+   "l1": "for more",
+   "l2": "weird what-ifs",
+   "l2_at": 151,
+   "art": [
+    {
+     "img": "popper.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.015,
+     "per": 3.0
+    }
+   ]
+  }
+ ]
+}

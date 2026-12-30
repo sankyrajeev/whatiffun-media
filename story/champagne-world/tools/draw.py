@@ -21,3 +21,5 @@ def tyre():
         a=k*2*math.pi/5; x,y=300+95*math.cos(a),300+95*math.sin(a); d.ellipse([x-16,y-16,x+16,y+16],fill=INK)
     return im
 cork().save("art/raw/cork.png"); tyre().save("art/raw/tyre.png")
+# gas puff = library rain cloud without its rain (rows below 500 cut)
+c=Image.open("../library/rain-cloud-plain.png").convert("RGBA"); c.crop((0,0,c.width,500)).save("art/raw/gas-cloud.png")
