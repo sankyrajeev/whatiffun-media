@@ -1,0 +1,804 @@
+{
+ "words": [
+  {
+   "word": "He's",
+   "start": 0.0,
+   "end": 0.246
+  },
+  {
+   "word": "three",
+   "start": 0.246,
+   "end": 0.512
+  },
+  {
+   "word": "miles",
+   "start": 0.512,
+   "end": 0.798
+  },
+  {
+   "word": "up,",
+   "start": 0.798,
+   "end": 1.125
+  },
+  {
+   "word": "in",
+   "start": 1.269,
+   "end": 1.391
+  },
+  {
+   "word": "a",
+   "start": 1.391,
+   "end": 1.514
+  },
+  {
+   "word": "garden",
+   "start": 1.514,
+   "end": 1.78
+  },
+  {
+   "word": "chair.",
+   "start": 1.78,
+   "end": 2.149
+  },
+  {
+   "word": "An",
+   "start": 2.374,
+   "end": 2.496
+  },
+  {
+   "word": "airline",
+   "start": 2.496,
+   "end": 2.824
+  },
+  {
+   "word": "pilot",
+   "start": 2.824,
+   "end": 3.192
+  },
+  {
+   "word": "has",
+   "start": 3.192,
+   "end": 3.397
+  },
+  {
+   "word": "just",
+   "start": 3.397,
+   "end": 3.601
+  },
+  {
+   "word": "seen",
+   "start": 3.601,
+   "end": 3.847
+  },
+  {
+   "word": "him.",
+   "start": 3.847,
+   "end": 4.113
+  },
+  {
+   "word": "His",
+   "start": 4.256,
+   "end": 4.379
+  },
+  {
+   "word": "name",
+   "start": 4.379,
+   "end": 4.645
+  },
+  {
+   "word": "is",
+   "start": 4.645,
+   "end": 4.89
+  },
+  {
+   "word": "Larry",
+   "start": 4.89,
+   "end": 5.116
+  },
+  {
+   "word": "Walters.",
+   "start": 5.116,
+   "end": 5.504
+  },
+  {
+   "word": "He",
+   "start": 5.873,
+   "end": 5.955
+  },
+  {
+   "word": "drives",
+   "start": 5.955,
+   "end": 6.18
+  },
+  {
+   "word": "a",
+   "start": 6.18,
+   "end": 6.364
+  },
+  {
+   "word": "truck.",
+   "start": 6.364,
+   "end": 6.63
+  },
+  {
+   "word": "He",
+   "start": 6.896,
+   "end": 6.998
+  },
+  {
+   "word": "always",
+   "start": 6.998,
+   "end": 7.305
+  },
+  {
+   "word": "wanted",
+   "start": 7.305,
+   "end": 7.632
+  },
+  {
+   "word": "to",
+   "start": 7.632,
+   "end": 7.837
+  },
+  {
+   "word": "fly.",
+   "start": 7.837,
+   "end": 8.103
+  },
+  {
+   "word": "But",
+   "start": 8.369,
+   "end": 8.471
+  },
+  {
+   "word": "his",
+   "start": 8.471,
+   "end": 8.594
+  },
+  {
+   "word": "eyes",
+   "start": 8.594,
+   "end": 8.881
+  },
+  {
+   "word": "were",
+   "start": 8.881,
+   "end": 9.085
+  },
+  {
+   "word": "too",
+   "start": 9.085,
+   "end": 9.269
+  },
+  {
+   "word": "weak",
+   "start": 9.269,
+   "end": 9.515
+  },
+  {
+   "word": "to",
+   "start": 9.515,
+   "end": 9.679
+  },
+  {
+   "word": "be",
+   "start": 9.679,
+   "end": 9.781
+  },
+  {
+   "word": "a",
+   "start": 9.781,
+   "end": 9.904
+  },
+  {
+   "word": "pilot.",
+   "start": 9.904,
+   "end": 10.211
+  },
+  {
+   "word": "July",
+   "start": 10.743,
+   "end": 11.152
+  },
+  {
+   "word": "1982,",
+   "start": 11.172,
+   "end": 11.868
+  },
+  {
+   "word": "California.",
+   "start": 12.155,
+   "end": 12.4
+  },
+  {
+   "word": "He",
+   "start": 12.871,
+   "end": 12.932
+  },
+  {
+   "word": "buys",
+   "start": 12.932,
+   "end": 13.157
+  },
+  {
+   "word": "a",
+   "start": 13.157,
+   "end": 13.341
+  },
+  {
+   "word": "garden",
+   "start": 13.341,
+   "end": 13.628
+  },
+  {
+   "word": "chair",
+   "start": 13.628,
+   "end": 13.955
+  },
+  {
+   "word": "and",
+   "start": 13.955,
+   "end": 14.262
+  },
+  {
+   "word": "ties",
+   "start": 14.262,
+   "end": 14.528
+  },
+  {
+   "word": "on",
+   "start": 14.528,
+   "end": 14.733
+  },
+  {
+   "word": "more",
+   "start": 14.733,
+   "end": 14.897
+  },
+  {
+   "word": "than",
+   "start": 14.897,
+   "end": 15.081
+  },
+  {
+   "word": "40",
+   "start": 15.081,
+   "end": 15.388
+  },
+  {
+   "word": "weather",
+   "start": 15.388,
+   "end": 15.695
+  },
+  {
+   "word": "balloons.",
+   "start": 15.695,
+   "end": 16.022
+  },
+  {
+   "word": "He",
+   "start": 16.329,
+   "end": 16.472
+  },
+  {
+   "word": "packs",
+   "start": 16.472,
+   "end": 16.697
+  },
+  {
+   "word": "sandwiches,",
+   "start": 16.697,
+   "end": 17.086
+  },
+  {
+   "word": "a",
+   "start": 17.475,
+   "end": 17.577
+  },
+  {
+   "word": "radio",
+   "start": 17.577,
+   "end": 17.884
+  },
+  {
+   "word": "and",
+   "start": 17.884,
+   "end": 18.293
+  },
+  {
+   "word": "an",
+   "start": 18.293,
+   "end": 18.437
+  },
+  {
+   "word": "air",
+   "start": 18.437,
+   "end": 18.621
+  },
+  {
+   "word": "gun.",
+   "start": 18.621,
+   "end": 18.805
+  },
+  {
+   "word": "To",
+   "start": 19.009,
+   "end": 19.153
+  },
+  {
+   "word": "come",
+   "start": 19.153,
+   "end": 19.337
+  },
+  {
+   "word": "down,",
+   "start": 19.337,
+   "end": 19.685
+  },
+  {
+   "word": "he'll",
+   "start": 19.91,
+   "end": 20.074
+  },
+  {
+   "word": "pop",
+   "start": 20.074,
+   "end": 20.237
+  },
+  {
+   "word": "balloons.",
+   "start": 20.237,
+   "end": 20.626
+  },
+  {
+   "word": "The",
+   "start": 20.953,
+   "end": 21.097
+  },
+  {
+   "word": "plan?",
+   "start": 21.097,
+   "end": 21.424
+  },
+  {
+   "word": "Float",
+   "start": 21.813,
+   "end": 21.915
+  },
+  {
+   "word": "gently.",
+   "start": 21.915,
+   "end": 22.345
+  },
+  {
+   "word": "On",
+   "start": 22.57,
+   "end": 22.713
+  },
+  {
+   "word": "a",
+   "start": 22.713,
+   "end": 22.815
+  },
+  {
+   "word": "rope.",
+   "start": 22.815,
+   "end": 23.02
+  },
+  {
+   "word": "The",
+   "start": 23.225,
+   "end": 23.327
+  },
+  {
+   "word": "rope",
+   "start": 23.327,
+   "end": 23.511
+  },
+  {
+   "word": "snaps.",
+   "start": 23.511,
+   "end": 23.839
+  },
+  {
+   "word": "He",
+   "start": 24.207,
+   "end": 24.33
+  },
+  {
+   "word": "doesn't",
+   "start": 24.33,
+   "end": 24.678
+  },
+  {
+   "word": "float.",
+   "start": 24.678,
+   "end": 24.882
+  },
+  {
+   "word": "He",
+   "start": 25.148,
+   "end": 25.291
+  },
+  {
+   "word": "shoots",
+   "start": 25.291,
+   "end": 25.517
+  },
+  {
+   "word": "up",
+   "start": 25.517,
+   "end": 25.762
+  },
+  {
+   "word": "like",
+   "start": 25.762,
+   "end": 25.946
+  },
+  {
+   "word": "a",
+   "start": 25.946,
+   "end": 26.089
+  },
+  {
+   "word": "rocket.",
+   "start": 26.089,
+   "end": 26.335
+  },
+  {
+   "word": "It's",
+   "start": 26.642,
+   "end": 26.847
+  },
+  {
+   "word": "freezing.",
+   "start": 26.847,
+   "end": 27.153
+  },
+  {
+   "word": "The",
+   "start": 27.522,
+   "end": 27.624
+  },
+  {
+   "word": "air",
+   "start": 27.624,
+   "end": 27.849
+  },
+  {
+   "word": "is",
+   "start": 27.849,
+   "end": 28.033
+  },
+  {
+   "word": "thin.",
+   "start": 28.085,
+   "end": 28.463
+  },
+  {
+   "word": "he",
+   "start": 28.565,
+   "end": 28.688
+  },
+  {
+   "word": "pops",
+   "start": 28.688,
+   "end": 28.872
+  },
+  {
+   "word": "one,",
+   "start": 28.872,
+   "end": 29.241
+  },
+  {
+   "word": "two,",
+   "start": 29.486,
+   "end": 29.875
+  },
+  {
+   "word": "seven",
+   "start": 29.998,
+   "end": 30.387
+  },
+  {
+   "word": "balloons.",
+   "start": 30.407,
+   "end": 30.755
+  },
+  {
+   "word": "Then",
+   "start": 31.185,
+   "end": 31.389
+  },
+  {
+   "word": "he",
+   "start": 31.389,
+   "end": 31.594
+  },
+  {
+   "word": "drops",
+   "start": 31.594,
+   "end": 31.778
+  },
+  {
+   "word": "the",
+   "start": 31.778,
+   "end": 32.003
+  },
+  {
+   "word": "gun.",
+   "start": 32.003,
+   "end": 32.208
+  },
+  {
+   "word": "Now",
+   "start": 32.556,
+   "end": 32.74
+  },
+  {
+   "word": "he",
+   "start": 32.74,
+   "end": 32.965
+  },
+  {
+   "word": "can",
+   "start": 32.965,
+   "end": 33.088
+  },
+  {
+   "word": "only",
+   "start": 33.088,
+   "end": 33.395
+  },
+  {
+   "word": "wait.",
+   "start": 33.395,
+   "end": 33.701
+  },
+  {
+   "word": "Slowly",
+   "start": 34.111,
+   "end": 34.233
+  },
+  {
+   "word": "he",
+   "start": 34.233,
+   "end": 34.684
+  },
+  {
+   "word": "sinks.",
+   "start": 34.684,
+   "end": 34.95
+  },
+  {
+   "word": "Straight",
+   "start": 35.359,
+   "end": 35.625
+  },
+  {
+   "word": "into",
+   "start": 35.625,
+   "end": 35.85
+  },
+  {
+   "word": "the",
+   "start": 35.85,
+   "end": 35.993
+  },
+  {
+   "word": "power",
+   "start": 35.993,
+   "end": 36.218
+  },
+  {
+   "word": "lines.",
+   "start": 36.218,
+   "end": 36.607
+  },
+  {
+   "word": "Part",
+   "start": 36.853,
+   "end": 36.996
+  },
+  {
+   "word": "of",
+   "start": 36.996,
+   "end": 37.18
+  },
+  {
+   "word": "Long",
+   "start": 37.18,
+   "end": 37.323
+  },
+  {
+   "word": "Beach",
+   "start": 37.323,
+   "end": 37.589
+  },
+  {
+   "word": "goes",
+   "start": 37.589,
+   "end": 37.814
+  },
+  {
+   "word": "dark",
+   "start": 37.814,
+   "end": 38.142
+  },
+  {
+   "word": "for",
+   "start": 38.142,
+   "end": 38.367
+  },
+  {
+   "word": "20",
+   "start": 38.367,
+   "end": 38.653
+  },
+  {
+   "word": "minutes.",
+   "start": 38.653,
+   "end": 38.981
+  },
+  {
+   "word": "He",
+   "start": 39.288,
+   "end": 39.37
+  },
+  {
+   "word": "climbs",
+   "start": 39.37,
+   "end": 39.636
+  },
+  {
+   "word": "down",
+   "start": 39.636,
+   "end": 39.983
+  },
+  {
+   "word": "without",
+   "start": 39.983,
+   "end": 40.29
+  },
+  {
+   "word": "a",
+   "start": 40.29,
+   "end": 40.474
+  },
+  {
+   "word": "scratch.",
+   "start": 40.474,
+   "end": 40.781
+  },
+  {
+   "word": "The",
+   "start": 41.15,
+   "end": 41.191
+  },
+  {
+   "word": "police",
+   "start": 41.191,
+   "end": 41.457
+  },
+  {
+   "word": "are",
+   "start": 41.457,
+   "end": 41.641
+  },
+  {
+   "word": "waiting.",
+   "start": 41.641,
+   "end": 41.907
+  },
+  {
+   "word": "The",
+   "start": 42.214,
+   "end": 42.316
+  },
+  {
+   "word": "fine?",
+   "start": 42.316,
+   "end": 42.623
+  },
+  {
+   "word": "fifteen",
+   "start": 42.971,
+   "end": 43.329
+  },
+  {
+   "word": "hundred",
+   "start": 43.339,
+   "end": 43.646
+  },
+  {
+   "word": "dollars",
+   "start": 43.667,
+   "end": 44.014
+  },
+  {
+   "word": "A",
+   "start": 44.076,
+   "end": 44.342
+  },
+  {
+   "word": "reporter",
+   "start": 44.342,
+   "end": 44.649
+  },
+  {
+   "word": "asks",
+   "start": 44.649,
+   "end": 45.058
+  },
+  {
+   "word": "why",
+   "start": 45.058,
+   "end": 45.406
+  },
+  {
+   "word": "he",
+   "start": 45.406,
+   "end": 45.59
+  },
+  {
+   "word": "did",
+   "start": 45.59,
+   "end": 45.713
+  },
+  {
+   "word": "it.",
+   "start": 45.713,
+   "end": 45.958
+  },
+  {
+   "word": "A",
+   "start": 46.081,
+   "end": 46.204
+  },
+  {
+   "word": "man",
+   "start": 46.204,
+   "end": 46.368
+  },
+  {
+   "word": "can't",
+   "start": 46.368,
+   "end": 46.695
+  },
+  {
+   "word": "just",
+   "start": 46.695,
+   "end": 46.838
+  },
+  {
+   "word": "sit",
+   "start": 46.838,
+   "end": 47.043
+  },
+  {
+   "word": "around.",
+   "start": 47.043,
+   "end": 47.37
+  },
+  {
+   "word": "Would",
+   "start": 47.718,
+   "end": 47.82
+  },
+  {
+   "word": "you",
+   "start": 47.82,
+   "end": 47.984
+  },
+  {
+   "word": "get",
+   "start": 47.984,
+   "end": 48.148
+  },
+  {
+   "word": "in?",
+   "start": 48.148,
+   "end": 48.352
+  }
+ ]
+}
