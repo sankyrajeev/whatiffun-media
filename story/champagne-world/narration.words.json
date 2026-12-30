@@ -1,0 +1,780 @@
+{
+ "text": " What if everyone on Earth popped champagne at once? That's 8.2 billion bottles, all in the same second. Each one holds gas at up to three times the pressure of a car tyre. When the cork flies, that gas bursts out of the neck faster than sound. 8 billion tiny sonic booms. So where do the bottles come from? The whole champagne region ships about 266 million a year. here. One toast for everyone would use up 30 years of it. Line up all those corks end to end and they'd reach all the way to the moon. Pour it out and every glass fizzes with about a million bubbles. Each bottle lets out around 5 litres of gas. Add up the whole planet's party and it's less carbon dioxide than humans already make in a single minute. The biggest toast in history and Earth would barely notice. Subscribe for more weird what ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "if",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": "everyone",
+   "start": 0.4,
+   "end": 0.92
+  },
+  {
+   "word": "on",
+   "start": 0.92,
+   "end": 1.18
+  },
+  {
+   "word": "Earth",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "word": "popped",
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "word": "champagne",
+   "start": 1.84,
+   "end": 2.4
+  },
+  {
+   "word": "at",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "word": "once?",
+   "start": 2.64,
+   "end": 3.08
+  },
+  {
+   "word": "That's",
+   "start": 3.6,
+   "end": 3.94
+  },
+  {
+   "word": "8",
+   "start": 3.94,
+   "end": 4.12
+  },
+  {
+   "word": ".2",
+   "start": 4.12,
+   "end": 4.78
+  },
+  {
+   "word": "billion",
+   "start": 4.78,
+   "end": 5.22
+  },
+  {
+   "word": "bottles,",
+   "start": 5.22,
+   "end": 5.8
+  },
+  {
+   "word": "all",
+   "start": 6.08,
+   "end": 6.4
+  },
+  {
+   "word": "in",
+   "start": 6.4,
+   "end": 6.66
+  },
+  {
+   "word": "the",
+   "start": 6.66,
+   "end": 6.82
+  },
+  {
+   "word": "same",
+   "start": 6.82,
+   "end": 7.12
+  },
+  {
+   "word": "second.",
+   "start": 7.12,
+   "end": 7.64
+  },
+  {
+   "word": "Each",
+   "start": 8.22,
+   "end": 8.4
+  },
+  {
+   "word": "one",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "word": "holds",
+   "start": 8.72,
+   "end": 9.06
+  },
+  {
+   "word": "gas",
+   "start": 9.06,
+   "end": 9.38
+  },
+  {
+   "word": "at",
+   "start": 9.38,
+   "end": 9.62
+  },
+  {
+   "word": "up",
+   "start": 9.62,
+   "end": 9.74
+  },
+  {
+   "word": "to",
+   "start": 9.74,
+   "end": 9.9
+  },
+  {
+   "word": "three",
+   "start": 9.9,
+   "end": 10.22
+  },
+  {
+   "word": "times",
+   "start": 10.22,
+   "end": 10.66
+  },
+  {
+   "word": "the",
+   "start": 10.66,
+   "end": 10.9
+  },
+  {
+   "word": "pressure",
+   "start": 10.9,
+   "end": 11.16
+  },
+  {
+   "word": "of",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "word": "a",
+   "start": 11.36,
+   "end": 11.52
+  },
+  {
+   "word": "car",
+   "start": 11.52,
+   "end": 11.72
+  },
+  {
+   "word": "tyre.",
+   "start": 11.72,
+   "end": 12.0
+  },
+  {
+   "word": "When",
+   "start": 12.62,
+   "end": 12.74
+  },
+  {
+   "word": "the",
+   "start": 12.74,
+   "end": 12.9
+  },
+  {
+   "word": "cork",
+   "start": 12.9,
+   "end": 13.14
+  },
+  {
+   "word": "flies,",
+   "start": 13.14,
+   "end": 13.56
+  },
+  {
+   "word": "that",
+   "start": 13.92,
+   "end": 14.16
+  },
+  {
+   "word": "gas",
+   "start": 14.16,
+   "end": 14.46
+  },
+  {
+   "word": "bursts",
+   "start": 14.46,
+   "end": 14.94
+  },
+  {
+   "word": "out",
+   "start": 14.94,
+   "end": 15.22
+  },
+  {
+   "word": "of",
+   "start": 15.22,
+   "end": 15.36
+  },
+  {
+   "word": "the",
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "word": "neck",
+   "start": 15.48,
+   "end": 15.7
+  },
+  {
+   "word": "faster",
+   "start": 15.7,
+   "end": 16.12
+  },
+  {
+   "word": "than",
+   "start": 16.12,
+   "end": 16.46
+  },
+  {
+   "word": "sound.",
+   "start": 16.46,
+   "end": 16.98
+  },
+  {
+   "word": "8",
+   "start": 17.5,
+   "end": 17.7
+  },
+  {
+   "word": "billion",
+   "start": 17.7,
+   "end": 18.26
+  },
+  {
+   "word": "tiny",
+   "start": 18.26,
+   "end": 18.82
+  },
+  {
+   "word": "sonic",
+   "start": 18.82,
+   "end": 19.3
+  },
+  {
+   "word": "booms.",
+   "start": 19.3,
+   "end": 19.84
+  },
+  {
+   "word": "So",
+   "start": 20.54,
+   "end": 20.76
+  },
+  {
+   "word": "where",
+   "start": 20.76,
+   "end": 21.12
+  },
+  {
+   "word": "do",
+   "start": 21.12,
+   "end": 21.24
+  },
+  {
+   "word": "the",
+   "start": 21.24,
+   "end": 21.36
+  },
+  {
+   "word": "bottles",
+   "start": 21.36,
+   "end": 21.62
+  },
+  {
+   "word": "come",
+   "start": 21.62,
+   "end": 21.92
+  },
+  {
+   "word": "from?",
+   "start": 21.92,
+   "end": 22.22
+  },
+  {
+   "word": "The",
+   "start": 22.66,
+   "end": 22.88
+  },
+  {
+   "word": "whole",
+   "start": 22.88,
+   "end": 23.16
+  },
+  {
+   "word": "champagne",
+   "start": 23.16,
+   "end": 23.62
+  },
+  {
+   "word": "region",
+   "start": 23.62,
+   "end": 24.04
+  },
+  {
+   "word": "ships",
+   "start": 24.04,
+   "end": 24.4
+  },
+  {
+   "word": "about",
+   "start": 24.4,
+   "end": 24.74
+  },
+  {
+   "word": "266",
+   "start": 24.74,
+   "end": 25.6
+  },
+  {
+   "word": "million",
+   "start": 25.6,
+   "end": 26.44
+  },
+  {
+   "word": "a",
+   "start": 26.44,
+   "end": 26.74
+  },
+  {
+   "word": "year.",
+   "start": 26.74,
+   "end": 27.04
+  },
+  {
+   "word": "here.",
+   "start": 27.04,
+   "end": 27.2
+  },
+  {
+   "word": "One",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "word": "toast",
+   "start": 27.84,
+   "end": 28.08
+  },
+  {
+   "word": "for",
+   "start": 28.08,
+   "end": 28.34
+  },
+  {
+   "word": "everyone",
+   "start": 28.34,
+   "end": 28.8
+  },
+  {
+   "word": "would",
+   "start": 28.8,
+   "end": 29.1
+  },
+  {
+   "word": "use",
+   "start": 29.1,
+   "end": 29.34
+  },
+  {
+   "word": "up",
+   "start": 29.34,
+   "end": 29.52
+  },
+  {
+   "word": "30",
+   "start": 29.52,
+   "end": 29.96
+  },
+  {
+   "word": "years",
+   "start": 29.96,
+   "end": 30.32
+  },
+  {
+   "word": "of",
+   "start": 30.32,
+   "end": 30.5
+  },
+  {
+   "word": "it.",
+   "start": 30.5,
+   "end": 30.84
+  },
+  {
+   "word": "Line",
+   "start": 31.22,
+   "end": 31.4
+  },
+  {
+   "word": "up",
+   "start": 31.4,
+   "end": 31.62
+  },
+  {
+   "word": "all",
+   "start": 31.62,
+   "end": 31.88
+  },
+  {
+   "word": "those",
+   "start": 31.88,
+   "end": 32.14
+  },
+  {
+   "word": "corks",
+   "start": 32.14,
+   "end": 32.54
+  },
+  {
+   "word": "end",
+   "start": 32.54,
+   "end": 32.8
+  },
+  {
+   "word": "to",
+   "start": 32.8,
+   "end": 32.96
+  },
+  {
+   "word": "end",
+   "start": 32.96,
+   "end": 33.26
+  },
+  {
+   "word": "and",
+   "start": 33.26,
+   "end": 33.6
+  },
+  {
+   "word": "they'd",
+   "start": 33.6,
+   "end": 33.82
+  },
+  {
+   "word": "reach",
+   "start": 33.82,
+   "end": 33.98
+  },
+  {
+   "word": "all",
+   "start": 33.98,
+   "end": 34.36
+  },
+  {
+   "word": "the",
+   "start": 34.36,
+   "end": 34.5
+  },
+  {
+   "word": "way",
+   "start": 34.5,
+   "end": 34.68
+  },
+  {
+   "word": "to",
+   "start": 34.68,
+   "end": 34.84
+  },
+  {
+   "word": "the",
+   "start": 34.84,
+   "end": 34.96
+  },
+  {
+   "word": "moon.",
+   "start": 34.96,
+   "end": 35.26
+  },
+  {
+   "word": "Pour",
+   "start": 35.92,
+   "end": 36.08
+  },
+  {
+   "word": "it",
+   "start": 36.08,
+   "end": 36.24
+  },
+  {
+   "word": "out",
+   "start": 36.24,
+   "end": 36.52
+  },
+  {
+   "word": "and",
+   "start": 36.52,
+   "end": 36.92
+  },
+  {
+   "word": "every",
+   "start": 36.92,
+   "end": 37.3
+  },
+  {
+   "word": "glass",
+   "start": 37.3,
+   "end": 37.64
+  },
+  {
+   "word": "fizzes",
+   "start": 37.64,
+   "end": 38.18
+  },
+  {
+   "word": "with",
+   "start": 38.18,
+   "end": 38.34
+  },
+  {
+   "word": "about",
+   "start": 38.34,
+   "end": 38.56
+  },
+  {
+   "word": "a",
+   "start": 38.56,
+   "end": 38.76
+  },
+  {
+   "word": "million",
+   "start": 38.76,
+   "end": 39.04
+  },
+  {
+   "word": "bubbles.",
+   "start": 39.04,
+   "end": 39.44
+  },
+  {
+   "word": "Each",
+   "start": 40.12,
+   "end": 40.36
+  },
+  {
+   "word": "bottle",
+   "start": 40.36,
+   "end": 40.76
+  },
+  {
+   "word": "lets",
+   "start": 40.76,
+   "end": 40.96
+  },
+  {
+   "word": "out",
+   "start": 40.96,
+   "end": 41.24
+  },
+  {
+   "word": "around",
+   "start": 41.24,
+   "end": 41.52
+  },
+  {
+   "word": "5",
+   "start": 41.52,
+   "end": 41.96
+  },
+  {
+   "word": "litres",
+   "start": 41.96,
+   "end": 42.2
+  },
+  {
+   "word": "of",
+   "start": 42.2,
+   "end": 42.54
+  },
+  {
+   "word": "gas.",
+   "start": 42.54,
+   "end": 42.9
+  },
+  {
+   "word": "Add",
+   "start": 43.42,
+   "end": 43.62
+  },
+  {
+   "word": "up",
+   "start": 43.62,
+   "end": 43.78
+  },
+  {
+   "word": "the",
+   "start": 43.78,
+   "end": 43.94
+  },
+  {
+   "word": "whole",
+   "start": 43.94,
+   "end": 44.2
+  },
+  {
+   "word": "planet's",
+   "start": 44.2,
+   "end": 44.68
+  },
+  {
+   "word": "party",
+   "start": 44.68,
+   "end": 45.02
+  },
+  {
+   "word": "and",
+   "start": 45.02,
+   "end": 45.44
+  },
+  {
+   "word": "it's",
+   "start": 45.44,
+   "end": 45.64
+  },
+  {
+   "word": "less",
+   "start": 45.64,
+   "end": 45.84
+  },
+  {
+   "word": "carbon",
+   "start": 45.84,
+   "end": 46.24
+  },
+  {
+   "word": "dioxide",
+   "start": 46.24,
+   "end": 46.72
+  },
+  {
+   "word": "than",
+   "start": 46.72,
+   "end": 47.12
+  },
+  {
+   "word": "humans",
+   "start": 47.12,
+   "end": 47.4
+  },
+  {
+   "word": "already",
+   "start": 47.4,
+   "end": 47.9
+  },
+  {
+   "word": "make",
+   "start": 47.9,
+   "end": 48.28
+  },
+  {
+   "word": "in",
+   "start": 48.28,
+   "end": 48.5
+  },
+  {
+   "word": "a",
+   "start": 48.5,
+   "end": 48.68
+  },
+  {
+   "word": "single",
+   "start": 48.68,
+   "end": 48.94
+  },
+  {
+   "word": "minute.",
+   "start": 48.94,
+   "end": 49.28
+  },
+  {
+   "word": "The",
+   "start": 49.84,
+   "end": 50.0
+  },
+  {
+   "word": "biggest",
+   "start": 50.0,
+   "end": 50.34
+  },
+  {
+   "word": "toast",
+   "start": 50.34,
+   "end": 50.64
+  },
+  {
+   "word": "in",
+   "start": 50.64,
+   "end": 50.92
+  },
+  {
+   "word": "history",
+   "start": 50.92,
+   "end": 51.34
+  },
+  {
+   "word": "and",
+   "start": 51.34,
+   "end": 51.98
+  },
+  {
+   "word": "Earth",
+   "start": 51.98,
+   "end": 52.3
+  },
+  {
+   "word": "would",
+   "start": 52.3,
+   "end": 52.64
+  },
+  {
+   "word": "barely",
+   "start": 52.64,
+   "end": 52.9
+  },
+  {
+   "word": "notice.",
+   "start": 52.9,
+   "end": 53.36
+  },
+  {
+   "word": "Subscribe",
+   "start": 53.96,
+   "end": 54.46
+  },
+  {
+   "word": "for",
+   "start": 54.46,
+   "end": 54.78
+  },
+  {
+   "word": "more",
+   "start": 54.78,
+   "end": 55.1
+  },
+  {
+   "word": "weird",
+   "start": 55.1,
+   "end": 55.44
+  },
+  {
+   "word": "what",
+   "start": 55.44,
+   "end": 55.74
+  },
+  {
+   "word": "ifs.",
+   "start": 55.74,
+   "end": 56.22
+  }
+ ]
+}
