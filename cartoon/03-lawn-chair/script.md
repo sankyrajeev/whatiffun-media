@@ -2,6 +2,7 @@
 Voice: ElevenLabs George through vidIQ, one take, 840 characters, 14 credits. 24 shots, 49.4 s.
 Palette: ink #1A1626, paper #F7ECD4, sky #4FB3C6, deep blue #2C3F86, sand #D7A05F, skin #EBAE82; accents pink #EA4470 and orange #F78A32.
 Build: `python3 build.py`; `node check.js <dir> "<points>" "<shots>"` = stills; `node film.js 0 593 1 <dir>` = frames; a folder name ending in wav = sound.
+Final video: reels/2026-12-30-lawn-chair-v2.mp4.
 Word timings: story/lawn-chair/voice.words.json, corrected by hand against the waveform (Whisper added a "Then"), and scaled to the final speed.
 
 ## Facts and sources
