@@ -1,0 +1,739 @@
+{
+ "words": [
+  {
+   "word": "He's",
+   "start": 0.0,
+   "end": 0.258
+  },
+  {
+   "word": "falling",
+   "start": 0.258,
+   "end": 0.538
+  },
+  {
+   "word": "three",
+   "start": 0.538,
+   "end": 1.054
+  },
+  {
+   "word": "miles,",
+   "start": 1.054,
+   "end": 1.591
+  },
+  {
+   "word": "with",
+   "start": 1.795,
+   "end": 1.972
+  },
+  {
+   "word": "no",
+   "start": 1.972,
+   "end": 2.325
+  },
+  {
+   "word": "parachute.",
+   "start": 2.325,
+   "end": 2.921
+  },
+  {
+   "word": "And",
+   "start": 3.108,
+   "end": 3.267
+  },
+  {
+   "word": "he",
+   "start": 3.267,
+   "end": 3.426
+  },
+  {
+   "word": "jumped",
+   "start": 3.426,
+   "end": 3.721
+  },
+  {
+   "word": "on",
+   "start": 3.721,
+   "end": 4.016
+  },
+  {
+   "word": "purpose.",
+   "start": 4.016,
+   "end": 4.561
+  },
+  {
+   "word": "Nicholas",
+   "start": 4.76,
+   "end": 4.939
+  },
+  {
+   "word": "Alkemade",
+   "start": 4.939,
+   "end": 5.762
+  },
+  {
+   "word": "is",
+   "start": 5.762,
+   "end": 6.045
+  },
+  {
+   "word": "twenty-one.",
+   "start": 6.045,
+   "end": 6.739
+  },
+  {
+   "word": "March",
+   "start": 6.929,
+   "end": 7.105
+  },
+  {
+   "word": "1944.",
+   "start": 7.105,
+   "end": 8.512
+  },
+  {
+   "word": "He's",
+   "start": 8.694,
+   "end": 8.788
+  },
+  {
+   "word": "the",
+   "start": 8.788,
+   "end": 8.975
+  },
+  {
+   "word": "tail",
+   "start": 8.975,
+   "end": 9.279
+  },
+  {
+   "word": "gunner",
+   "start": 9.279,
+   "end": 9.653
+  },
+  {
+   "word": "in",
+   "start": 9.653,
+   "end": 9.84
+  },
+  {
+   "word": "a",
+   "start": 9.84,
+   "end": 9.957
+  },
+  {
+   "word": "British",
+   "start": 9.957,
+   "end": 10.284
+  },
+  {
+   "word": "bomber.",
+   "start": 10.284,
+   "end": 10.635
+  },
+  {
+   "word": "Over",
+   "start": 10.809,
+   "end": 11.064
+  },
+  {
+   "word": "Germany,",
+   "start": 11.064,
+   "end": 11.573
+  },
+  {
+   "word": "a",
+   "start": 11.766,
+   "end": 11.91
+  },
+  {
+   "word": "night",
+   "start": 11.91,
+   "end": 12.124
+  },
+  {
+   "word": "fighter",
+   "start": 12.124,
+   "end": 12.53
+  },
+  {
+   "word": "attacks.",
+   "start": 12.53,
+   "end": 13.031
+  },
+  {
+   "word": "The",
+   "start": 13.207,
+   "end": 13.336
+  },
+  {
+   "word": "plane",
+   "start": 13.336,
+   "end": 13.615
+  },
+  {
+   "word": "is",
+   "start": 13.615,
+   "end": 13.83
+  },
+  {
+   "word": "on",
+   "start": 13.83,
+   "end": 13.98
+  },
+  {
+   "word": "fire.",
+   "start": 13.98,
+   "end": 14.41
+  },
+  {
+   "word": "His",
+   "start": 14.601,
+   "end": 14.749
+  },
+  {
+   "word": "parachute",
+   "start": 14.749,
+   "end": 15.235
+  },
+  {
+   "word": "is",
+   "start": 15.235,
+   "end": 15.468
+  },
+  {
+   "word": "kept",
+   "start": 15.468,
+   "end": 15.679
+  },
+  {
+   "word": "outside",
+   "start": 15.679,
+   "end": 16.25
+  },
+  {
+   "word": "his",
+   "start": 16.25,
+   "end": 16.504
+  },
+  {
+   "word": "turret.",
+   "start": 16.504,
+   "end": 16.842
+  },
+  {
+   "word": "He",
+   "start": 17.02,
+   "end": 17.132
+  },
+  {
+   "word": "opens",
+   "start": 17.132,
+   "end": 17.491
+  },
+  {
+   "word": "the",
+   "start": 17.491,
+   "end": 17.739
+  },
+  {
+   "word": "doors.",
+   "start": 17.739,
+   "end": 18.098
+  },
+  {
+   "word": "It's",
+   "start": 18.272,
+   "end": 18.599
+  },
+  {
+   "word": "burning.",
+   "start": 18.599,
+   "end": 18.981
+  },
+  {
+   "word": "He",
+   "start": 19.177,
+   "end": 19.292
+  },
+  {
+   "word": "can",
+   "start": 19.292,
+   "end": 19.476
+  },
+  {
+   "word": "stay.",
+   "start": 19.476,
+   "end": 19.89
+  },
+  {
+   "word": "Or",
+   "start": 20.079,
+   "end": 20.353
+  },
+  {
+   "word": "he",
+   "start": 20.353,
+   "end": 20.647
+  },
+  {
+   "word": "can",
+   "start": 20.647,
+   "end": 20.816
+  },
+  {
+   "word": "jump.",
+   "start": 20.816,
+   "end": 21.131
+  },
+  {
+   "word": "He",
+   "start": 21.326,
+   "end": 21.453
+  },
+  {
+   "word": "backflips",
+   "start": 21.453,
+   "end": 22.046
+  },
+  {
+   "word": "into",
+   "start": 22.046,
+   "end": 22.321
+  },
+  {
+   "word": "the",
+   "start": 22.321,
+   "end": 22.533
+  },
+  {
+   "word": "night.",
+   "start": 22.533,
+   "end": 22.787
+  },
+  {
+   "word": "But",
+   "start": 22.964,
+   "end": 23.147
+  },
+  {
+   "word": "it",
+   "start": 23.147,
+   "end": 23.261
+  },
+  {
+   "word": "feels",
+   "start": 23.261,
+   "end": 23.604
+  },
+  {
+   "word": "like",
+   "start": 23.604,
+   "end": 23.947
+  },
+  {
+   "word": "floating.",
+   "start": 23.947,
+   "end": 24.336
+  },
+  {
+   "word": "He",
+   "start": 24.519,
+   "end": 24.635
+  },
+  {
+   "word": "looks",
+   "start": 24.635,
+   "end": 24.846
+  },
+  {
+   "word": "up",
+   "start": 24.846,
+   "end": 25.08
+  },
+  {
+   "word": "at",
+   "start": 25.08,
+   "end": 25.243
+  },
+  {
+   "word": "the",
+   "start": 25.243,
+   "end": 25.407
+  },
+  {
+   "word": "stars.",
+   "start": 25.407,
+   "end": 25.804
+  },
+  {
+   "word": "Then",
+   "start": 25.97,
+   "end": 26.252
+  },
+  {
+   "word": "he",
+   "start": 26.252,
+   "end": 26.555
+  },
+  {
+   "word": "blacks",
+   "start": 26.555,
+   "end": 26.756
+  },
+  {
+   "word": "out.",
+   "start": 26.756,
+   "end": 27.159
+  },
+  {
+   "word": "Three",
+   "start": 27.35,
+   "end": 27.634
+  },
+  {
+   "word": "hours",
+   "start": 27.634,
+   "end": 27.875
+  },
+  {
+   "word": "later,",
+   "start": 27.875,
+   "end": 28.334
+  },
+  {
+   "word": "he",
+   "start": 28.486,
+   "end": 28.79
+  },
+  {
+   "word": "opens",
+   "start": 28.79,
+   "end": 29.058
+  },
+  {
+   "word": "his",
+   "start": 29.058,
+   "end": 29.218
+  },
+  {
+   "word": "eyes.",
+   "start": 29.218,
+   "end": 29.522
+  },
+  {
+   "word": "Pine",
+   "start": 29.696,
+   "end": 30.078
+  },
+  {
+   "word": "trees",
+   "start": 30.078,
+   "end": 30.377
+  },
+  {
+   "word": "slowed",
+   "start": 30.377,
+   "end": 30.676
+  },
+  {
+   "word": "him.",
+   "start": 30.676,
+   "end": 30.908
+  },
+  {
+   "word": "Deep",
+   "start": 31.08,
+   "end": 31.15
+  },
+  {
+   "word": "snow",
+   "start": 31.15,
+   "end": 31.567
+  },
+  {
+   "word": "did",
+   "start": 31.567,
+   "end": 31.823
+  },
+  {
+   "word": "the",
+   "start": 31.823,
+   "end": 31.985
+  },
+  {
+   "word": "rest.",
+   "start": 31.985,
+   "end": 32.38
+  },
+  {
+   "word": "No",
+   "start": 32.553,
+   "end": 32.727
+  },
+  {
+   "word": "broken",
+   "start": 32.727,
+   "end": 33.101
+  },
+  {
+   "word": "bones.",
+   "start": 33.101,
+   "end": 33.624
+  },
+  {
+   "word": "One",
+   "start": 33.802,
+   "end": 34.02
+  },
+  {
+   "word": "twisted",
+   "start": 34.02,
+   "end": 34.412
+  },
+  {
+   "word": "knee.",
+   "start": 34.412,
+   "end": 34.826
+  },
+  {
+   "word": "So",
+   "start": 35.028,
+   "end": 35.197
+  },
+  {
+   "word": "he",
+   "start": 35.197,
+   "end": 35.487
+  },
+  {
+   "word": "lights",
+   "start": 35.487,
+   "end": 35.752
+  },
+  {
+   "word": "a",
+   "start": 35.752,
+   "end": 35.97
+  },
+  {
+   "word": "cigarette.",
+   "start": 35.97,
+   "end": 36.356
+  },
+  {
+   "word": "The",
+   "start": 36.542,
+   "end": 36.64
+  },
+  {
+   "word": "Gestapo",
+   "start": 36.64,
+   "end": 37.28
+  },
+  {
+   "word": "laugh.",
+   "start": 37.28,
+   "end": 37.747
+  },
+  {
+   "word": "They",
+   "start": 37.922,
+   "end": 38.046
+  },
+  {
+   "word": "call",
+   "start": 38.046,
+   "end": 38.27
+  },
+  {
+   "word": "him",
+   "start": 38.27,
+   "end": 38.494
+  },
+  {
+   "word": "a",
+   "start": 38.494,
+   "end": 38.643
+  },
+  {
+   "word": "spy.",
+   "start": 38.643,
+   "end": 39.041
+  },
+  {
+   "word": "Where",
+   "start": 39.224,
+   "end": 39.364
+  },
+  {
+   "word": "did",
+   "start": 39.364,
+   "end": 39.527
+  },
+  {
+   "word": "he",
+   "start": 39.527,
+   "end": 39.667
+  },
+  {
+   "word": "hide",
+   "start": 39.667,
+   "end": 39.9
+  },
+  {
+   "word": "the",
+   "start": 39.9,
+   "end": 40.087
+  },
+  {
+   "word": "parachute?",
+   "start": 40.087,
+   "end": 40.6
+  },
+  {
+   "word": "\"Go",
+   "start": 40.783,
+   "end": 40.944
+  },
+  {
+   "word": "and",
+   "start": 40.944,
+   "end": 41.082
+  },
+  {
+   "word": "look,\"",
+   "start": 41.082,
+   "end": 41.403
+  },
+  {
+   "word": "he",
+   "start": 41.56,
+   "end": 41.67
+  },
+  {
+   "word": "tells",
+   "start": 41.67,
+   "end": 41.889
+  },
+  {
+   "word": "them.",
+   "start": 41.889,
+   "end": 42.196
+  },
+  {
+   "word": "In",
+   "start": 42.385,
+   "end": 42.521
+  },
+  {
+   "word": "the",
+   "start": 42.521,
+   "end": 42.68
+  },
+  {
+   "word": "wreck,",
+   "start": 42.68,
+   "end": 42.929
+  },
+  {
+   "word": "they",
+   "start": 43.094,
+   "end": 43.236
+  },
+  {
+   "word": "find",
+   "start": 43.236,
+   "end": 43.519
+  },
+  {
+   "word": "what's",
+   "start": 43.519,
+   "end": 43.802
+  },
+  {
+   "word": "left",
+   "start": 43.802,
+   "end": 43.944
+  },
+  {
+   "word": "of",
+   "start": 43.944,
+   "end": 44.106
+  },
+  {
+   "word": "it.",
+   "start": 44.106,
+   "end": 44.308
+  },
+  {
+   "word": "He",
+   "start": 44.479,
+   "end": 44.579
+  },
+  {
+   "word": "gets",
+   "start": 44.579,
+   "end": 44.738
+  },
+  {
+   "word": "a",
+   "start": 44.738,
+   "end": 44.918
+  },
+  {
+   "word": "certificate",
+   "start": 44.918,
+   "end": 45.276
+  },
+  {
+   "word": "to",
+   "start": 45.276,
+   "end": 45.595
+  },
+  {
+   "word": "prove",
+   "start": 45.595,
+   "end": 45.834
+  },
+  {
+   "word": "it.",
+   "start": 45.834,
+   "end": 46.093
+  },
+  {
+   "word": "You're",
+   "start": 46.276,
+   "end": 46.588
+  },
+  {
+   "word": "in",
+   "start": 46.588,
+   "end": 46.78
+  },
+  {
+   "word": "that",
+   "start": 46.78,
+   "end": 47.092
+  },
+  {
+   "word": "turret.",
+   "start": 47.092,
+   "end": 47.5
+  },
+  {
+   "word": "Stay,",
+   "start": 47.683,
+   "end": 48.168
+  },
+  {
+   "word": "or",
+   "start": 48.356,
+   "end": 48.672
+  },
+  {
+   "word": "jump?",
+   "start": 48.672,
+   "end": 48.858
+  }
+ ]
+}
