@@ -1,0 +1,740 @@
+{
+ "text": " He's falling three miles, with no parachute, and he jumped on purpose. Nicholas Alkamade is 21, March 1944. He's the tail gunner in a British bomber, over Germany, a night fighter attacks. The plane is on fire. His parachute is kept outside his turret. He opens the doors. It's burning. He can stay, or he can jump. He backflips into the night, but it feels like floating. He looks up at the stars. Then he blacks out. Three hours later, he opens his eyes. Pine trees slowed him. Deep snow did the rest. No broken bones. One twisted knee. So he likes a cigarette. The Gestapo laugh. They call him a spy. Where did he hide the parachute? Go and look, he tells them. In the wreck, they find what's left of it. He gets a certificate to prove it. You're in that turret. Stay or jump.",
+ "words": [
+  {
+   "word": "He's",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "falling",
+   "start": 0.24,
+   "end": 0.5
+  },
+  {
+   "word": "three",
+   "start": 0.5,
+   "end": 0.98
+  },
+  {
+   "word": "miles,",
+   "start": 0.98,
+   "end": 1.48
+  },
+  {
+   "word": "with",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "word": "no",
+   "start": 1.92,
+   "end": 2.24
+  },
+  {
+   "word": "parachute,",
+   "start": 2.24,
+   "end": 2.78
+  },
+  {
+   "word": "and",
+   "start": 3.08,
+   "end": 3.22
+  },
+  {
+   "word": "he",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "word": "jumped",
+   "start": 3.36,
+   "end": 3.62
+  },
+  {
+   "word": "on",
+   "start": 3.62,
+   "end": 3.88
+  },
+  {
+   "word": "purpose.",
+   "start": 3.88,
+   "end": 4.36
+  },
+  {
+   "word": "Nicholas",
+   "start": 5.0,
+   "end": 5.14
+  },
+  {
+   "word": "Alkamade",
+   "start": 5.14,
+   "end": 5.78
+  },
+  {
+   "word": "is",
+   "start": 5.78,
+   "end": 6.0
+  },
+  {
+   "word": "21,",
+   "start": 6.0,
+   "end": 6.54
+  },
+  {
+   "word": "March",
+   "start": 7.12,
+   "end": 7.24
+  },
+  {
+   "word": "1944.",
+   "start": 7.24,
+   "end": 8.2
+  },
+  {
+   "word": "He's",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "word": "the",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "word": "tail",
+   "start": 9.04,
+   "end": 9.3
+  },
+  {
+   "word": "gunner",
+   "start": 9.3,
+   "end": 9.62
+  },
+  {
+   "word": "in",
+   "start": 9.62,
+   "end": 9.78
+  },
+  {
+   "word": "a",
+   "start": 9.78,
+   "end": 9.88
+  },
+  {
+   "word": "British",
+   "start": 9.88,
+   "end": 10.16
+  },
+  {
+   "word": "bomber,",
+   "start": 10.16,
+   "end": 10.46
+  },
+  {
+   "word": "over",
+   "start": 10.82,
+   "end": 11.04
+  },
+  {
+   "word": "Germany,",
+   "start": 11.04,
+   "end": 11.48
+  },
+  {
+   "word": "a",
+   "start": 11.76,
+   "end": 11.88
+  },
+  {
+   "word": "night",
+   "start": 11.88,
+   "end": 12.06
+  },
+  {
+   "word": "fighter",
+   "start": 12.06,
+   "end": 12.4
+  },
+  {
+   "word": "attacks.",
+   "start": 12.4,
+   "end": 12.82
+  },
+  {
+   "word": "The",
+   "start": 13.18,
+   "end": 13.3
+  },
+  {
+   "word": "plane",
+   "start": 13.3,
+   "end": 13.56
+  },
+  {
+   "word": "is",
+   "start": 13.56,
+   "end": 13.76
+  },
+  {
+   "word": "on",
+   "start": 13.76,
+   "end": 13.9
+  },
+  {
+   "word": "fire.",
+   "start": 13.9,
+   "end": 14.3
+  },
+  {
+   "word": "His",
+   "start": 14.6,
+   "end": 14.74
+  },
+  {
+   "word": "parachute",
+   "start": 14.74,
+   "end": 15.2
+  },
+  {
+   "word": "is",
+   "start": 15.2,
+   "end": 15.42
+  },
+  {
+   "word": "kept",
+   "start": 15.42,
+   "end": 15.62
+  },
+  {
+   "word": "outside",
+   "start": 15.62,
+   "end": 16.16
+  },
+  {
+   "word": "his",
+   "start": 16.16,
+   "end": 16.4
+  },
+  {
+   "word": "turret.",
+   "start": 16.4,
+   "end": 16.72
+  },
+  {
+   "word": "He",
+   "start": 17.02,
+   "end": 17.12
+  },
+  {
+   "word": "opens",
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "word": "the",
+   "start": 17.44,
+   "end": 17.66
+  },
+  {
+   "word": "doors.",
+   "start": 17.66,
+   "end": 17.98
+  },
+  {
+   "word": "It's",
+   "start": 18.24,
+   "end": 18.48
+  },
+  {
+   "word": "burning.",
+   "start": 18.48,
+   "end": 18.76
+  },
+  {
+   "word": "He",
+   "start": 19.18,
+   "end": 19.28
+  },
+  {
+   "word": "can",
+   "start": 19.28,
+   "end": 19.44
+  },
+  {
+   "word": "stay,",
+   "start": 19.44,
+   "end": 19.8
+  },
+  {
+   "word": "or",
+   "start": 20.06,
+   "end": 20.32
+  },
+  {
+   "word": "he",
+   "start": 20.32,
+   "end": 20.6
+  },
+  {
+   "word": "can",
+   "start": 20.6,
+   "end": 20.76
+  },
+  {
+   "word": "jump.",
+   "start": 20.76,
+   "end": 21.06
+  },
+  {
+   "word": "He",
+   "start": 21.32,
+   "end": 21.44
+  },
+  {
+   "word": "backflips",
+   "start": 21.44,
+   "end": 22.0
+  },
+  {
+   "word": "into",
+   "start": 22.0,
+   "end": 22.26
+  },
+  {
+   "word": "the",
+   "start": 22.26,
+   "end": 22.46
+  },
+  {
+   "word": "night,",
+   "start": 22.46,
+   "end": 22.7
+  },
+  {
+   "word": "but",
+   "start": 22.88,
+   "end": 23.04
+  },
+  {
+   "word": "it",
+   "start": 23.04,
+   "end": 23.14
+  },
+  {
+   "word": "feels",
+   "start": 23.14,
+   "end": 23.44
+  },
+  {
+   "word": "like",
+   "start": 23.44,
+   "end": 23.74
+  },
+  {
+   "word": "floating.",
+   "start": 23.74,
+   "end": 24.08
+  },
+  {
+   "word": "He",
+   "start": 24.52,
+   "end": 24.62
+  },
+  {
+   "word": "looks",
+   "start": 24.62,
+   "end": 24.8
+  },
+  {
+   "word": "up",
+   "start": 24.8,
+   "end": 25.0
+  },
+  {
+   "word": "at",
+   "start": 25.0,
+   "end": 25.14
+  },
+  {
+   "word": "the",
+   "start": 25.14,
+   "end": 25.28
+  },
+  {
+   "word": "stars.",
+   "start": 25.28,
+   "end": 25.62
+  },
+  {
+   "word": "Then",
+   "start": 25.94,
+   "end": 26.22
+  },
+  {
+   "word": "he",
+   "start": 26.22,
+   "end": 26.52
+  },
+  {
+   "word": "blacks",
+   "start": 26.52,
+   "end": 26.72
+  },
+  {
+   "word": "out.",
+   "start": 26.72,
+   "end": 27.12
+  },
+  {
+   "word": "Three",
+   "start": 27.34,
+   "end": 27.6
+  },
+  {
+   "word": "hours",
+   "start": 27.6,
+   "end": 27.82
+  },
+  {
+   "word": "later,",
+   "start": 27.82,
+   "end": 28.24
+  },
+  {
+   "word": "he",
+   "start": 28.24,
+   "end": 28.58
+  },
+  {
+   "word": "opens",
+   "start": 28.58,
+   "end": 28.88
+  },
+  {
+   "word": "his",
+   "start": 28.88,
+   "end": 29.06
+  },
+  {
+   "word": "eyes.",
+   "start": 29.06,
+   "end": 29.4
+  },
+  {
+   "word": "Pine",
+   "start": 29.4,
+   "end": 29.86
+  },
+  {
+   "word": "trees",
+   "start": 29.86,
+   "end": 30.22
+  },
+  {
+   "word": "slowed",
+   "start": 30.22,
+   "end": 30.58
+  },
+  {
+   "word": "him.",
+   "start": 30.58,
+   "end": 30.86
+  },
+  {
+   "word": "Deep",
+   "start": 31.18,
+   "end": 31.24
+  },
+  {
+   "word": "snow",
+   "start": 31.24,
+   "end": 31.6
+  },
+  {
+   "word": "did",
+   "start": 31.6,
+   "end": 31.82
+  },
+  {
+   "word": "the",
+   "start": 31.82,
+   "end": 31.96
+  },
+  {
+   "word": "rest.",
+   "start": 31.96,
+   "end": 32.3
+  },
+  {
+   "word": "No",
+   "start": 32.6,
+   "end": 32.74
+  },
+  {
+   "word": "broken",
+   "start": 32.74,
+   "end": 33.04
+  },
+  {
+   "word": "bones.",
+   "start": 33.04,
+   "end": 33.46
+  },
+  {
+   "word": "One",
+   "start": 33.82,
+   "end": 34.02
+  },
+  {
+   "word": "twisted",
+   "start": 34.02,
+   "end": 34.38
+  },
+  {
+   "word": "knee.",
+   "start": 34.38,
+   "end": 34.76
+  },
+  {
+   "word": "So",
+   "start": 35.12,
+   "end": 35.26
+  },
+  {
+   "word": "he",
+   "start": 35.26,
+   "end": 35.5
+  },
+  {
+   "word": "likes",
+   "start": 35.5,
+   "end": 35.72
+  },
+  {
+   "word": "a",
+   "start": 35.72,
+   "end": 35.9
+  },
+  {
+   "word": "cigarette.",
+   "start": 35.9,
+   "end": 36.22
+  },
+  {
+   "word": "The",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "word": "Gestapo",
+   "start": 36.64,
+   "end": 37.16
+  },
+  {
+   "word": "laugh.",
+   "start": 37.16,
+   "end": 37.54
+  },
+  {
+   "word": "They",
+   "start": 37.92,
+   "end": 38.02
+  },
+  {
+   "word": "call",
+   "start": 38.02,
+   "end": 38.2
+  },
+  {
+   "word": "him",
+   "start": 38.2,
+   "end": 38.38
+  },
+  {
+   "word": "a",
+   "start": 38.38,
+   "end": 38.5
+  },
+  {
+   "word": "spy.",
+   "start": 38.5,
+   "end": 38.82
+  },
+  {
+   "word": "Where",
+   "start": 39.26,
+   "end": 39.38
+  },
+  {
+   "word": "did",
+   "start": 39.38,
+   "end": 39.52
+  },
+  {
+   "word": "he",
+   "start": 39.52,
+   "end": 39.64
+  },
+  {
+   "word": "hide",
+   "start": 39.64,
+   "end": 39.84
+  },
+  {
+   "word": "the",
+   "start": 39.84,
+   "end": 40.0
+  },
+  {
+   "word": "parachute?",
+   "start": 40.0,
+   "end": 40.44
+  },
+  {
+   "word": "Go",
+   "start": 40.78,
+   "end": 40.92
+  },
+  {
+   "word": "and",
+   "start": 40.92,
+   "end": 41.04
+  },
+  {
+   "word": "look,",
+   "start": 41.04,
+   "end": 41.32
+  },
+  {
+   "word": "he",
+   "start": 41.56,
+   "end": 41.66
+  },
+  {
+   "word": "tells",
+   "start": 41.66,
+   "end": 41.86
+  },
+  {
+   "word": "them.",
+   "start": 41.86,
+   "end": 42.14
+  },
+  {
+   "word": "In",
+   "start": 42.38,
+   "end": 42.5
+  },
+  {
+   "word": "the",
+   "start": 42.5,
+   "end": 42.64
+  },
+  {
+   "word": "wreck,",
+   "start": 42.64,
+   "end": 42.86
+  },
+  {
+   "word": "they",
+   "start": 43.08,
+   "end": 43.22
+  },
+  {
+   "word": "find",
+   "start": 43.22,
+   "end": 43.5
+  },
+  {
+   "word": "what's",
+   "start": 43.5,
+   "end": 43.78
+  },
+  {
+   "word": "left",
+   "start": 43.78,
+   "end": 43.92
+  },
+  {
+   "word": "of",
+   "start": 43.92,
+   "end": 44.08
+  },
+  {
+   "word": "it.",
+   "start": 44.08,
+   "end": 44.28
+  },
+  {
+   "word": "He",
+   "start": 44.48,
+   "end": 44.58
+  },
+  {
+   "word": "gets",
+   "start": 44.58,
+   "end": 44.74
+  },
+  {
+   "word": "a",
+   "start": 44.74,
+   "end": 44.92
+  },
+  {
+   "word": "certificate",
+   "start": 44.92,
+   "end": 45.28
+  },
+  {
+   "word": "to",
+   "start": 45.28,
+   "end": 45.6
+  },
+  {
+   "word": "prove",
+   "start": 45.6,
+   "end": 45.84
+  },
+  {
+   "word": "it.",
+   "start": 45.84,
+   "end": 46.1
+  },
+  {
+   "word": "You're",
+   "start": 46.34,
+   "end": 46.6
+  },
+  {
+   "word": "in",
+   "start": 46.6,
+   "end": 46.76
+  },
+  {
+   "word": "that",
+   "start": 46.76,
+   "end": 47.02
+  },
+  {
+   "word": "turret.",
+   "start": 47.02,
+   "end": 47.36
+  },
+  {
+   "word": "Stay",
+   "start": 47.8,
+   "end": 48.04
+  },
+  {
+   "word": "or",
+   "start": 48.04,
+   "end": 48.48
+  },
+  {
+   "word": "jump.",
+   "start": 48.48,
+   "end": 48.74
+  }
+ ]
+}
