@@ -1,0 +1,715 @@
+{
+ "text": " What if the Great Wall of China was made of Lego? The Ming Wall alone runs 8,850 kilometres. It's about six and a half metres tall and five metres wide. Fill all of that with small square bricks and you need around 120 trillion of them. Lego has made over 400 billion bricks since 1958. We'd need every single one, about 300 times over. All that plastic would weigh more than 20 great pyramids. So, would it crush itself? Scientists at the Open University squeezed one small brick in a press until it broke. It held about 430 kilos. You could stack 375,000 bricks, 3.5 kilometres high, before the bottom one cracks. Our wall is under 700 bricks tall. It could stand 500 times taller. The real danger is walking on it barefoot. Subscribe for more weird what-ifs.",
+ "words": [
+  {
+   "word": "What",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "if",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": "the",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "word": "Great",
+   "start": 0.56,
+   "end": 0.82
+  },
+  {
+   "word": "Wall",
+   "start": 0.82,
+   "end": 1.02
+  },
+  {
+   "word": "of",
+   "start": 1.02,
+   "end": 1.18
+  },
+  {
+   "word": "China",
+   "start": 1.18,
+   "end": 1.58
+  },
+  {
+   "word": "was",
+   "start": 1.58,
+   "end": 1.98
+  },
+  {
+   "word": "made",
+   "start": 1.98,
+   "end": 2.18
+  },
+  {
+   "word": "of",
+   "start": 2.18,
+   "end": 2.38
+  },
+  {
+   "word": "Lego?",
+   "start": 2.38,
+   "end": 2.66
+  },
+  {
+   "word": "The",
+   "start": 3.46,
+   "end": 3.62
+  },
+  {
+   "word": "Ming",
+   "start": 3.62,
+   "end": 3.84
+  },
+  {
+   "word": "Wall",
+   "start": 3.84,
+   "end": 4.16
+  },
+  {
+   "word": "alone",
+   "start": 4.16,
+   "end": 4.52
+  },
+  {
+   "word": "runs",
+   "start": 4.52,
+   "end": 5.02
+  },
+  {
+   "word": "8",
+   "start": 5.02,
+   "end": 5.34
+  },
+  {
+   "word": ",850",
+   "start": 5.34,
+   "end": 6.76
+  },
+  {
+   "word": "kilometres.",
+   "start": 6.76,
+   "end": 7.34
+  },
+  {
+   "word": "It's",
+   "start": 8.14,
+   "end": 8.3
+  },
+  {
+   "word": "about",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "word": "six",
+   "start": 8.5,
+   "end": 8.82
+  },
+  {
+   "word": "and",
+   "start": 8.82,
+   "end": 8.96
+  },
+  {
+   "word": "a",
+   "start": 8.96,
+   "end": 9.08
+  },
+  {
+   "word": "half",
+   "start": 9.08,
+   "end": 9.26
+  },
+  {
+   "word": "metres",
+   "start": 9.26,
+   "end": 9.58
+  },
+  {
+   "word": "tall",
+   "start": 9.58,
+   "end": 10.0
+  },
+  {
+   "word": "and",
+   "start": 10.0,
+   "end": 10.42
+  },
+  {
+   "word": "five",
+   "start": 10.42,
+   "end": 10.76
+  },
+  {
+   "word": "metres",
+   "start": 10.76,
+   "end": 11.08
+  },
+  {
+   "word": "wide.",
+   "start": 11.08,
+   "end": 11.6
+  },
+  {
+   "word": "Fill",
+   "start": 12.26,
+   "end": 12.46
+  },
+  {
+   "word": "all",
+   "start": 12.46,
+   "end": 12.74
+  },
+  {
+   "word": "of",
+   "start": 12.74,
+   "end": 12.88
+  },
+  {
+   "word": "that",
+   "start": 12.88,
+   "end": 13.14
+  },
+  {
+   "word": "with",
+   "start": 13.14,
+   "end": 13.38
+  },
+  {
+   "word": "small",
+   "start": 13.38,
+   "end": 13.76
+  },
+  {
+   "word": "square",
+   "start": 13.76,
+   "end": 14.14
+  },
+  {
+   "word": "bricks",
+   "start": 14.14,
+   "end": 14.52
+  },
+  {
+   "word": "and",
+   "start": 14.52,
+   "end": 15.02
+  },
+  {
+   "word": "you",
+   "start": 15.02,
+   "end": 15.18
+  },
+  {
+   "word": "need",
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "word": "around",
+   "start": 15.38,
+   "end": 15.68
+  },
+  {
+   "word": "120",
+   "start": 15.68,
+   "end": 16.56
+  },
+  {
+   "word": "trillion",
+   "start": 16.56,
+   "end": 17.14
+  },
+  {
+   "word": "of",
+   "start": 17.14,
+   "end": 17.42
+  },
+  {
+   "word": "them.",
+   "start": 17.42,
+   "end": 17.68
+  },
+  {
+   "word": "Lego",
+   "start": 18.38,
+   "end": 18.64
+  },
+  {
+   "word": "has",
+   "start": 18.64,
+   "end": 18.88
+  },
+  {
+   "word": "made",
+   "start": 18.88,
+   "end": 19.1
+  },
+  {
+   "word": "over",
+   "start": 19.1,
+   "end": 19.44
+  },
+  {
+   "word": "400",
+   "start": 19.44,
+   "end": 19.9
+  },
+  {
+   "word": "billion",
+   "start": 19.9,
+   "end": 20.4
+  },
+  {
+   "word": "bricks",
+   "start": 20.4,
+   "end": 20.9
+  },
+  {
+   "word": "since",
+   "start": 20.9,
+   "end": 21.32
+  },
+  {
+   "word": "1958.",
+   "start": 21.32,
+   "end": 22.16
+  },
+  {
+   "word": "We'd",
+   "start": 22.92,
+   "end": 23.2
+  },
+  {
+   "word": "need",
+   "start": 23.2,
+   "end": 23.4
+  },
+  {
+   "word": "every",
+   "start": 23.4,
+   "end": 23.84
+  },
+  {
+   "word": "single",
+   "start": 23.84,
+   "end": 24.16
+  },
+  {
+   "word": "one,",
+   "start": 24.16,
+   "end": 24.66
+  },
+  {
+   "word": "about",
+   "start": 24.96,
+   "end": 25.2
+  },
+  {
+   "word": "300",
+   "start": 25.2,
+   "end": 25.64
+  },
+  {
+   "word": "times",
+   "start": 25.64,
+   "end": 26.22
+  },
+  {
+   "word": "over.",
+   "start": 26.22,
+   "end": 26.66
+  },
+  {
+   "word": "All",
+   "start": 26.66,
+   "end": 27.42
+  },
+  {
+   "word": "that",
+   "start": 27.42,
+   "end": 27.64
+  },
+  {
+   "word": "plastic",
+   "start": 27.64,
+   "end": 28.14
+  },
+  {
+   "word": "would",
+   "start": 28.14,
+   "end": 28.36
+  },
+  {
+   "word": "weigh",
+   "start": 28.36,
+   "end": 28.6
+  },
+  {
+   "word": "more",
+   "start": 28.6,
+   "end": 28.82
+  },
+  {
+   "word": "than",
+   "start": 28.82,
+   "end": 29.02
+  },
+  {
+   "word": "20",
+   "start": 29.02,
+   "end": 29.48
+  },
+  {
+   "word": "great",
+   "start": 29.48,
+   "end": 29.76
+  },
+  {
+   "word": "pyramids.",
+   "start": 29.76,
+   "end": 30.26
+  },
+  {
+   "word": "So,",
+   "start": 31.04,
+   "end": 31.1
+  },
+  {
+   "word": "would",
+   "start": 31.34,
+   "end": 31.5
+  },
+  {
+   "word": "it",
+   "start": 31.5,
+   "end": 31.64
+  },
+  {
+   "word": "crush",
+   "start": 31.64,
+   "end": 31.9
+  },
+  {
+   "word": "itself?",
+   "start": 31.9,
+   "end": 32.34
+  },
+  {
+   "word": "Scientists",
+   "start": 33.64,
+   "end": 33.64
+  },
+  {
+   "word": "at",
+   "start": 33.64,
+   "end": 33.92
+  },
+  {
+   "word": "the",
+   "start": 33.92,
+   "end": 34.06
+  },
+  {
+   "word": "Open",
+   "start": 34.06,
+   "end": 34.34
+  },
+  {
+   "word": "University",
+   "start": 34.34,
+   "end": 34.96
+  },
+  {
+   "word": "squeezed",
+   "start": 34.96,
+   "end": 35.6
+  },
+  {
+   "word": "one",
+   "start": 35.6,
+   "end": 36.0
+  },
+  {
+   "word": "small",
+   "start": 36.0,
+   "end": 36.4
+  },
+  {
+   "word": "brick",
+   "start": 36.4,
+   "end": 36.68
+  },
+  {
+   "word": "in",
+   "start": 36.68,
+   "end": 36.92
+  },
+  {
+   "word": "a",
+   "start": 36.92,
+   "end": 37.06
+  },
+  {
+   "word": "press",
+   "start": 37.06,
+   "end": 37.36
+  },
+  {
+   "word": "until",
+   "start": 37.36,
+   "end": 37.76
+  },
+  {
+   "word": "it",
+   "start": 37.76,
+   "end": 37.92
+  },
+  {
+   "word": "broke.",
+   "start": 37.92,
+   "end": 38.22
+  },
+  {
+   "word": "It",
+   "start": 38.78,
+   "end": 38.94
+  },
+  {
+   "word": "held",
+   "start": 38.94,
+   "end": 39.2
+  },
+  {
+   "word": "about",
+   "start": 39.2,
+   "end": 39.48
+  },
+  {
+   "word": "430",
+   "start": 39.48,
+   "end": 40.46
+  },
+  {
+   "word": "kilos.",
+   "start": 40.46,
+   "end": 41.22
+  },
+  {
+   "word": "You",
+   "start": 41.78,
+   "end": 41.92
+  },
+  {
+   "word": "could",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "word": "stack",
+   "start": 42.08,
+   "end": 42.44
+  },
+  {
+   "word": "375",
+   "start": 42.44,
+   "end": 43.42
+  },
+  {
+   "word": ",000",
+   "start": 43.42,
+   "end": 44.44
+  },
+  {
+   "word": "bricks,",
+   "start": 44.44,
+   "end": 44.86
+  },
+  {
+   "word": "3",
+   "start": 45.28,
+   "end": 45.44
+  },
+  {
+   "word": ".5",
+   "start": 45.44,
+   "end": 45.88
+  },
+  {
+   "word": "kilometres",
+   "start": 45.88,
+   "end": 46.24
+  },
+  {
+   "word": "high,",
+   "start": 46.24,
+   "end": 46.82
+  },
+  {
+   "word": "before",
+   "start": 47.06,
+   "end": 47.34
+  },
+  {
+   "word": "the",
+   "start": 47.34,
+   "end": 47.52
+  },
+  {
+   "word": "bottom",
+   "start": 47.52,
+   "end": 47.78
+  },
+  {
+   "word": "one",
+   "start": 47.78,
+   "end": 48.02
+  },
+  {
+   "word": "cracks.",
+   "start": 48.02,
+   "end": 48.36
+  },
+  {
+   "word": "Our",
+   "start": 49.12,
+   "end": 49.38
+  },
+  {
+   "word": "wall",
+   "start": 49.38,
+   "end": 49.66
+  },
+  {
+   "word": "is",
+   "start": 49.66,
+   "end": 49.9
+  },
+  {
+   "word": "under",
+   "start": 49.9,
+   "end": 50.16
+  },
+  {
+   "word": "700",
+   "start": 50.16,
+   "end": 50.64
+  },
+  {
+   "word": "bricks",
+   "start": 50.64,
+   "end": 51.16
+  },
+  {
+   "word": "tall.",
+   "start": 51.16,
+   "end": 51.56
+  },
+  {
+   "word": "It",
+   "start": 52.02,
+   "end": 52.18
+  },
+  {
+   "word": "could",
+   "start": 52.18,
+   "end": 52.32
+  },
+  {
+   "word": "stand",
+   "start": 52.32,
+   "end": 52.68
+  },
+  {
+   "word": "500",
+   "start": 52.68,
+   "end": 53.32
+  },
+  {
+   "word": "times",
+   "start": 53.32,
+   "end": 53.86
+  },
+  {
+   "word": "taller.",
+   "start": 53.86,
+   "end": 54.28
+  },
+  {
+   "word": "The",
+   "start": 54.28,
+   "end": 55.04
+  },
+  {
+   "word": "real",
+   "start": 55.04,
+   "end": 55.26
+  },
+  {
+   "word": "danger",
+   "start": 55.26,
+   "end": 55.66
+  },
+  {
+   "word": "is",
+   "start": 55.66,
+   "end": 56.04
+  },
+  {
+   "word": "walking",
+   "start": 56.04,
+   "end": 56.34
+  },
+  {
+   "word": "on",
+   "start": 56.34,
+   "end": 56.56
+  },
+  {
+   "word": "it",
+   "start": 56.56,
+   "end": 56.7
+  },
+  {
+   "word": "barefoot.",
+   "start": 56.7,
+   "end": 57.46
+  },
+  {
+   "word": "Subscribe",
+   "start": 57.98,
+   "end": 58.4
+  },
+  {
+   "word": "for",
+   "start": 58.4,
+   "end": 58.76
+  },
+  {
+   "word": "more",
+   "start": 58.76,
+   "end": 59.0
+  },
+  {
+   "word": "weird",
+   "start": 59.0,
+   "end": 59.4
+  },
+  {
+   "word": "what",
+   "start": 59.4,
+   "end": 59.76
+  },
+  {
+   "word": "-ifs.",
+   "start": 59.76,
+   "end": 60.28
+  }
+ ]
+}
