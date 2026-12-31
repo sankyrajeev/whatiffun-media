@@ -1,0 +1,4 @@
+story/lego-wall/art/raw/lego-wall.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/320dbde8-0fde-47a2-9307-4c0964ef46b5.png
+story/lego-wall/art/raw/press.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/6f637b94-9bc7-4e56-994a-95dfbec7391a.png
+story/lego-wall/art/raw/barefoot.png https://ai-thumbnails.s3.amazonaws.com/editor/c9af8166-f405-4cbd-9fd7-f3ac003b4585/57249855-acfc-4735-a73f-6b7c2c4c7da5.png
+story/lego-wall/narration.mp3 https://assets.vidiq.com/voiceovers/c9af8166-f405-4cbd-9fd7-f3ac003b4585/ec1990e6-dc52-46d7-be05-b9382c76dc52.mp3
