@@ -1,1 +1,1 @@
-cartoon/04-no-parachute/voice.mp3
+story/no-parachute/voice.mp3
