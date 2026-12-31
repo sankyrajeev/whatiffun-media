@@ -52,7 +52,7 @@
    "end": 2.38
   },
   {
-   "word": "Lego?",
+   "word": " LEGO?",
    "start": 2.38,
    "end": 2.66
   },
@@ -237,7 +237,7 @@
    "end": 17.68
   },
   {
-   "word": "Lego",
+   "word": " LEGO",
    "start": 18.38,
    "end": 18.64
   },
@@ -367,12 +367,12 @@
    "end": 29.48
   },
   {
-   "word": "great",
+   "word": " Great",
    "start": 29.48,
    "end": 29.76
   },
   {
-   "word": "pyramids.",
+   "word": " Pyramids.",
    "start": 29.76,
    "end": 30.26
   },
@@ -702,13 +702,8 @@
    "end": 59.4
   },
   {
-   "word": "what",
+   "word": " what-ifs.",
    "start": 59.4,
-   "end": 59.76
-  },
-  {
-   "word": "-ifs.",
-   "start": 59.76,
    "end": 60.28
   }
  ]

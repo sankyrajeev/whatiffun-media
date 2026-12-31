@@ -1,0 +1,252 @@
+{
+ "title": "What if the Great Wall of China was made of LEGO?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "THE GREAT WALL",
+  "l2": "MADE OF LEGO?",
+  "img": "lego-wall.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "The Great Wall",
+   "l2": "was made of LEGO?",
+   "l2_at": 7,
+   "art": [
+    {
+     "img": "lego-wall.png",
+     "h": 0.9,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.2
+    }
+   ]
+  },
+  {
+   "at": 11,
+   "kicker": "THE MING WALL",
+   "l1": "Its length alone:",
+   "num": "8,850 km",
+   "num_at": 16,
+   "art": [
+    {
+     "img": "lego-wall.png",
+     "h": 0.75,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 19,
+   "kicker": "HOW BIG",
+   "l1": "6.5 m tall,",
+   "l2": "5 m wide",
+   "l2_at": 28,
+   "art": [
+    {
+     "img": "wall-block.png",
+     "h": 0.6,
+     "move": "pulse",
+     "amp": 0.012,
+     "per": 2.8,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 31,
+   "kicker": "BRICKS NEEDED",
+   "l1": "Small square bricks:",
+   "num": "120 trillion",
+   "num_at": 43,
+   "art": [
+    {
+     "img": "brick.png",
+     "in_at": 36,
+     "grid": {
+      "n": 32,
+      "cols": 8,
+      "h": 0.16
+     }
+    }
+   ]
+  },
+  {
+   "at": 47,
+   "kicker": "EVER MADE",
+   "l1": "All LEGO since 1958:",
+   "num": "400 billion",
+   "num_at": 51,
+   "art": [
+    {
+     "img": "brick.png",
+     "h": 0.4,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 56,
+   "kicker": "NOT ENOUGH",
+   "l1": "We'd need them all",
+   "l2": "over and over",
+   "l2_at": 60,
+   "num": "×300",
+   "num_at": 62,
+   "art": [
+    {
+     "img": "tower.png",
+     "h": 0.9,
+     "x": -0.45,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 3
+    },
+    {
+     "img": "tower.png",
+     "h": 0.9,
+     "x": -0.15,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 3.3
+    },
+    {
+     "img": "tower.png",
+     "h": 0.9,
+     "x": 0.15,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 2.9
+    },
+    {
+     "img": "tower.png",
+     "h": 0.9,
+     "x": 0.45,
+     "move": "sway",
+     "amp": 0.006,
+     "per": 3.1
+    }
+   ]
+  },
+  {
+   "at": 65,
+   "kicker": "THE WEIGHT",
+   "l1": "Heavier than",
+   "num": "20 Pyramids",
+   "num_at": 72,
+   "art": [
+    {
+     "img": "pyramid.png",
+     "in_at": 70,
+     "grid": {
+      "n": 20,
+      "cols": 5,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "at": 75,
+   "kicker": "WOULD IT CRUSH?",
+   "l1": "So would it",
+   "l2": "crush itself?",
+   "l2_at": 78,
+   "art": [
+    {
+     "img": "wall-block.png",
+     "h": 0.45,
+     "move": "pulse",
+     "amp": 0.02,
+     "per": 1.2
+    }
+   ]
+  },
+  {
+   "at": 80,
+   "kicker": "CRUSH TEST",
+   "l1": "One brick held",
+   "num": "430 kg",
+   "num_at": 98,
+   "art": [
+    {
+     "img": "press.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.006,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "kicker": "THE LIMIT",
+   "l1": "375,000 bricks high:",
+   "num": "3.5 km",
+   "num_at": 106,
+   "art": [
+    {
+     "img": "tower.png",
+     "h": 0.98,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.4,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 115,
+   "kicker": "OUR WALL",
+   "l1": "Under 700 bricks.",
+   "l2": "It could stand",
+   "l2_at": 122,
+   "num": "500× taller",
+   "num_at": 125,
+   "art": [
+    {
+     "img": "tower.png",
+     "h": 0.98,
+     "x": 0.3,
+     "move": "sway",
+     "amp": 0.008,
+     "per": 3.2
+    },
+    {
+     "img": "wall-block.png",
+     "h": 0.12,
+     "x": -0.25,
+     "y": 0.0,
+     "move": "none"
+    }
+   ]
+  },
+  {
+   "at": 128,
+   "kicker": "THE REAL DANGER",
+   "l1": "Walking on it",
+   "l2": "barefoot",
+   "l2_at": 135,
+   "art": [
+    {
+     "img": "barefoot.png",
+     "h": 0.95,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.8
+    }
+   ]
+  }
+ ]
+}
