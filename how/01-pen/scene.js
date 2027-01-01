@@ -48,7 +48,7 @@ const sockIn=[]; for(let i=0;i<=10;i++){const a=lerp(-.42,.9,i/10);sockIn.push([
 const coneP=[[.62,-.2],[1.45,6.2],[1.45,7.2],[2.0,7.2],[2.0,9.0],[1.15,9.0],[1.15,Ytip+1.5],[.75,Ytip+1.5],[.75,2.4],[.24,1.35],[.24,.62],...sockIn.slice().reverse().map(a=>[Math.max(a[0],.24),a[1]])];
 function inkBody(top,half){ // ink from just above the ball up to `top`
   const arc=(q,a,b,n=8)=>Array.from({length:n+1},(_,i)=>{const z=lerp(a,b,i/n);return [Math.cos(z)*q,Math.sin(z)*q];});
-  return rev([...arc(R0+.006,PI/2,.1),...arc(R0+.033,.1,1.1),[.238,.62],[.238,1.35],[.74,2.42],[.73,Ytip+1.5],[TUBE[0]-.01,Ytip+1.5],[TUBE[0]-.01,top-.5],[.7,top-.18],[0,top]],M.ink,{half,cut:M.inkcut});
+  return rev([...arc(R0+.006,PI/2,.1),...arc(R0+.033,.1,1.1),[.238,.62],[.238,1.35],[.74,2.42],[.73,Ytip+1.5],[TUBE[0]-.01,Ytip+1.5],...Array.from({length:13},(_,i)=>[Math.cos(i/12*PI/2)*(TUBE[0]-.01),top-.45+.45*Math.sin(i/12*PI/2)])],M.ink,{half,cut:M.inkcut});
 }
 function ballMesh(){ // ball with ink film on most of it and bright metal patches so the roll is visible
   const c=document.createElement('canvas');c.width=1024;c.height=512;const g=c.getContext('2d');g.fillStyle='#dfe6ee';g.fillRect(0,0,1024,512);
@@ -107,7 +107,7 @@ function setInk(top){if(Math.abs(top-inkBtop)<.02)return;if(inkB){penB.remove(in
 const dotsB=arrowDots(46,.34); gB.add(...dotsB);
 // paper: displaced mesh + instanced fibres
 const paper=await FX.makePaper(), fib=FX.makeFibres(); const gP=add('paper',paper,fib);
-function setPaper(x,ink){paper.userData.U.scroll.value=x;paper.userData.U.inkOn.value=ink?1:0;fib.userData.set(x,0,ink);}
+function setPaper(x,ink,trail=99,pr=1){const U=paper.userData.U;U.scroll.value=x;U.inkOn.value=ink&&trail>.01?1:0;U.trail.value=trail;U.pr.value=pr;fib.userData.set(x,0,ink,trail,pr);}
 // shatter
 const mFace=new THREE.MeshPhysicalMaterial({color:0xbfd8f2,roughness:.05,clearcoat:1,transparent:true,opacity:.17,depthWrite:false,side:THREE.DoubleSide}), mEdge=new THREE.MeshPhysicalMaterial({color:0xe4f1ff,roughness:.08,transparent:true,opacity:.5,side:THREE.DoubleSide});
 const shat=FX.makeShatter(BAR[0],BAR[1],16,Ytop,HOLE,mFace,mEdge); penA.add(shat); shat.visible=false;
@@ -140,31 +140,60 @@ function rollOn(x,pen){ // pen has travelled x mm to the right; ball rolls, line
   pen.userData.ball.rotation.z=-x/R0;}
 // air path in the cut pen: in through the hole (right side wall), up outside the tube, over its top, down onto the ink
 function airDots(t,inkTop,rate=9){const U=stream.userData.U;stream.visible=true;stream.userData.path([[15,HOLE+1.5,1.5,3.2],[4.7,HOLE,.1,.75],[2.5,HOLE+1.2,.3,.55],[2.35,88,.3,.5],[2.3,Ytop-4.6,.3,.45],[1.0,Ytop-3.5,.3,.35],[0,Ytop-6,.3,.8],[0,inkTop+.6,.3,.95]]);U.time.value=t;U.rate.value=rate/118;U.size.value=.3;U.col.value.set(.16,.30,.36);}
-// ---------- shots: f(k 0..1 through the shot, t seconds in the shot)
-const SH={
- hole(k,t){SHY=170;show('whole');s.background=BG.warm;gA.rotation.z=0;penA.rotation.z=PI/2;penA.position.set(HOLE,0,0); // pen lies across the frame, hole in the centre
-   const e=ss(.1,.95,k),z=Math.exp(lerp(Math.log(232),Math.log(17),e));light(V(0,0,0),lerp(75,16,e));look(-z*.12,z*.2,z*.97,lerp(2,0,e),0,2,28,lerp(1.02,.42,e)+.03*Math.sin(t*3)*(1-e));},
- stuck(k,t){SHY=200;show('whole');s.background=BG.warm;penA.rotation.z=PI/2;penA.position.set(HOLE,0,0);plug.visible=true;const e=ss(.08,.36,k),b=Math.exp(-Math.max(0,k-.36)*16)*Math.sin(Math.max(0,k-.36)*60)*.25;
-   plug.position.set(0,0,lerp(15,4.9,e)+b);light(V(0,0,0),20);look(lerp(-6,-7.5,k),lerp(6,5,k),21,0,0,3,28,.42);},
- writes(k,t){SHY=170;show('whole');s.background=BG.warm;penA.rotation.z=PI/2;penA.position.set(HOLE,0,0);penA.userData.bar.visible=t<.34;shat.visible=t>=.18;const tau=Math.max(0,t-.34);shat.userData.set(tau<.16?tau:.16+(tau-.16)*.62);
-   const sh=t>.34?Math.exp(-(t-.34)*7)*.9:0;const z=lerp(70,118,ss(.1,.6,k))-ss(.62,1,k)*52,e=ss(.5,1,k);light(V(0,0,0),45);look(-z*.14+Math.sin(t*90)*sh*.5,z*.2+Math.cos(t*77)*sh*.5,z*.97,lerp(0,58,e),lerp(0,0,e),0,30,lerp(.95,.42,ss(0,1,k)));},
- tip(k,t){SHY=520;show('cut','paper');s.background=BG.teal;setInk(60);setPaper(0,false);const e=ss(0,1,k);light(V(0,2,0),8);look(lerp(2.8,1.2,e),lerp(2.6,1.5,e),lerp(15,8.2,e),0,lerp(1.9,.95,e),0,28);},
- rolls(k,t){SHY=430;show('cut','paper');s.background=BG.teal;setInk(60);const x=t*.95;penB.userData.ball.rotation.z=-x/R0;setPaper(x,true);
-   light(V(0,1,0),6);look(lerp(-1.2,1.4,k),lerp(1.1,.7,k),lerp(8.4,6.6,k),0,lerp(.85,.5,k),0,28);},
- prints(k,t){SHY=430;show('cut','paper');s.background=BG.teal;setInk(60);const x=3+t*.95;penB.userData.ball.rotation.z=-x/R0;setPaper(x,true);
-   const e=ss(.42,.6,k);light(V(0,1,0),6);look(lerp(.5,-1.9,e),lerp(1.9,.15,e),lerp(4.4,4.6,e),lerp(0,-.25,e),lerp(.72,-.1,e),0,28);},
- roller(k,t){SHY=200;show('roller');s.background=BG.warm;const y=lerp(-28,42,ss(0,1,.1+k*.85));roll.position.y=y;roll.userData.sp.rotation.x=-y/9;painted.scale.y=y+150;painted.position.y=(y-150)/2;light(V(0,0,0),130);look(lerp(-34,-20,k),lerp(-34,-20,k),235,0,-14,0,32);},
- thick(k,t){SHY=190;show('dip');s.background=BG.warm;dip.rotation.y=t*.9;dip.position.y=Math.sin(t*1.1)*.6;setDrip(t+1);pool.scale.set(17,3.4+t*.25,17);pool.position.y=-50.4;light(V(0,-15,0),75);look(lerp(20,-8,k),lerp(4,-4,k),lerp(150,128,k),0,-17,0,30);},
- used(k,t){SHY=170;show('cut');s.background=BG.teal;const e=ss(.05,.95,k);setInk(lerp(106,62,e));penB.userData.ball.rotation.z=-t*3;penB.rotation.y=0;light(V(0,80,0),60);look(lerp(14,6,k),lerp(108,100,k),lerp(118,104,k),0,lerp(97,93,k),0,30);},
- air(k,t){SHY=330;show('cut');s.background=BG.teal;setInk(58);airDots(t+2,58,11);light(V(4,68,0),22);const e=ss(.55,1,k);look(lerp(14,8,e),lerp(70,74,e),lerp(44,60,e),lerp(3.6,2,e),lerp(67,72,e),0,30);},
- down(k,t){SHY=170;show('cut');s.background=BG.teal;setInk(lerp(58,49,ss(0,1,k)));airDots(t+5,58,13);light(V(0,60,0),26);look(lerp(10,3,k),lerp(64,57,k),lerp(52,44,k),0,lerp(60,55,k),0,30);},
- cap(k,t){SHY=360;show('cap');s.background=BG.warm;const e=ss(0,.9,k);light(V(0,10,0),40);capA.rotation.set(0,lerp(-.3,1.5,e),0);look(lerp(34,5,e),lerp(6,-27,e),lerp(66,13,e),0,lerp(11,-4.6,e),0,30);},
- life(k,t){SHY=330;show('throat');s.background=BG.pink;capC.position.y=lerp(27,5,ss(0,.5,k))+ (k>.55?Math.sin((k-.55)*50)*Math.exp(-(k-.55)*14)*1.2:0);capC.rotation.z=0;light(V(0,5,0),44);dotsF.forEach(d=>d.visible=false);look(lerp(10,4,k),lerp(16,8,k),lerp(92,76,k),0,6,0,30);},
- breathe(k,t){SHY=330;show('throat');s.background=BG.pink;capC.position.y=5;light(V(0,-5,0),40);const U=stream.userData.U;stream.visible=true;stream.userData.path([[0,60,1.2,5.5],[0,44,1.2,5],[0,22,1,2.4],[0,2.6,.5,.62],[0,-1.5,.5,.55],[0,-10,1,2.6],[0,-24,1.4,5.2],[0,-60,1.4,5.6]]);U.time.value=t+3;U.rate.value=.17;U.size.value=.6;U.col.value.set(.26,.32,.36);
-   const e=ss(0,1,k);look(lerp(4,-3,e),lerp(8,4,e),lerp(76,58,e),0,lerp(6,2,e),0,30);},
-};
-// end card: the pen puts itself back together
-SH.follow=(k,t)=>{SHY=170;show('whole');s.background=BG.warm;penA.rotation.z=PI/2;penA.position.set(HOLE,0,0);const q=1-ss(0,1.15,t),tau=q*1.0;penA.userData.bar.visible=tau<=.001;shat.visible=tau>.001;shat.userData.set(tau);light(V(0,0,0),55);const z=lerp(150,232,ss(0,1,k));look(-z*.12,z*.2,z*.97,2,0,2,28,1.02);};
+// ---------- FILM: smooth camera paths instead of cuts (owner, 2027-01-01: "I'd like zooming into the part more seamless")
+// Each section has ONE camera path. Sections meet on a matching picture (blue ink fills the frame) and zoom through each other.
+const A=n=>D.shots.find(q=>q.n==n).a, T_={roll:A('rolls'),pr:A('prints'),B:A('roller'),C:A('thick'),E:A('used'),air:A('air'),F:A('cap'),G:A('life'),br:A('breathe'),H:A('follow')};
+const HK=[0,64,0, 12,8,250,-.6,170]; // first and last frame are the same picture, so the loop is clean
+// key: [time, tx,ty,tz, azimuth,elevation (deg), distance, roll, lift]
+const PATH={
+ A:[[0,...HK],[.25,...HK],[1.65,0,66,3.6,14,6,17.5,-.36,170],[2.6,0,66,3.6,24,10,23,-.33,200],[3.6,0,66,3.6,29,9,25,-.33,200],[4.2,0,65,2,24,8,42,-.4,180],[4.72,0,48,0,16,6,122,-.48,170],[6.1,0,1.7,0,11,8,16,0,420],[7.3,0,1.25,0,10,7,12,0,500],[T_.roll-.2,0,.95,0,8,5,8.5,0,520],[T_.roll+.9,0,.85,0,-7,5,8.5,0,430],[T_.pr-.2,0,.55,0,10,4,7,0,430],[T_.pr+.6,0,.68,0,6,17,4.9,0,430],[T_.pr+1.55,0,.6,0,3,15,4.7,0,430],[T_.pr+2.3,-.3,-.1,0,-22,6,4.7,0,430],[T_.B-.5,-.7,-.35,0,-18,20,3.5,0,380],[T_.B+.05,-1.35,-.5,0,0,55,.95,0,200],[T_.B+.3,-1.35,-.5,0,0,55,.85,0,200]],
+ B:[[T_.B-.3,-13,-56,-10,-6,-4,46,0,200],[T_.B-.1,-13,-56,-10,-6,-4,50,0,200],[T_.B+.62,0,-12,0,-8,-7,262,0,200],[T_.B+1.05,0,-10,0,-6,-6,240,0,200],[T_.C+.1,-12,6,-10,-3,-3,70,0,190],[T_.C+.3,-12,6,-10,-3,-3,60,0,190]],
+ C:[[T_.C-.3,0,4,0,8,2,32,0,190],[T_.C-.05,0,4,0,8,2,36,0,190],[T_.C+.8,0,-17,0,8,5,160,0,190],[T_.E-.95,0,-17,0,1,1,148,0,190],[T_.E+.1,0,-30,0,0,0,32,0,170],[T_.E+.3,0,-30,0,0,0,29,0,170]],
+ E:[[T_.E-.3,0,95,0,3,1,26,0,170],[T_.E,0,95,0,3,1,29,0,170],[T_.E+1,0,97,0,6,4,114,0,170],[T_.air-.45,0,92,0,5,4,102,0,190],[T_.air+.45,3.6,67,0,16,4,47,0,330],[T_.air+1.5,3.6,67,0,14,4,45,0,330],[T_.air+2.6,1.6,72,0,8,3,66,0,300],[T_.F-.75,0,58,0,4,3,48,0,200],[T_.F+.05,0,46,0,0,0,10,0,170],[T_.F+.3,0,46,0,0,0,9,0,170]],
+ F:[[T_.F-.3,0,12,4,0,0,13,0,200],[T_.F-.05,0,12,4,4,0,15,0,200],[T_.F+.42,0,6,0,24,4,68,0,330],[T_.G-.12,0,-5.5,0,8,-60,15,0,330],[T_.G+.1,0,-6,0,2,-74,5,0,250],[T_.G+.3,0,-6,0,0,-76,4,0,250]],
+ G:[[T_.G-.3,0,6,0,7,7,44,0,300],[T_.G,0,6,0,7,7,50,0,330],[T_.G+.8,0,7,0,7,7,98,0,330],[T_.br,0,6,0,3,5,80,0,330],[T_.H-.1,0,2.5,0,-3,2,58,0,330],[T_.H+.3,0,0,0,-4,2,44,0,330]],
+ H:[[T_.H-.3,0,64,0,26,12,105,-.5,170],[T_.H,0,64,0,24,12,120,-.5,170],[T_.H+1.3,0,64,0,15,9,232,-.58,170],[T_.H+2.3,...HK],[D.dur+1,...HK]]};
+const ORDER=['A','B','C','E','F','G','H'], START={A:-9,B:T_.B,C:T_.C,E:T_.E,F:T_.F,G:T_.G,H:T_.H}, HALF=.2, FS=120;
+const baked={};for(const n in PATH){const K=PATH[n],t0=K[0][0]-.6,t1=K.at(-1)[0]+.6,N=Math.round((t1-t0)*FS),raw=[];
+  for(let i=0;i<=N;i++){const t=cl(t0+i/FS,K[0][0],K.at(-1)[0]);let j=1;while(j<K.length-1&&K[j][0]<t)j++;const a=K[j-1],b=K[j],u=cl((t-a[0])/(b[0]-a[0])),la=Math.log(a[6]),lb=Math.log(b[6]),d=Math.exp(lerp(la,lb,u));
+    const w=Math.abs(la-lb)>.4?1-(d-b[6])/(a[6]-b[6]):u; raw.push([lerp(a[1],b[1],w),lerp(a[2],b[2],w),lerp(a[3],b[3],w),lerp(a[4],b[4],u),lerp(a[5],b[5],u),lerp(la,lb,u),lerp(a[7],b[7],u),lerp(a[8],b[8],u)]);}
+  const S=Math.round(.13*FS),ker=[];for(let k=-3*S;k<=3*S;k++)ker.push(Math.exp(-k*k/2/S/S));const ks=ker.reduce((a,b)=>a+b);
+  // target offsets are smoothed relative to the distance, so nothing jumps while the camera is close
+  baked[n]={t0,N,v:raw.map((_,i)=>{const o=new Array(8).fill(0);ker.forEach((w,q)=>{const r=raw[Math.min(N,Math.max(0,i+q-3*S))];for(let c=0;c<8;c++)o[c]+=r[c]*w/ks;});return o;})};}
+const at=(n,t)=>{const b=baked[n],x=cl((t-b.t0)*FS,0,b.N-1),i=Math.floor(x),f=x-i;return b.v[i].map((v,c)=>lerp(v,b.v[Math.min(b.N,i+1)][c],f));};
+let camD=10;
+function camera(n,t,zoom=1){const p=at(n,t),az=p[3]*PI/180,el=p[4]*PI/180,d=Math.exp(p[5]);camD=d;SHY=p[7];cam.zoom=zoom;look(p[0]+d*Math.sin(az)*Math.cos(el),p[1]+d*Math.sin(el),p[2]+d*Math.cos(az)*Math.cos(el),p[0],p[1],p[2],28,p[6]);return {T:V(p[0],p[1],p[2]),d};}
+const moving=(n,t)=>{const a=at(n,t-.5/30),b=at(n,t+.5/30),d=Math.exp(b[5]);return Math.abs(a[5]-b[5])*.6+Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])/d*1.6+(Math.abs(a[3]-b[3])+Math.abs(a[4]-b[4]))*.008+Math.abs(a[6]-b[6])*.6;};
+// background and beam colour, blended between moods
+const MOOD={warm:['#d9822b','#5e2408',[1,.82,.52]],teal:['#17727c','#04222c',[.55,.95,1]],pink:['#b5524f','#3a0f18',[1,.8,.72]]}, bgc=document.createElement('canvas');bgc.width=270;bgc.height=480;const bgt=new THREE.CanvasTexture(bgc);bgt.colorSpace=THREE.SRGBColorSpace;let bgKey='';
+function mood(a,b,k){const key=a+b+k.toFixed(3);vol.U.col.value.set(...MOOD[a][2].map((v,i)=>lerp(v,MOOD[b][2][i],k)));s.background=bgt;if(key==bgKey)return;bgKey=key;const m=i=>'#'+new THREE.Color(MOOD[a][i]).lerp(new THREE.Color(MOOD[b][i]),k).getHexString(),g=bgc.getContext('2d'),q=g.createRadialGradient(135,190,10,135,230,330);q.addColorStop(0,m(0));q.addColorStop(1,m(1));g.fillStyle=q;g.fillRect(0,0,270,480);bgt.needsUpdate=true;}
+// the knife: a plane that slices the whole pen open while the camera dives to the tip
+r.localClippingEnabled=true;const knife=new THREE.Plane(V(0,0,-1),1e5);for(const m of [M.brass,M.blue,M.ink,M.tube]){m.clippingPlanes=[knife];m.clipShadows=true;}
+const tubeB=penB.children.find(o=>o.children?.[0]?.material===M.tube), BURST=4.6, flow=t=>{const u=Math.max(0,t-T_.roll-.05);return .95*(Math.sqrt(u*u+.25)-.5);};
+const SEC={
+ A(t,c){gA.visible=true;mood('warm','teal',ss(4.95,6.25,t));const late=t>5.1;gB.visible=late;penB.userData.bar.visible=false;tubeB.visible=false;penA.userData.ball.visible=!late;if(late)setInk(92);
+   knife.constant=t<5.1?1e5:Math.max(.02,lerp(4.6,.02,ss(5.2,6.05,t)));
+   penA.userData.bar.visible=t<BURST;shat.visible=t>=BURST-.13&&t<6.5;const tau=Math.max(0,t-BURST);shat.userData.set(tau<.16?tau:.16+(tau-.16)*.62);
+   const q=ss(2.14,2.8,t),b=Math.exp(-Math.max(0,t-2.8)*7)*Math.sin(Math.max(0,t-2.8)*26)*.22;plug.visible=t>2.1&&t<5.4;plug.position.set(-42*tau,HOLE+16*tau,lerp(15,4.9,q)+b+30*tau);plug.rotation.set(-PI/2+tau*5,0,tau*7);
+   const pr=ss(5.15,6.3,t);gP.visible=pr>0;if(pr>0){const x=flow(t);penB.userData.ball.rotation.z=-x/R0;setPaper(x,true,x,pr);}
+   light(c.T,Math.max(5.5,Math.min(75,c.d*.5)));},
+ B(t){gC.visible=true;mood('warm','warm',0);const k=(t-T_.B)/(T_.C-T_.B),y=lerp(-28,44,ss(-.15,1.1,k));roll.position.y=y;roll.userData.sp.rotation.x=-y/9;painted.scale.y=y+150;painted.position.y=(y-150)/2;light(V(0,0,0),130);},
+ C(t){gD.visible=true;mood('warm','warm',0);const u=t-T_.C;dip.rotation.y=u*.9;dip.position.y=Math.sin(u*1.1)*.6;setDrip(u+1);pool.scale.set(17,3.4+u*.25,17);pool.position.y=-50.4;light(V(0,-15,0),75);},
+ E(t,c){gB.visible=true;tubeB.visible=true;penB.userData.bar.visible=true;mood('teal','teal',0);const ink=106-46*ss(T_.E+.3,T_.air,t)-3*ss(T_.air,T_.air+2.7,t)-8*ss(T_.air+2.5,T_.F,t);setInk(ink);const a=ss(T_.air-.2,T_.air+.5,t);if(a>0){airDots(t+2,ink,12);stream.userData.U.col.value.multiplyScalar(a);}light(c.T,Math.max(16,Math.min(60,c.d*.52)));},
+ F(t){gE.visible=true;mood('warm','warm',0);light(V(0,6,0),36);},
+ G(t){gF.visible=true;mood('pink','pink',0);dotsF.forEach(d=>d.visible=false);const u=t-T_.G;capC.position.y=lerp(19,5,ss(-.1,1.35,u))+(u>1.35?Math.sin((u-1.35)*18)*Math.exp(-(u-1.35)*5)*1.1:0);light(V(0,3,0),44);const a=ss(T_.br-.25,T_.br+.45,t);if(a>0){const U=stream.userData.U;stream.visible=true;stream.userData.path([[0,60,1.2,5.5],[0,44,1.2,5],[0,22,1,2.4],[0,2.6,.5,.62],[0,-1.5,.5,.55],[0,-10,1,2.6],[0,-24,1.4,5.2],[0,-60,1.4,5.6]]);U.time.value=t;U.rate.value=.17;U.size.value=.6;U.col.value.set(.26*a,.32*a,.36*a);}},
+ H(t,c){gA.visible=true;mood('warm','warm',0);const tau=1-ss(.1,1.35,t-T_.H);const whole=hWhole??(tau<=.001);penA.userData.bar.visible=whole;shat.visible=!whole;shat.userData.set(tau);light(c.T,75);}};
+let hWhole=null;
+function render3d(n,t,zoom){const tv=n=='H'?t-D.dur:t; // the end card runs its haze and dust up to second 0, so the loop matches
+ for(const k in scenes)scenes[k].visible=false;reset();knife.constant=1e5;penA.userData.ball.visible=true;const c=camera(n,t,zoom);SEC[n](t,c);
+  const px=H/2/Math.tan(cam.fov*PI/360)*zoom,du=dust.material.uniforms;du.C.value.copy(c.T);du.R.value=c.d*.3;du.time.value=tv+5;du.px.value=px;stream.userData.U.px.value=px;LC=c.T.clone();vol.render(cam,c.T,c.d*.34,tv,1);r.render(s,cam);}
+const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return [c,c.getContext('2d')];}, [X1,x1]=mk(),[X2,x2]=mk();
+function section(n,t,zf,ctx){const m=moving(n,t)+Math.abs(Math.log(zf(t+.5/30)/zf(t-.5/30)))*.6,N=Math.min(7,Math.max(1,Math.ceil(m/.02)));for(let i=0;i<N;i++){const u=Math.max(0,t+((i+.5)/N-.5)*.5/30);render3d(n,u,zf(u));ctx.globalAlpha=1/(i+1);ctx.drawImage(r.domElement,0,0);}ctx.globalAlpha=1;return N;}
+window.cur=t=>{let i=0;while(i<ORDER.length-1&&START[ORDER[i+1]]<=t)i++;return i;};
+function film(t){const i=window.cur(t),n=ORDER[i];let o=null,e=null,b=0;if(i<ORDER.length-1&&START[ORDER[i+1]]-t<HALF){o=n;e=ORDER[i+1];b=START[e];}else if(i>0&&t-START[n]<HALF){o=ORDER[i-1];e=n;b=START[n];}
+  if(n=='H'&&t>T_.H+1.25&&t<T_.H+1.65){hWhole=false;section(n,t,()=>1,x1);hWhole=true;section(n,t,()=>1,x2);hWhole=null;x1.globalAlpha=ss(T_.H+1.25,T_.H+1.65,t);x1.drawImage(X2,0,0);x1.globalAlpha=1;return n;}
+  if(!o){section(n,t,()=>1,x1);return n;}
+  const p=u=>cl((u-b)/HALF*.5+.5);section(e,t,u=>1/(1+.5*Math.pow(1-p(u),2)),x2);section(o,t,u=>1+.9*Math.pow(p(u),2),x1);const k=ss(.12,.88,p(t));x1.globalAlpha=k;x1.drawImage(X2,0,0);x1.globalAlpha=1;return k>.5?e:o;}
 // ---------- captions
 const C=document.createElement('canvas');C.width=W;C.height=H;const g2=C.getContext('2d');document.body.appendChild(C);
 function caption(t){const c=D.caps.find(c=>t>=c.a&&t<c.b);if(!c)return;const p=Math.min(1,(t-c.a)/.1),sz=92;g2.save();g2.translate(W/2,1460);g2.scale(.86+.14*p,.86+.14*p);g2.font=`800 ${sz}px "Inter Display"`;g2.textBaseline='middle';g2.lineJoin='round';
@@ -172,18 +201,21 @@ function caption(t){const c=D.caps.find(c=>t>=c.a&&t<c.b);if(!c)return;const p=M
   words.forEach((w,i)=>{const hi=w.includes('*'),v=w.replace(/\*/g,'');g2.shadowColor='rgba(0,0,0,.45)';g2.shadowBlur=18;g2.shadowOffsetY=6;g2.lineWidth=20;g2.strokeStyle='#16110c';g2.strokeText(v,x,0);g2.shadowColor='transparent';g2.fillStyle=hi?'#ffd23e':'#ffffff';g2.fillText(v,x,0);x+=ws[i]+sp;});g2.restore();}
 function label(txt,x,y,a){if(a<=0)return;g2.save();g2.globalAlpha=a;g2.font='800 62px "Inter Display"';const w=g2.measureText(txt).width+56;g2.fillStyle='#ffd23e';g2.beginPath();g2.roundRect(x-w/2,y-50,w,100,26);g2.fill();g2.fillStyle='#16110c';g2.textAlign='center';g2.textBaseline='middle';g2.fillText(txt,x,y+3);g2.restore();}
 const scr=v=>{const p=v.clone().project(cam);return [(p.x+1)/2*W,(1-p.y)/2*H];};
-function ringAt(v,rad,a){if(a<=0)return;const [x,y]=scr(v);g2.save();g2.globalAlpha=a;g2.lineWidth=13;g2.strokeStyle='#e5322d';g2.beginPath();g2.ellipse(x,y,rad,rad,0,0,7);g2.stroke();g2.restore();}
+function ringAt(v,rad,a){if(a<=0)return;const [x,y]=scr(v);g2.save();g2.globalAlpha=a;g2.lineWidth=rad>150?20:13;g2.strokeStyle='#e5322d';g2.beginPath();g2.ellipse(x,y,rad,rad,0,0,7);g2.stroke();g2.restore();}
 const B=document.createElement('canvas');B.width=W/4;B.height=H/4;const b2=B.getContext('2d');
-function post(){g2.clearRect(0,0,W,H);g2.drawImage(r.domElement,0,0);b2.filter='brightness(.6) contrast(2.4) blur(7px)';b2.drawImage(r.domElement,0,0,W/4,H/4);g2.globalCompositeOperation='screen';g2.globalAlpha=.26;g2.drawImage(B,0,0,W,H);g2.globalAlpha=1;g2.globalCompositeOperation='multiply';const v=g2.createRadialGradient(W/2,H*.43,H*.25,W/2,H*.46,H*.68);v.addColorStop(0,'#fff');v.addColorStop(1,'#8f8a92');g2.fillStyle=v;g2.fillRect(0,0,W,H);g2.globalCompositeOperation='source-over';}
+function post(){g2.clearRect(0,0,W,H);g2.drawImage(X1,0,0);b2.filter='brightness(.6) contrast(2.4) blur(7px)';b2.drawImage(X1,0,0,W/4,H/4);g2.globalCompositeOperation='screen';g2.globalAlpha=.26;g2.drawImage(B,0,0,W,H);g2.globalAlpha=1;g2.globalCompositeOperation='multiply';const v=g2.createRadialGradient(W/2,H*.43,H*.25,W/2,H*.46,H*.68);v.addColorStop(0,'#fff');v.addColorStop(1,'#8f8a92');g2.fillStyle=v;g2.fillRect(0,0,W,H);g2.globalCompositeOperation='source-over';}
 function followCard(u){const a=ss(.1,.35,u);if(a<=0)return;g2.save();g2.textAlign='center';g2.textBaseline='middle';g2.lineJoin='round';const tx=(txt,y,sz,f,d)=>{const q=ss(d,d+.22,u),o=1+.12*Math.sin(q*PI);g2.save();g2.globalAlpha=q;g2.translate(W/2,y);g2.scale((.7+.3*q)*o,(.7+.3*q)*o);g2.font=`800 ${sz}px "Inter Display"`;g2.shadowColor='rgba(0,0,0,.5)';g2.shadowBlur=24;g2.shadowOffsetY=8;g2.lineWidth=26;g2.strokeStyle='#16110c';g2.strokeText(txt,0,0);g2.shadowColor='transparent';g2.fillStyle=f;g2.fillText(txt,0,0);g2.restore();};
   tx('Follow us',1180,150,'#ffffff',.12);tx('for more',1335,150,'#ffd23e',.3);tx('@whatiffun',1480,64,'#ffffff',.55);g2.restore();}
-window.draw=t=>{const i=Math.max(0,D.shots.findLastIndex(q=>t>=q.a)),q=D.shots[i],end=D.shots[i+1]?.a??D.dur,k=cl((t-q.a)/(end-q.a)),u=t-q.a;reset();SH[q.n](k,u);const dd=cam.position.distanceTo(LC),px=H/2/Math.tan(cam.fov*PI/360);dust.material.uniforms.C.value.copy(LC);dust.material.uniforms.R.value=dd*.3;dust.material.uniforms.time.value=t+5;dust.material.uniforms.px.value=px;stream.userData.U.px.value=px;vol.U.col.value.set(...(s.background==BG.teal?[.55,.95,1]:s.background==BG.pink?[1,.8,.72]:[1,.82,.52]));vol.render(cam,LC,dd*.34,t,volK);r.render(s,cam);
-  post();
-  if(q.n=='hole')ringAt(V(0,0,4.1),lerp(62,120,ss(0,.5,k)),1-ss(.62,.8,k));
-  if(q.n=='air'&&k<.55)ringAt(V(4,HOLE,0),92,1-ss(.45,.55,k));
-  if(q.n=='tip'){const a=ss(D.mm-.1,D.mm+.15,t);const [x,y]=scr(V(0,0,.5));g2.save();g2.globalAlpha=a;g2.strokeStyle='#ffd23e';g2.lineWidth=9;g2.lineCap='round';const [xl]=scr(V(-.5,0,.5)),[xr]=scr(V(.5,0,.5)),yy=scr(V(0,-.5,.5))[1]+46;g2.beginPath();g2.moveTo(xl,yy);g2.lineTo(xr,yy);g2.moveTo(xl,yy-20);g2.lineTo(xl,yy+20);g2.moveTo(xr,yy-20);g2.lineTo(xr,yy+20);g2.strokeStyle='#16110c';g2.lineWidth=20;g2.stroke();g2.strokeStyle='#ffd23e';g2.lineWidth=9;g2.stroke();g2.restore();label('1 mm',x,yy+90,a);}
-  if(q.n=='follow'){followCard(u);return;}
+window.draw=t=>{const n=film(t);post();camera(n,t,1);cam.updateMatrixWorld();
+  if(n=='A')ringAt(V(0,HOLE,4.1),lerp(58,120,ss(.2,1.2,t)),1-ss(1.15,1.5,t));
+  if(n=='E')ringAt(V(4,HOLE,0),92,ss(T_.air+.25,T_.air+.5,t)*(1-ss(T_.air+1.5,T_.air+1.8,t)));
+  if(n=='A'&&t>D.mm-.1&&t<T_.roll+.1){const a=ss(D.mm-.1,D.mm+.15,t)*(1-ss(T_.roll-.25,T_.roll,t));const [x]=scr(V(0,0,.5));g2.save();g2.globalAlpha=a;g2.lineCap='round';const [xl]=scr(V(-.5,0,.5)),[xr]=scr(V(.5,0,.5)),yy=scr(V(0,-.5,.5))[1]+46;g2.beginPath();g2.moveTo(xl,yy);g2.lineTo(xr,yy);g2.moveTo(xl,yy-20);g2.lineTo(xl,yy+20);g2.moveTo(xr,yy-20);g2.lineTo(xr,yy+20);g2.strokeStyle='#16110c';g2.lineWidth=20;g2.stroke();g2.strokeStyle='#ffd23e';g2.lineWidth=9;g2.stroke();g2.restore();label('1 mm',x,yy+90,a);}
+  if(t>=T_.H){followCard(t-T_.H);return;}
   g2.save();g2.font='italic 40px "Instrument Serif"';g2.fillStyle='rgba(255,255,255,.62)';g2.textAlign='center';g2.fillText('@whatiffun',W/2,1590);g2.restore();
   caption(t);};
+// cover picture: shown before the video plays (1080x1920, the words stay inside Instagram's 3:4 grid crop)
+window.thumb=()=>{PATH.T=1;baked.T={t0:0,N:2,v:Array(3).fill([0,66,3.6,16,8,Math.log(36),-.5,-330])};SEC.T=(t,c)=>{gA.visible=true;mood('warm','warm',0);light(c.T,22);};render3d('T',0,1);x1.globalAlpha=1;x1.drawImage(r.domElement,0,0);post();camera('T',0,1);cam.updateMatrixWorld();ringAt(V(0,HOLE,4.1),190,1);
+  const q=g2.createLinearGradient(0,150,0,900);q.addColorStop(0,'rgba(20,8,2,.55)');q.addColorStop(1,'rgba(20,8,2,0)');g2.fillStyle=q;g2.fillRect(0,0,W,900);g2.textAlign='center';g2.textBaseline='middle';g2.lineJoin='round';
+  for(const [x,y,z,f] of D.cover){g2.font=`800 ${z}px "Inter Display"`;g2.shadowColor='rgba(0,0,0,.5)';g2.shadowBlur=26;g2.shadowOffsetY=8;g2.lineWidth=30;g2.strokeStyle='#16110c';g2.strokeText(x,W/2,y);g2.shadowColor='transparent';g2.fillStyle=f;g2.fillText(x,W/2,y);}return C.toDataURL('image/jpeg',.95);};
 window.grab=(t,q)=>{window.draw(t);return C.toDataURL('image/jpeg',q||.95);};
 document.fonts.ready.then(()=>window.ready=true);

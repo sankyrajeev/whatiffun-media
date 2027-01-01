@@ -9,7 +9,7 @@ caps=[]
 for n,(a,b,t) in enumerate(G):
     st=max(0,T(a)-.05); en=T(G[n+1][0])-.05 if n+1<len(G) else 35.45
     caps.append(dict(a=st,b=min(en,w[b]['end']+.45),t=t))
-json.dump(dict(dur=DUR,mm=T(28),shots=[dict(n=n,a=max(0,a)) for n,a in shots],caps=caps),open('data.json','w'),indent=0)
+json.dump(dict(dur=DUR,mm=T(28),shots=[dict(n=n,a=max(0,a)) for n,a in shots],caps=caps,cover=[['WHY IS THERE',390,118,'#ffffff'],['A HOLE IN',530,138,'#ffffff'],['YOUR PEN?',690,158,'#ffd23e']]),open('data.json','w'),indent=0)
 if sys.argv[1]=='data': sys.exit()
 SR=44100;N=int(DUR*SR);S={n:a for n,a in shots};mix=np.zeros((N,2));rng=np.random.default_rng(4)
 def put(x,t,g=1,pan=0):
@@ -27,6 +27,6 @@ for i in range(int(DUR/beat)):
     if i%8==0:put(mar(c[0]/2,1.4),i*beat,.11)
 # NO sound effects (owner, 2027-01-01: "The background noise is too much! Remove it!"). Voice + very quiet music only.
 mix*=10**(-7/20); import wave
-o=wave.open('/tmp/pen/fx.wav','wb');o.setnchannels(2);o.setsampwidth(2);o.setframerate(SR);o.writeframes((np.clip(mix,-1,1)*32767).astype('<i2').tobytes());o.close()
+o=wave.open('/tmp/pen2/fx.wav','wb');o.setnchannels(2);o.setsampwidth(2);o.setframerate(SR);o.writeframes((np.clip(mix,-1,1)*32767).astype('<i2').tobytes());o.close()
 out=sys.argv[2]
-subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i','/tmp/pen/f_%04d.jpg','-i','voice.mp3','-i','/tmp/pen/fx.wav','-i','follow.mp3','-filter_complex','[1:a]aresample=44100,pan=stereo|c0=c0|c1=c0,apad[v];[3:a]aresample=44100,loudnorm=I=-15:TP=-1.5,aresample=44100,pan=stereo|c0=c0|c1=c0,adelay=35800:all=1,apad[w];[v][2:a][w]amix=3:duration=shortest:normalize=0,loudnorm=I=-15:TP=-1.5,aresample=44100[a]','-map','0:v','-map','[a]','-t',str(DUR),'-c:v','libx264','-crf','18','-preset','medium','-maxrate','11M','-bufsize','22M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)
+subprocess.run(['ffmpeg','-y','-v','error','-framerate','30','-i','/tmp/pen2/f_%04d.jpg','-i','voice.mp3','-i','/tmp/pen2/fx.wav','-i','follow.mp3','-filter_complex','[1:a]aresample=44100,pan=stereo|c0=c0|c1=c0,apad[v];[3:a]aresample=44100,loudnorm=I=-15:TP=-1.5,aresample=44100,pan=stereo|c0=c0|c1=c0,adelay=35800:all=1,apad[w];[v][2:a][w]amix=3:duration=shortest:normalize=0,loudnorm=I=-15:TP=-1.5,aresample=44100[a]','-map','0:v','-map','[a]','-t',str(DUR),'-c:v','libx264','-crf','18','-preset','medium','-maxrate','11M','-bufsize','22M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)

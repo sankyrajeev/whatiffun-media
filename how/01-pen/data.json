@@ -269,5 +269,25 @@
 "b": 35.45,
 "t": "can still get through."
 }
+],
+"cover": [
+[
+"WHY IS THERE",
+390,
+118,
+"#ffffff"
+],
+[
+"A HOLE IN",
+530,
+138,
+"#ffffff"
+],
+[
+"YOUR PEN?",
+690,
+158,
+"#ffd23e"
+]
 ]
 }

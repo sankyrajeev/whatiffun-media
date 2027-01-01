@@ -14,3 +14,8 @@ Replaces the daily what-if, which is STOPPED (owner said yes, 2027-01-01).
 - Keep light beams at about .19 and backgrounds dark, or the picture burns out to white. Look at full-size frames before the full render.
 
 - **No sound effects (owner, 2027-01-01: "The background noise is too much! Remove it! Like breaking glass, paper, wooshes").** Voice and very quiet music only, in every one.
+
+## Camera and thumbnail (owner, 2027-01-01) - required in every one
+- "Sometimes the frame transition is very bad! Check the video frame by frame, and fix it. I'd like zooming into the part more seamless." **No hard cuts.** One camera path per section (PATH in scene.js), smoothed; the camera dives from the whole object into the part without leaving it. Where the object must change, both sides meet on a matching picture (blue ink fills the frame) and zoom through each other for 0.4 s. Fast moves get motion blur. Last frame = first frame.
+- **Run `python3 check.py video.mp4` on the finished file before sending or posting. It must say "jumps: none".** Then look at a contact sheet of every join.
+- "Everytime you add such videos it should have a thumbnail before you post it." **No thumbnail = no post.** `node render.mjs thumb <file>.jpg` (words in build.py `cover`): a question of 4-8 words, the detail circled, all inside the middle 3:4 (y 240-1680). Save as reels/<date>-<slug>-thumb.jpg, pass it as `videoThumbnailUrl` on Instagram and YouTube, and read the post back to confirm it is attached.

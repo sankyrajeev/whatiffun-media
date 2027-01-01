@@ -13,16 +13,16 @@ export function studio(r){const s=new THREE.Scene();s.add(new THREE.Mesh(new THR
 export async function makePaper(){
   const H=new THREE.DataTexture(new Float32Array(await buf('/paper_h.bin')),1024,1024,THREE.RedFormat,THREE.FloatType), Nn=new THREE.DataTexture(new Uint8Array(await buf('/paper_n.bin')),1024,1024,THREE.RGBAFormat);
   for(const t of [H,Nn]){t.wrapS=t.wrapT=THREE.RepeatWrapping;t.minFilter=t.magFilter=THREE.LinearFilter;} Nn.generateMipmaps=true;Nn.minFilter=THREE.LinearMipmapLinearFilter;Nn.anisotropy=8;H.needsUpdate=Nn.needsUpdate=true;
-  const U={hT:{value:H},nT:{value:Nn},scroll:{value:0},inkX:{value:0},inkOn:{value:1},amp:{value:.11}};
-  const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.92});
+  const U={hT:{value:H},nT:{value:Nn},scroll:{value:0},inkX:{value:0},inkOn:{value:1},trail:{value:99},pr:{value:1},amp:{value:.11}};
+  const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.92,transparent:true});
   m.onBeforeCompile=q=>{Object.assign(q.uniforms,U);
     q.vertexShader=q.vertexShader.replace('#include <common>','#include <common>\nuniform sampler2D hT;uniform float scroll,amp;varying vec2 vPu;varying vec3 vL;')
       .replace('#include <begin_vertex>','vPu=(position.xy+vec2(scroll,0.))/6.;vec3 transformed=position;float dq=length(position.xy);float press=1.-.75*exp(-dq*dq*14.);transformed.z+=(texture2D(hT,vPu).r-.86)*amp*press;vL=transformed;');
-    q.fragmentShader=q.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D nT;uniform mat3 normalMatrix;uniform float inkX,inkOn;varying vec2 vPu;varying vec3 vL;float inkM;')
-      .replace('#include <color_fragment>',`vec4 tx=texture2D(nT,vPu);vec3 ln=normalize(tx.xyz*2.-1.);
+    q.fragmentShader=q.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D nT;uniform mat3 normalMatrix;uniform float inkX,inkOn,trail,pr;varying vec2 vPu;varying vec3 vL;float inkM;')
+      .replace('#include <color_fragment>',`float rim=length(vL.xy/vec2(12.8,8.8));diffuseColor.a=smoothstep(pr,pr*.7,rim);if(diffuseColor.a<.01)discard;vec4 tx=texture2D(nT,vPu);vec3 ln=normalize(tx.xyz*2.-1.);
         float slope=1.-ln.z; float steep=smoothstep(.06,.42,slope);                       // SLOPE MASK: flat tops stay clean, steep fibre sides go warm and dark
         diffuseColor.rgb=mix(vec3(.70,.67,.61),vec3(.40,.30,.20),steep*.85)*mix(.72,1.05,smoothstep(.1,.75,tx.a));
-        float edge=.30+(tx.a-.5)*.16; inkM=inkOn*smoothstep(inkX+.02,inkX-.04,vL.x)*smoothstep(edge+.05,edge-.03,abs(vL.y));
+        float edge=.30+(tx.a-.5)*.16; inkM=inkOn*smoothstep(inkX+.02,inkX-.04,vL.x)*smoothstep(edge+.05,edge-.03,abs(vL.y))*smoothstep(inkX-trail-.08,inkX-trail+.08,vL.x);
         inkM*=mix(1.,.55,steep*smoothstep(.55,.2,tx.a)); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.012,.035,.40),inkM);`)
       .replace('#include <roughnessmap_fragment>','float roughnessFactor=mix(roughness,.30,inkM);')
       .replace('#include <normal_fragment_maps>','normal=normalize(normalMatrix*ln);');};
@@ -31,7 +31,7 @@ export async function makePaper(){
 export function makeFibres(n=3600){const c=new THREE.CatmullRomCurve3([[-.5,0,0],[-.2,.10,.06],[.15,.13,-.05],[.5,.01,.03]].map(a=>new THREE.Vector3(...a)));const g=new THREE.TubeGeometry(c,22,.0135,6);
   const m=new THREE.InstancedMesh(g,new THREE.MeshStandardMaterial({color:0xffffff,roughness:.85}),n);m.castShadow=m.receiveShadow=true;m.frustumCulled=false;const D=[];for(let i=0;i<n;i++)D.push([rnd()*26-13,rnd()*18-9,rnd()*6.28,  .3+rnd()*.6,.35+rnd()*.8,rnd()]);
   const o=new THREE.Object3D(),col=new THREE.Color(),W=new THREE.Color(0xb9ae9a),I=new THREE.Color(0x0c2390);
-  m.userData.set=(scroll,inkX,on)=>{for(let i=0;i<n;i++){const d=D[i];let x=((d[0]+13-scroll)%26+26)%26-13;const r=Math.hypot(x,d[1]),band=Math.abs(d[1])<.44&&x<.25,sq=r<.62||band?.1:1;o.position.set(x,-.535,d[1]);o.rotation.set((d[5]-.5)*.7,d[2],0);o.scale.set(d[3],d[4]*sq,d[3]);o.updateMatrix();m.setMatrixAt(i,o.matrix);m.setColorAt(i,col.copy(on&&x<inkX&&Math.abs(d[1])<.44?I:W).multiplyScalar(.82+.3*d[5]));}m.instanceMatrix.needsUpdate=true;m.instanceColor.needsUpdate=true;};
+  m.userData.set=(scroll,inkX,on,trail=99,pr=1)=>{for(let i=0;i<n;i++){const d=D[i];let x=((d[0]+13-scroll)%26+26)%26-13;const r=Math.hypot(x,d[1]),band=Math.abs(d[1])<.44&&x<.25&&x>-trail-.3,sq=r<.62||band?.1:1;o.position.set(x,-.535,d[1]);o.rotation.set((d[5]-.5)*.7,d[2],0);const rm=Math.hypot(x/12.8,d[1]/8.8),fa=Math.max(.001,Math.min(1,(pr-rm)/(.25*pr+.001)));o.scale.set(d[3]*fa,d[4]*sq*fa,d[3]*fa);o.updateMatrix();m.setMatrixAt(i,o.matrix);m.setColorAt(i,col.copy(on&&x<inkX&&x>inkX-trail&&Math.abs(d[1])<.44?I:W).multiplyScalar(.82+.3*d[5]));}m.instanceMatrix.needsUpdate=true;m.instanceColor.needsUpdate=true;};
   return m;}
 // ---- VOLUMETRIC LIGHT: ray-marched beams with drifting haze, marched at quarter size then added behind and lightly over the scene
 const NOISE=`float h3(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}

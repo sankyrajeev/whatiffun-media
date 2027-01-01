@@ -11,5 +11,6 @@ await pg.goto('http://localhost:'+srv.address().port); await pg.waitForFunction(
 const save=async(t,f)=>{const d=await pg.evaluate(t=>window.grab(t),t);fs.writeFileSync(f+'.tmp',Buffer.from(d.split(',')[1],'base64'));fs.renameSync(f+'.tmp',f);};
 const [,,mode,a1,a2,a3]=process.argv, FPS=+(a3||30), N=Math.round(D.dur*FPS);
 if(mode=='still') for(const t of a1.split(',').map(Number)){const T=Date.now();await save(t,`${OUT}/S_${t}.jpg`);console.log(t,Date.now()-T,'ms');}
+else if(mode=='thumb') fs.writeFileSync(a1,Buffer.from((await pg.evaluate(()=>window.thumb())).split(',')[1],'base64'));
 else for(let f=+a1;f<N;f+=+a2){const fn=`${OUT}/f_${String(f).padStart(4,'0')}.jpg`;if(!fs.existsSync(fn))await save(f/FPS,fn);}
 await b.close();srv.close();
