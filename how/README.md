@@ -12,3 +12,5 @@ Replaces the daily what-if, which is STOPPED (owner said yes, 2027-01-01).
 - He asked for these ten; they live in `how/01-pen/fx.js` (copy it for each new object): procedural modelling, displacement (paper), instancing (paper fibres), PBR materials, shadow maps, image based lighting (softbox studio), slope masking (fibre sides), volumetric light, shader particles (dust, air), procedural destruction (Voronoi shatter, played backwards on the end card).
 - This workspace has no graphics card: Chrome runs the same shaders on the processor. About 20 min per video at 1080x1920, 30 fps, two processes.
 - Keep light beams at about .19 and backgrounds dark, or the picture burns out to white. Look at full-size frames before the full render.
+
+- **No sound effects (owner, 2027-01-01: "The background noise is too much! Remove it! Like breaking glass, paper, wooshes").** Voice and very quiet music only, in every one.
