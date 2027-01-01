@@ -1,1 +1,1 @@
-story/how-pen/narration.mp3
+story/how-pen/voice.mp3
