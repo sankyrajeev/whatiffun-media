@@ -5,7 +5,11 @@ Replaces the daily what-if, which is STOPPED (owner said yes, 2027-01-01).
 - Every fact needs 2 sources. No brand names or exact product designs.
 - No. 1 pen: `how/01-pen/` (scene.js shots, build.py timings + sound, render.mjs). Render about 8 min with 2 processes. Captions at y 1460; lift the picture with SHY so nothing important sits behind them.
 - Pen sources: BIC FAQ (barrel hole = equal pressure; cap hole = ISO 11540), Snopes (honey-thick ink), HowStuffWorks (ball and socket), Princeton paper (ball about 1 mm).
-- Status: No. 1 sent to the owner for a look. Not posted until he says yes. No daily task yet.
+- Status: owner approved No. 1 on 2027-01-01 ("yeah come up with more like this. We can maybe do wonders"). One a day. Each run makes TOMORROW's video, so he can see it the evening before. Ideas: how/IDEAS.md. Log: how/HISTORY.md.
+- Posts: Instagram TRIAL_REEL 11:30, YouTube Short 15:30 IST (two separate posts, both with the thumbnail).
+- Setup in a fresh workspace: `mkdir -p /tmp/tops && cd /tmp/tops && npm i three puppeteer-core`; check google-chrome exists; `pip install --break-system-packages scipy pillow numpy`; Inter Display and Instrument Serif fonts must show in `fc-list` (CLAUDE.md kit notes), or the captions change look.
+- Voice: vidIQ, George, about 600 characters = 14 credits. Put `story/<slug>/narration.mp3 <url>` in story/fetch/<slug>.txt and push; cut the pauses with cut.py; push story/align/<slug>.txt for word timings. Both are GitHub Actions and can take 10 minutes.
+- Full render with motion blur: about 35-45 min with two processes. Run it in the background and poll.
 
 ## Look and ending (owner, 2027-01-01) - required in every one
 - **End card, always: "Follow us for more" + @whatiffun**, on screen and spoken (`how/01-pen/follow.mp3`, reuse it, no credits).
