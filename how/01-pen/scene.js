@@ -148,7 +148,7 @@ const SH={
    plug.position.set(0,0,lerp(15,4.9,e)+b);light(V(0,0,0),20);look(lerp(-6,-7.5,k),lerp(6,5,k),21,0,0,3,28,.42);},
  writes(k,t){SHY=170;show('whole');s.background=BG.warm;penA.rotation.z=PI/2;penA.position.set(HOLE,0,0);penA.userData.bar.visible=t<.34;shat.visible=t>=.18;const tau=Math.max(0,t-.34);shat.userData.set(tau<.16?tau:.16+(tau-.16)*.62);
    const sh=t>.34?Math.exp(-(t-.34)*7)*.9:0;const z=lerp(70,118,ss(.1,.6,k))-ss(.62,1,k)*52,e=ss(.5,1,k);light(V(0,0,0),45);look(-z*.14+Math.sin(t*90)*sh*.5,z*.2+Math.cos(t*77)*sh*.5,z*.97,lerp(0,58,e),lerp(0,0,e),0,30,lerp(.95,.42,ss(0,1,k)));},
- tip(k,t){SHY=520;show('cut','paper');s.background=BG.teal;setInk(60);setPaper(0,false);const e=ss(0,1,k);light(V(0,2,0),8);look(lerp(2.8,1.2,e),lerp(2.6,1.5,e),lerp(15,8.2,e),0,lerp(3.6,.95,e),0,28);},
+ tip(k,t){SHY=520;show('cut','paper');s.background=BG.teal;setInk(60);setPaper(0,false);const e=ss(0,1,k);light(V(0,2,0),8);look(lerp(2.8,1.2,e),lerp(2.6,1.5,e),lerp(15,8.2,e),0,lerp(1.9,.95,e),0,28);},
  rolls(k,t){SHY=430;show('cut','paper');s.background=BG.teal;setInk(60);const x=t*.95;penB.userData.ball.rotation.z=-x/R0;setPaper(x,true);
    light(V(0,1,0),6);look(lerp(-1.2,1.4,k),lerp(1.1,.7,k),lerp(8.4,6.6,k),0,lerp(.85,.5,k),0,28);},
  prints(k,t){SHY=430;show('cut','paper');s.background=BG.teal;setInk(60);const x=3+t*.95;penB.userData.ball.rotation.z=-x/R0;setPaper(x,true);
