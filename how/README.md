@@ -6,3 +6,9 @@ Replaces the daily what-if, which is STOPPED (owner said yes, 2027-01-01).
 - No. 1 pen: `how/01-pen/` (scene.js shots, build.py timings + sound, render.mjs). Render about 8 min with 2 processes. Captions at y 1460; lift the picture with SHY so nothing important sits behind them.
 - Pen sources: BIC FAQ (barrel hole = equal pressure; cap hole = ISO 11540), Snopes (honey-thick ink), HowStuffWorks (ball and socket), Princeton paper (ball about 1 mm).
 - Status: No. 1 sent to the owner for a look. Not posted until he says yes. No daily task yet.
+
+## Look and ending (owner, 2027-01-01) - required in every one
+- **End card, always: "Follow us for more" + @whatiffun**, on screen and spoken (`how/01-pen/follow.mp3`, reuse it, no credits).
+- He asked for these ten; they live in `how/01-pen/fx.js` (copy it for each new object): procedural modelling, displacement (paper), instancing (paper fibres), PBR materials, shadow maps, image based lighting (softbox studio), slope masking (fibre sides), volumetric light, shader particles (dust, air), procedural destruction (Voronoi shatter, played backwards on the end card).
+- This workspace has no graphics card: Chrome runs the same shaders on the processor. About 20 min per video at 1080x1920, 30 fps, two processes.
+- Keep light beams at about .19 and backgrounds dark, or the picture burns out to white. Look at full-size frames before the full render.

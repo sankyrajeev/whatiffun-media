@@ -4,7 +4,7 @@ const NM='/tmp/tops/node_modules', OUT=process.env.OUT||'/tmp/pen'; fs.mkdirSync
 const pp=createRequire(NM+'/x.js')('puppeteer-core'); const here=path.dirname(new URL(import.meta.url).pathname);
 const D=JSON.parse(fs.readFileSync(here+'/data.json'));
 const srv=http.createServer((q,a)=>{const u=q.url; if(u=='/'){a.setHeader('content-type','text/html');return a.end(`<body style="margin:0"><script>window.DATA=${JSON.stringify(D)}</script><script type="importmap">{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script><script type="module" src="/scene.js"></script>`);}
- const f=u.startsWith('/nm/')?NM+u.slice(3):here+u; if(!fs.existsSync(f)){a.statusCode=404;return a.end();} a.setHeader('content-type','text/javascript');a.end(fs.readFileSync(f));}).listen(0);
+ const f=u.startsWith('/nm/')?NM+u.slice(3):here+u; if(!fs.existsSync(f)){a.statusCode=404;return a.end();} a.setHeader('content-type',f.endsWith('.png')?'image/png':f.endsWith('.bin')?'application/octet-stream':'text/javascript');a.end(fs.readFileSync(f));}).listen(0);
 const b=await pp.launch({executablePath:'/usr/bin/google-chrome',headless:'new',protocolTimeout:600000,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
 const pg=await b.newPage(); pg.on('console',m=>/error/i.test(m.type())&&console.log(m.text())); pg.on('pageerror',e=>console.log('ERR',e.message));
 await pg.goto('http://localhost:'+srv.address().port); await pg.waitForFunction('window.ready',{timeout:120000});
