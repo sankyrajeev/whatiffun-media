@@ -1,0 +1,240 @@
+{
+ "title": "What if every raindrop was the size of a bathtub?",
+ "voice": "narration.mp3",
+ "words": "narration.words.json",
+ "end": [
+  "Subscribe",
+  "@whatiffun",
+  "for more weird what-ifs"
+ ],
+ "thumb": {
+  "l1": "BATHTUB-SIZED",
+  "l2": "RAINDROPS?",
+  "img": "giant-drop.png"
+ },
+ "shots": [
+  {
+   "at": 0,
+   "kicker": "WHAT IF",
+   "l1": "Every raindrop",
+   "l2": "was a bathtub?",
+   "l2_at": 6,
+   "art": [
+    {
+     "img": "giant-drop.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.0,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 10,
+   "kicker": "A FULL BATH",
+   "l1": "One full bath holds",
+   "num": "160 litres",
+   "num_at": 15,
+   "art": [
+    {
+     "img": "bathtub.png",
+     "h": 0.6,
+     "move": "bob",
+     "amp": 0.012,
+     "per": 2.8,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 17,
+   "kicker": "ONE DROP",
+   "l1": "67 cm wide,",
+   "l2": "as heavy as two men",
+   "l2_at": 28,
+   "num": "160 kg",
+   "num_at": 32,
+   "art": [
+    {
+     "img": "giant-drop.png",
+     "h": 0.85,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 2.6
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "kicker": "REAL RAIN",
+   "l1": "Real drops fall at",
+   "num": "30 km/h",
+   "num_at": 40,
+   "art": [
+    {
+     "img": "cloud.png",
+     "h": 0.75,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 44,
+   "kicker": "BATHTUB RAIN",
+   "l1": "A bathtub drop hits",
+   "num": "450 km/h",
+   "num_at": 49,
+   "art": [
+    {
+     "img": "giant-drop.png",
+     "h": 0.9,
+     "move": "bob",
+     "amp": 0.02,
+     "per": 0.9
+    }
+   ]
+  },
+  {
+   "at": 50,
+   "kicker": "THE HIT",
+   "l1": "Like a car",
+   "l2": "slamming into you",
+   "l2_at": 57,
+   "num": "150 km/h",
+   "num_at": 61,
+   "art": [
+    {
+     "img": "car.png",
+     "h": 0.55,
+     "move": "bob",
+     "amp": 0.015,
+     "per": 1.2,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 62,
+   "kicker": "ONE RAINY DAY",
+   "l1": "One drop on every",
+   "l2": "4 × 4 m of ground",
+   "l2_at": 71,
+   "art": [
+    {
+     "img": "giant-drop.png",
+     "in_at": 68,
+     "grid": {
+      "n": 16,
+      "cols": 8,
+      "h": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "at": 77,
+   "kicker": "ALL FLATTENED",
+   "l1": "Roofs, cars,",
+   "l2": "umbrellas. Gone.",
+   "l2_at": 79,
+   "art": [
+    {
+     "img": "flattened-car.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.015,
+     "per": 1.4,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 82,
+   "kicker": "BUT",
+   "l1": "The sky",
+   "l2": "has a trick",
+   "l2_at": 85,
+   "art": [
+    {
+     "img": "cloud.png",
+     "h": 0.8,
+     "move": "pulse",
+     "amp": 0.012,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 88,
+   "kicker": "SURFACE TENSION",
+   "l1": "A drop holds together",
+   "l2": "only up to",
+   "l2_at": 96,
+   "num": "5 mm",
+   "num_at": 99,
+   "art": [
+    {
+     "img": "giant-drop.png",
+     "h": 0.55,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 2.4
+    }
+   ]
+  },
+  {
+   "at": 100,
+   "kicker": "TORN APART",
+   "l1": "A bun, a parachute,",
+   "l2": "then ripped apart",
+   "l2_at": 113,
+   "art": [
+    {
+     "img": "drop-shapes.png",
+     "h": 0.32,
+     "move": "pulse",
+     "amp": 0.01,
+     "per": 2.0,
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "at": 117,
+   "kicker": "THE BATHTUB",
+   "l1": "Bursts into",
+   "l2": "normal raindrops",
+   "l2_at": 124,
+   "num": "millions",
+   "num_at": 122,
+   "art": [
+    {
+     "img": "cloud.png",
+     "h": 0.75,
+     "move": "bob",
+     "amp": 0.01,
+     "per": 3.0
+    }
+   ]
+  },
+  {
+   "at": 131,
+   "kicker": "SO...",
+   "l1": "You'd just",
+   "l2": "get wet.",
+   "l2_at": 134,
+   "art": [
+    {
+     "img": "shrug.png",
+     "h": 0.95,
+     "move": "sway",
+     "amp": 0.01,
+     "per": 3.2
+    }
+   ]
+  }
+ ]
+}
