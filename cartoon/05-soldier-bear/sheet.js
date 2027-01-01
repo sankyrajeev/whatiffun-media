@@ -1,0 +1,7 @@
+const p=require('/tmp/tops/node_modules/puppeteer-core'),fs=require('fs');(async()=>{const b=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});const g=await b.newPage();g.on('pageerror',e=>console.log('ERR',e.message));await g.setViewport({width:2000,height:2000});
+const s=fs.readFileSync('art.js','utf8').split('if(typeof module')[0];await g.setContent('<body style="margin:0"><svg id=a width=2000 height=2000></svg></body>');
+await g.addScriptTag({content:s+`;document.getElementById('a').innerHTML=draw([FR(0,0,2000,2000,C.mint),FR(0,1300,2000,700,C.fire),
+at(bear({}),230,300,.9),at(bear({pad:1,la:-120,lb:-170,ra:120,rb:170,mouth:1,big:1,lid:0}),740,300,.9),at(bearS({}),1230,300,.9),at(cub({}),1750,300,1),at(cub({mouth:2,pad:1,la:-130,lb:-160,ra:130,rb:160}),1750,700,1),
+at(stan({bust:0}),150,1180,.75),at(bolek({mouth:2}),420,1180,.75),at([boyBody(),at(H.boy({}),0,-20)],680,1180,.8),at([coat(),at(H.spy({}),0,-20)],950,1180,.7),at([coat(),at(H.spy({glass:0,mouth:1,hop:-50}),0,-20)],1230,1180,.7),at([jacket(),at(H.officer({}),0,-20)],1500,1180,.8),at([coat(C.plum),at(H.stan({old:1}),0,-20)],1740,1200,.6),at([coat(C.olive,1.2),at(H.bolek({old:1,mouth:2}),0,-20)],1920,1200,.5),
+shell(200,1850,.8),crate(500,1850,.7),openCrate(800,1850,.6,1),openCrate(1070,1850,.6,0),bottle(1250,1850,.8),truck(1530,1850,.4),ruin(1880,1700,.35),castle(1850,1900,.3)])`});
+await g.screenshot({path:'/tmp/w/sheet.png'});await b.close()})()

@@ -1,0 +1,769 @@
+{
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.282
+  },
+  {
+   "word": "soldier",
+   "start": 0.282,
+   "end": 0.695
+  },
+  {
+   "word": "is",
+   "start": 0.695,
+   "end": 0.978
+  },
+  {
+   "word": "a",
+   "start": 0.978,
+   "end": 1.195
+  },
+  {
+   "word": "real",
+   "start": 1.195,
+   "end": 1.499
+  },
+  {
+   "word": "bear.",
+   "start": 1.499,
+   "end": 1.955
+  },
+  {
+   "word": "And",
+   "start": 2.129,
+   "end": 2.233
+  },
+  {
+   "word": "he's",
+   "start": 2.233,
+   "end": 2.379
+  },
+  {
+   "word": "in",
+   "start": 2.379,
+   "end": 2.504
+  },
+  {
+   "word": "the",
+   "start": 2.504,
+   "end": 2.649
+  },
+  {
+   "word": "middle",
+   "start": 2.649,
+   "end": 2.816
+  },
+  {
+   "word": "of",
+   "start": 2.816,
+   "end": 2.982
+  },
+  {
+   "word": "a",
+   "start": 2.982,
+   "end": 3.127
+  },
+  {
+   "word": "war.",
+   "start": 3.127,
+   "end": 3.523
+  },
+  {
+   "word": "Iran,",
+   "start": 3.704,
+   "end": 3.704
+  },
+  {
+   "word": "1942.",
+   "start": 4.377,
+   "end": 5.41
+  },
+  {
+   "word": "Polish",
+   "start": 5.59,
+   "end": 5.59
+  },
+  {
+   "word": "soldiers",
+   "start": 5.59,
+   "end": 6.158
+  },
+  {
+   "word": "meet",
+   "start": 6.158,
+   "end": 6.441
+  },
+  {
+   "word": "a",
+   "start": 6.441,
+   "end": 6.654
+  },
+  {
+   "word": "boy",
+   "start": 6.654,
+   "end": 6.867
+  },
+  {
+   "word": "with",
+   "start": 6.867,
+   "end": 7.151
+  },
+  {
+   "word": "an",
+   "start": 7.151,
+   "end": 7.293
+  },
+  {
+   "word": "orphan",
+   "start": 7.293,
+   "end": 7.671
+  },
+  {
+   "word": "cub.",
+   "start": 7.671,
+   "end": 8.002
+  },
+  {
+   "word": "They",
+   "start": 8.169,
+   "end": 8.295
+  },
+  {
+   "word": "feed",
+   "start": 8.295,
+   "end": 8.526
+  },
+  {
+   "word": "him",
+   "start": 8.526,
+   "end": 8.715
+  },
+  {
+   "word": "milk",
+   "start": 8.715,
+   "end": 8.946
+  },
+  {
+   "word": "from",
+   "start": 8.946,
+   "end": 9.177
+  },
+  {
+   "word": "a",
+   "start": 9.177,
+   "end": 9.302
+  },
+  {
+   "word": "vodka",
+   "start": 9.302,
+   "end": 9.554
+  },
+  {
+   "word": "bottle.",
+   "start": 9.554,
+   "end": 9.932
+  },
+  {
+   "word": "They",
+   "start": 10.097,
+   "end": 10.208
+  },
+  {
+   "word": "call",
+   "start": 10.208,
+   "end": 10.408
+  },
+  {
+   "word": "him",
+   "start": 10.408,
+   "end": 10.696
+  },
+  {
+   "word": "Wojtek.",
+   "start": 10.696,
+   "end": 11.229
+  },
+  {
+   "word": "He",
+   "start": 11.4,
+   "end": 11.574
+  },
+  {
+   "word": "grows.",
+   "start": 11.574,
+   "end": 12.095
+  },
+  {
+   "word": "And",
+   "start": 12.254,
+   "end": 12.556
+  },
+  {
+   "word": "grows.",
+   "start": 12.556,
+   "end": 13.104
+  },
+  {
+   "word": "To",
+   "start": 13.271,
+   "end": 13.534
+  },
+  {
+   "word": "nearly",
+   "start": 13.534,
+   "end": 13.816
+  },
+  {
+   "word": "a",
+   "start": 13.816,
+   "end": 14.038
+  },
+  {
+   "word": "quarter",
+   "start": 14.038,
+   "end": 14.281
+  },
+  {
+   "word": "of",
+   "start": 14.281,
+   "end": 14.503
+  },
+  {
+   "word": "a",
+   "start": 14.503,
+   "end": 14.624
+  },
+  {
+   "word": "ton.",
+   "start": 14.624,
+   "end": 14.846
+  },
+  {
+   "word": "He",
+   "start": 15.014,
+   "end": 15.192
+  },
+  {
+   "word": "wrestles",
+   "start": 15.192,
+   "end": 15.659
+  },
+  {
+   "word": "the",
+   "start": 15.659,
+   "end": 15.837
+  },
+  {
+   "word": "men.",
+   "start": 15.837,
+   "end": 16.082
+  },
+  {
+   "word": "He",
+   "start": 16.251,
+   "end": 16.369
+  },
+  {
+   "word": "drinks",
+   "start": 16.369,
+   "end": 16.699
+  },
+  {
+   "word": "their",
+   "start": 16.699,
+   "end": 16.983
+  },
+  {
+   "word": "beer.",
+   "start": 16.983,
+   "end": 17.313
+  },
+  {
+   "word": "He",
+   "start": 17.482,
+   "end": 17.661
+  },
+  {
+   "word": "loves",
+   "start": 17.661,
+   "end": 18.094
+  },
+  {
+   "word": "showers.",
+   "start": 18.094,
+   "end": 18.577
+  },
+  {
+   "word": "He",
+   "start": 18.732,
+   "end": 18.89
+  },
+  {
+   "word": "learns",
+   "start": 18.89,
+   "end": 19.139
+  },
+  {
+   "word": "to",
+   "start": 19.139,
+   "end": 19.388
+  },
+  {
+   "word": "use",
+   "start": 19.388,
+   "end": 19.591
+  },
+  {
+   "word": "them",
+   "start": 19.591,
+   "end": 19.772
+  },
+  {
+   "word": "himself.",
+   "start": 19.772,
+   "end": 20.224
+  },
+  {
+   "word": "One",
+   "start": 20.387,
+   "end": 20.579
+  },
+  {
+   "word": "day,",
+   "start": 20.579,
+   "end": 20.877
+  },
+  {
+   "word": "a",
+   "start": 21.033,
+   "end": 21.118
+  },
+  {
+   "word": "spy",
+   "start": 21.118,
+   "end": 21.438
+  },
+  {
+   "word": "is",
+   "start": 21.438,
+   "end": 21.672
+  },
+  {
+   "word": "hiding",
+   "start": 21.672,
+   "end": 21.949
+  },
+  {
+   "word": "in",
+   "start": 21.949,
+   "end": 22.162
+  },
+  {
+   "word": "there.",
+   "start": 22.162,
+   "end": 22.439
+  },
+  {
+   "word": "The",
+   "start": 22.607,
+   "end": 22.779
+  },
+  {
+   "word": "spy",
+   "start": 22.779,
+   "end": 23.122
+  },
+  {
+   "word": "screams.",
+   "start": 23.122,
+   "end": 23.761
+  },
+  {
+   "word": "The",
+   "start": 23.932,
+   "end": 24.038
+  },
+  {
+   "word": "army",
+   "start": 24.038,
+   "end": 24.4
+  },
+  {
+   "word": "sails",
+   "start": 24.4,
+   "end": 24.762
+  },
+  {
+   "word": "for",
+   "start": 24.762,
+   "end": 25.081
+  },
+  {
+   "word": "Italy.",
+   "start": 25.081,
+   "end": 25.443
+  },
+  {
+   "word": "No",
+   "start": 25.609,
+   "end": 25.877
+  },
+  {
+   "word": "pets",
+   "start": 25.877,
+   "end": 26.122
+  },
+  {
+   "word": "allowed.",
+   "start": 26.122,
+   "end": 26.567
+  },
+  {
+   "word": "So",
+   "start": 26.765,
+   "end": 27.046
+  },
+  {
+   "word": "they",
+   "start": 27.046,
+   "end": 27.326
+  },
+  {
+   "word": "make",
+   "start": 27.326,
+   "end": 27.541
+  },
+  {
+   "word": "him",
+   "start": 27.541,
+   "end": 27.671
+  },
+  {
+   "word": "a",
+   "start": 27.671,
+   "end": 27.8
+  },
+  {
+   "word": "soldier.",
+   "start": 27.8,
+   "end": 28.188
+  },
+  {
+   "word": "With",
+   "start": 28.349,
+   "end": 28.613
+  },
+  {
+   "word": "a",
+   "start": 28.613,
+   "end": 28.716
+  },
+  {
+   "word": "rank,",
+   "start": 28.716,
+   "end": 28.877
+  },
+  {
+   "word": "and",
+   "start": 29.044,
+   "end": 29.339
+  },
+  {
+   "word": "a",
+   "start": 29.339,
+   "end": 29.431
+  },
+  {
+   "word": "number.",
+   "start": 29.431,
+   "end": 29.679
+  },
+  {
+   "word": "Monte",
+   "start": 29.854,
+   "end": 30.067
+  },
+  {
+   "word": "Cassino,",
+   "start": 30.067,
+   "end": 30.708
+  },
+  {
+   "word": "1944.",
+   "start": 30.893,
+   "end": 31.925
+  },
+  {
+   "word": "The",
+   "start": 32.088,
+   "end": 32.134
+  },
+  {
+   "word": "men",
+   "start": 32.134,
+   "end": 32.388
+  },
+  {
+   "word": "carry",
+   "start": 32.388,
+   "end": 32.781
+  },
+  {
+   "word": "heavy",
+   "start": 32.781,
+   "end": 33.173
+  },
+  {
+   "word": "crates",
+   "start": 33.173,
+   "end": 33.519
+  },
+  {
+   "word": "of",
+   "start": 33.519,
+   "end": 33.773
+  },
+  {
+   "word": "shells.",
+   "start": 33.773,
+   "end": 34.142
+  },
+  {
+   "word": "The",
+   "start": 34.313,
+   "end": 34.47
+  },
+  {
+   "word": "bear",
+   "start": 34.47,
+   "end": 34.756
+  },
+  {
+   "word": "watches.",
+   "start": 34.756,
+   "end": 35.278
+  },
+  {
+   "word": "Then",
+   "start": 35.45,
+   "end": 35.661
+  },
+  {
+   "word": "he",
+   "start": 35.661,
+   "end": 35.915
+  },
+  {
+   "word": "copies",
+   "start": 35.915,
+   "end": 36.211
+  },
+  {
+   "word": "them.",
+   "start": 36.211,
+   "end": 36.529
+  },
+  {
+   "word": "Were",
+   "start": 36.699,
+   "end": 36.814
+  },
+  {
+   "word": "his",
+   "start": 36.814,
+   "end": 36.997
+  },
+  {
+   "word": "crates",
+   "start": 36.997,
+   "end": 37.296
+  },
+  {
+   "word": "full,",
+   "start": 37.296,
+   "end": 37.663
+  },
+  {
+   "word": "or",
+   "start": 37.856,
+   "end": 38.165
+  },
+  {
+   "word": "empty?",
+   "start": 38.165,
+   "end": 38.428
+  },
+  {
+   "word": "People",
+   "start": 38.608,
+   "end": 38.839
+  },
+  {
+   "word": "still",
+   "start": 38.839,
+   "end": 39.207
+  },
+  {
+   "word": "argue.",
+   "start": 39.207,
+   "end": 39.645
+  },
+  {
+   "word": "But",
+   "start": 39.797,
+   "end": 39.987
+  },
+  {
+   "word": "his",
+   "start": 39.987,
+   "end": 40.135
+  },
+  {
+   "word": "company",
+   "start": 40.135,
+   "end": 40.472
+  },
+  {
+   "word": "puts",
+   "start": 40.472,
+   "end": 40.768
+  },
+  {
+   "word": "him",
+   "start": 40.768,
+   "end": 41.0
+  },
+  {
+   "word": "on",
+   "start": 41.0,
+   "end": 41.147
+  },
+  {
+   "word": "its",
+   "start": 41.147,
+   "end": 41.316
+  },
+  {
+   "word": "badge.",
+   "start": 41.316,
+   "end": 41.654
+  },
+  {
+   "word": "After",
+   "start": 41.834,
+   "end": 42.061
+  },
+  {
+   "word": "the",
+   "start": 42.061,
+   "end": 42.247
+  },
+  {
+   "word": "war,",
+   "start": 42.247,
+   "end": 42.496
+  },
+  {
+   "word": "he",
+   "start": 42.645,
+   "end": 42.791
+  },
+  {
+   "word": "lives",
+   "start": 42.791,
+   "end": 42.979
+  },
+  {
+   "word": "in",
+   "start": 42.979,
+   "end": 43.188
+  },
+  {
+   "word": "Edinburgh",
+   "start": 43.188,
+   "end": 43.521
+  },
+  {
+   "word": "Zoo.",
+   "start": 43.521,
+   "end": 43.917
+  },
+  {
+   "word": "Old",
+   "start": 44.089,
+   "end": 44.334
+  },
+  {
+   "word": "soldiers",
+   "start": 44.334,
+   "end": 44.778
+  },
+  {
+   "word": "come",
+   "start": 44.778,
+   "end": 45.09
+  },
+  {
+   "word": "to",
+   "start": 45.09,
+   "end": 45.268
+  },
+  {
+   "word": "visit.",
+   "start": 45.268,
+   "end": 45.512
+  },
+  {
+   "word": "They",
+   "start": 45.671,
+   "end": 45.77
+  },
+  {
+   "word": "speak",
+   "start": 45.77,
+   "end": 46.091
+  },
+  {
+   "word": "Polish.",
+   "start": 46.091,
+   "end": 46.586
+  },
+  {
+   "word": "And",
+   "start": 46.763,
+   "end": 46.849
+  },
+  {
+   "word": "he",
+   "start": 46.849,
+   "end": 47.0
+  },
+  {
+   "word": "looks",
+   "start": 47.0,
+   "end": 47.152
+  },
+  {
+   "word": "up.",
+   "start": 47.152,
+   "end": 47.476
+  },
+  {
+   "word": "Bear,",
+   "start": 47.648,
+   "end": 47.648
+  },
+  {
+   "word": "or",
+   "start": 48.208,
+   "end": 48.565
+  },
+  {
+   "word": "soldier?",
+   "start": 48.565,
+   "end": 48.862
+  }
+ ]
+}
