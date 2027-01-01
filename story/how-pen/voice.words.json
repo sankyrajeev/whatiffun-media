@@ -1,0 +1,635 @@
+{
+ "text": " See this tiny hole in your pen? Without it, the ink would get stuck. Here's how a pen really works. At the tip is a metal ball, about 1mm wide, sitting in a socket. When you write, the paper makes the ball roll. The top picks up ink, and the bottom prints it on the page, like a tiny paint roller. The ink is as thick as honey, so it doesn't pour out. But as it gets used up, air has to take its place. That's what this hole is for. It lets air in, so the ink can keep moving down. And the hole in the cap? That one could save your life. If someone chokes on it, a little air can still get through.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "this",
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "word": "tiny",
+   "start": 0.46,
+   "end": 0.84
+  },
+  {
+   "word": "hole",
+   "start": 0.84,
+   "end": 1.1
+  },
+  {
+   "word": "in",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "your",
+   "start": 1.28,
+   "end": 1.42
+  },
+  {
+   "word": "pen?",
+   "start": 1.42,
+   "end": 1.7
+  },
+  {
+   "word": "Without",
+   "start": 2.04,
+   "end": 2.28
+  },
+  {
+   "word": "it,",
+   "start": 2.28,
+   "end": 2.58
+  },
+  {
+   "word": "the",
+   "start": 2.76,
+   "end": 2.86
+  },
+  {
+   "word": "ink",
+   "start": 2.86,
+   "end": 3.08
+  },
+  {
+   "word": "would",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "word": "get",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "word": "stuck.",
+   "start": 3.44,
+   "end": 3.88
+  },
+  {
+   "word": "Here's",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "word": "how",
+   "start": 4.48,
+   "end": 4.62
+  },
+  {
+   "word": "a",
+   "start": 4.62,
+   "end": 4.74
+  },
+  {
+   "word": "pen",
+   "start": 4.74,
+   "end": 4.96
+  },
+  {
+   "word": "really",
+   "start": 4.96,
+   "end": 5.3
+  },
+  {
+   "word": "works.",
+   "start": 5.3,
+   "end": 5.74
+  },
+  {
+   "word": "At",
+   "start": 6.1,
+   "end": 6.18
+  },
+  {
+   "word": "the",
+   "start": 6.18,
+   "end": 6.34
+  },
+  {
+   "word": "tip",
+   "start": 6.34,
+   "end": 6.58
+  },
+  {
+   "word": "is",
+   "start": 6.58,
+   "end": 6.82
+  },
+  {
+   "word": "a",
+   "start": 6.82,
+   "end": 6.96
+  },
+  {
+   "word": "metal",
+   "start": 6.96,
+   "end": 7.2
+  },
+  {
+   "word": "ball,",
+   "start": 7.2,
+   "end": 7.56
+  },
+  {
+   "word": "about",
+   "start": 7.88,
+   "end": 8.06
+  },
+  {
+   "word": "1mm",
+   "start": 8.06,
+   "end": 8.66
+  },
+  {
+   "word": "wide,",
+   "start": 8.66,
+   "end": 9.24
+  },
+  {
+   "word": "sitting",
+   "start": 9.56,
+   "end": 9.7
+  },
+  {
+   "word": "in",
+   "start": 9.7,
+   "end": 10.02
+  },
+  {
+   "word": "a",
+   "start": 10.02,
+   "end": 10.14
+  },
+  {
+   "word": "socket.",
+   "start": 10.14,
+   "end": 10.44
+  },
+  {
+   "word": "When",
+   "start": 10.72,
+   "end": 10.86
+  },
+  {
+   "word": "you",
+   "start": 10.86,
+   "end": 11.02
+  },
+  {
+   "word": "write,",
+   "start": 11.02,
+   "end": 11.3
+  },
+  {
+   "word": "the",
+   "start": 11.6,
+   "end": 11.72
+  },
+  {
+   "word": "paper",
+   "start": 11.72,
+   "end": 11.98
+  },
+  {
+   "word": "makes",
+   "start": 11.98,
+   "end": 12.28
+  },
+  {
+   "word": "the",
+   "start": 12.28,
+   "end": 12.5
+  },
+  {
+   "word": "ball",
+   "start": 12.5,
+   "end": 12.74
+  },
+  {
+   "word": "roll.",
+   "start": 12.74,
+   "end": 13.1
+  },
+  {
+   "word": "The",
+   "start": 13.44,
+   "end": 13.6
+  },
+  {
+   "word": "top",
+   "start": 13.6,
+   "end": 13.84
+  },
+  {
+   "word": "picks",
+   "start": 13.84,
+   "end": 14.18
+  },
+  {
+   "word": "up",
+   "start": 14.18,
+   "end": 14.36
+  },
+  {
+   "word": "ink,",
+   "start": 14.36,
+   "end": 14.66
+  },
+  {
+   "word": "and",
+   "start": 14.9,
+   "end": 15.02
+  },
+  {
+   "word": "the",
+   "start": 15.02,
+   "end": 15.14
+  },
+  {
+   "word": "bottom",
+   "start": 15.14,
+   "end": 15.44
+  },
+  {
+   "word": "prints",
+   "start": 15.44,
+   "end": 15.76
+  },
+  {
+   "word": "it",
+   "start": 15.76,
+   "end": 15.98
+  },
+  {
+   "word": "on",
+   "start": 15.98,
+   "end": 16.08
+  },
+  {
+   "word": "the",
+   "start": 16.08,
+   "end": 16.2
+  },
+  {
+   "word": "page,",
+   "start": 16.2,
+   "end": 16.56
+  },
+  {
+   "word": "like",
+   "start": 16.8,
+   "end": 16.98
+  },
+  {
+   "word": "a",
+   "start": 16.98,
+   "end": 17.14
+  },
+  {
+   "word": "tiny",
+   "start": 17.14,
+   "end": 17.44
+  },
+  {
+   "word": "paint",
+   "start": 17.44,
+   "end": 17.72
+  },
+  {
+   "word": "roller.",
+   "start": 17.72,
+   "end": 17.96
+  },
+  {
+   "word": "The",
+   "start": 18.3,
+   "end": 18.48
+  },
+  {
+   "word": "ink",
+   "start": 18.48,
+   "end": 18.76
+  },
+  {
+   "word": "is",
+   "start": 18.76,
+   "end": 18.98
+  },
+  {
+   "word": "as",
+   "start": 18.98,
+   "end": 19.12
+  },
+  {
+   "word": "thick",
+   "start": 19.12,
+   "end": 19.36
+  },
+  {
+   "word": "as",
+   "start": 19.36,
+   "end": 19.56
+  },
+  {
+   "word": "honey,",
+   "start": 19.56,
+   "end": 19.78
+  },
+  {
+   "word": "so",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "word": "it",
+   "start": 20.24,
+   "end": 20.36
+  },
+  {
+   "word": "doesn't",
+   "start": 20.36,
+   "end": 20.68
+  },
+  {
+   "word": "pour",
+   "start": 20.68,
+   "end": 20.88
+  },
+  {
+   "word": "out.",
+   "start": 20.88,
+   "end": 21.26
+  },
+  {
+   "word": "But",
+   "start": 21.44,
+   "end": 21.64
+  },
+  {
+   "word": "as",
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "word": "it",
+   "start": 21.84,
+   "end": 21.98
+  },
+  {
+   "word": "gets",
+   "start": 21.98,
+   "end": 22.16
+  },
+  {
+   "word": "used",
+   "start": 22.16,
+   "end": 22.44
+  },
+  {
+   "word": "up,",
+   "start": 22.44,
+   "end": 22.72
+  },
+  {
+   "word": "air",
+   "start": 22.96,
+   "end": 23.14
+  },
+  {
+   "word": "has",
+   "start": 23.14,
+   "end": 23.36
+  },
+  {
+   "word": "to",
+   "start": 23.36,
+   "end": 23.5
+  },
+  {
+   "word": "take",
+   "start": 23.5,
+   "end": 23.68
+  },
+  {
+   "word": "its",
+   "start": 23.68,
+   "end": 23.88
+  },
+  {
+   "word": "place.",
+   "start": 23.88,
+   "end": 24.2
+  },
+  {
+   "word": "That's",
+   "start": 24.54,
+   "end": 24.9
+  },
+  {
+   "word": "what",
+   "start": 24.9,
+   "end": 24.98
+  },
+  {
+   "word": "this",
+   "start": 24.98,
+   "end": 25.24
+  },
+  {
+   "word": "hole",
+   "start": 25.24,
+   "end": 25.46
+  },
+  {
+   "word": "is",
+   "start": 25.46,
+   "end": 25.62
+  },
+  {
+   "word": "for.",
+   "start": 25.62,
+   "end": 25.94
+  },
+  {
+   "word": "It",
+   "start": 26.14,
+   "end": 26.28
+  },
+  {
+   "word": "lets",
+   "start": 26.28,
+   "end": 26.46
+  },
+  {
+   "word": "air",
+   "start": 26.46,
+   "end": 26.8
+  },
+  {
+   "word": "in,",
+   "start": 26.8,
+   "end": 27.12
+  },
+  {
+   "word": "so",
+   "start": 27.24,
+   "end": 27.46
+  },
+  {
+   "word": "the",
+   "start": 27.46,
+   "end": 27.62
+  },
+  {
+   "word": "ink",
+   "start": 27.62,
+   "end": 27.86
+  },
+  {
+   "word": "can",
+   "start": 27.86,
+   "end": 28.1
+  },
+  {
+   "word": "keep",
+   "start": 28.1,
+   "end": 28.32
+  },
+  {
+   "word": "moving",
+   "start": 28.32,
+   "end": 28.64
+  },
+  {
+   "word": "down.",
+   "start": 28.64,
+   "end": 29.0
+  },
+  {
+   "word": "And",
+   "start": 29.24,
+   "end": 29.46
+  },
+  {
+   "word": "the",
+   "start": 29.46,
+   "end": 29.58
+  },
+  {
+   "word": "hole",
+   "start": 29.58,
+   "end": 29.74
+  },
+  {
+   "word": "in",
+   "start": 29.74,
+   "end": 29.88
+  },
+  {
+   "word": "the",
+   "start": 29.88,
+   "end": 30.0
+  },
+  {
+   "word": "cap?",
+   "start": 30.0,
+   "end": 30.26
+  },
+  {
+   "word": "That",
+   "start": 30.52,
+   "end": 30.74
+  },
+  {
+   "word": "one",
+   "start": 30.74,
+   "end": 30.96
+  },
+  {
+   "word": "could",
+   "start": 30.96,
+   "end": 31.16
+  },
+  {
+   "word": "save",
+   "start": 31.16,
+   "end": 31.42
+  },
+  {
+   "word": "your",
+   "start": 31.42,
+   "end": 31.62
+  },
+  {
+   "word": "life.",
+   "start": 31.62,
+   "end": 31.94
+  },
+  {
+   "word": "If",
+   "start": 32.26,
+   "end": 32.38
+  },
+  {
+   "word": "someone",
+   "start": 32.38,
+   "end": 32.68
+  },
+  {
+   "word": "chokes",
+   "start": 32.68,
+   "end": 33.04
+  },
+  {
+   "word": "on",
+   "start": 33.04,
+   "end": 33.2
+  },
+  {
+   "word": "it,",
+   "start": 33.2,
+   "end": 33.4
+  },
+  {
+   "word": "a",
+   "start": 33.56,
+   "end": 33.64
+  },
+  {
+   "word": "little",
+   "start": 33.64,
+   "end": 33.82
+  },
+  {
+   "word": "air",
+   "start": 33.82,
+   "end": 34.18
+  },
+  {
+   "word": "can",
+   "start": 34.18,
+   "end": 34.38
+  },
+  {
+   "word": "still",
+   "start": 34.38,
+   "end": 34.66
+  },
+  {
+   "word": "get",
+   "start": 34.66,
+   "end": 34.86
+  },
+  {
+   "word": "through.",
+   "start": 34.86,
+   "end": 35.18
+  }
+ ]
+}
