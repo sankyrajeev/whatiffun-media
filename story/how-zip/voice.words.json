@@ -1,0 +1,520 @@
+{
+ "text": " See this little slider on your zip? It's actually a tiny machine. Each tooth has a bump on one side and a hollow on the other. The two rows sit offset, like your fingers. Pull up and a Y-shaped channel inside squeezes them together at an angle, so every bump clicks into the next hollow. Pull down and a little wedge in the middle pushes them apart again. But why doesn't a zip slide open on its own? Many sliders hide a tiny spring-loaded prong. It drops between the teeth and locks them, and only lifts when you pull the tab.",
+ "words": [
+  {
+   "word": "See",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "this",
+   "start": 0.24,
+   "end": 0.44
+  },
+  {
+   "word": "little",
+   "start": 0.44,
+   "end": 0.76
+  },
+  {
+   "word": "slider",
+   "start": 0.76,
+   "end": 1.14
+  },
+  {
+   "word": "on",
+   "start": 1.14,
+   "end": 1.42
+  },
+  {
+   "word": "your",
+   "start": 1.42,
+   "end": 1.62
+  },
+  {
+   "word": "zip?",
+   "start": 1.62,
+   "end": 1.84
+  },
+  {
+   "word": "It's",
+   "start": 2.14,
+   "end": 2.4
+  },
+  {
+   "word": "actually",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "word": "a",
+   "start": 2.8,
+   "end": 3.06
+  },
+  {
+   "word": "tiny",
+   "start": 3.06,
+   "end": 3.42
+  },
+  {
+   "word": "machine.",
+   "start": 3.42,
+   "end": 3.86
+  },
+  {
+   "word": "Each",
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "word": "tooth",
+   "start": 4.52,
+   "end": 4.86
+  },
+  {
+   "word": "has",
+   "start": 4.86,
+   "end": 5.08
+  },
+  {
+   "word": "a",
+   "start": 5.08,
+   "end": 5.3
+  },
+  {
+   "word": "bump",
+   "start": 5.3,
+   "end": 5.46
+  },
+  {
+   "word": "on",
+   "start": 5.46,
+   "end": 5.7
+  },
+  {
+   "word": "one",
+   "start": 5.7,
+   "end": 5.94
+  },
+  {
+   "word": "side",
+   "start": 5.94,
+   "end": 6.34
+  },
+  {
+   "word": "and",
+   "start": 6.34,
+   "end": 6.7
+  },
+  {
+   "word": "a",
+   "start": 6.7,
+   "end": 6.84
+  },
+  {
+   "word": "hollow",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "word": "on",
+   "start": 7.04,
+   "end": 7.34
+  },
+  {
+   "word": "the",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "word": "other.",
+   "start": 7.46,
+   "end": 7.74
+  },
+  {
+   "word": "The",
+   "start": 8.0,
+   "end": 8.12
+  },
+  {
+   "word": "two",
+   "start": 8.12,
+   "end": 8.36
+  },
+  {
+   "word": "rows",
+   "start": 8.36,
+   "end": 8.68
+  },
+  {
+   "word": "sit",
+   "start": 8.68,
+   "end": 9.04
+  },
+  {
+   "word": "offset,",
+   "start": 9.04,
+   "end": 9.58
+  },
+  {
+   "word": "like",
+   "start": 9.86,
+   "end": 10.04
+  },
+  {
+   "word": "your",
+   "start": 10.04,
+   "end": 10.24
+  },
+  {
+   "word": "fingers.",
+   "start": 10.24,
+   "end": 10.62
+  },
+  {
+   "word": "Pull",
+   "start": 10.94,
+   "end": 11.12
+  },
+  {
+   "word": "up",
+   "start": 11.12,
+   "end": 11.46
+  },
+  {
+   "word": "and",
+   "start": 11.46,
+   "end": 11.86
+  },
+  {
+   "word": "a",
+   "start": 11.86,
+   "end": 11.98
+  },
+  {
+   "word": "Y",
+   "start": 11.98,
+   "end": 12.26
+  },
+  {
+   "word": "-shaped",
+   "start": 12.26,
+   "end": 12.5
+  },
+  {
+   "word": "channel",
+   "start": 12.5,
+   "end": 12.98
+  },
+  {
+   "word": "inside",
+   "start": 12.98,
+   "end": 13.6
+  },
+  {
+   "word": "squeezes",
+   "start": 13.6,
+   "end": 14.32
+  },
+  {
+   "word": "them",
+   "start": 14.32,
+   "end": 14.48
+  },
+  {
+   "word": "together",
+   "start": 14.48,
+   "end": 14.82
+  },
+  {
+   "word": "at",
+   "start": 14.82,
+   "end": 15.1
+  },
+  {
+   "word": "an",
+   "start": 15.1,
+   "end": 15.26
+  },
+  {
+   "word": "angle,",
+   "start": 15.26,
+   "end": 15.68
+  },
+  {
+   "word": "so",
+   "start": 15.9,
+   "end": 16.12
+  },
+  {
+   "word": "every",
+   "start": 16.12,
+   "end": 16.54
+  },
+  {
+   "word": "bump",
+   "start": 16.54,
+   "end": 16.84
+  },
+  {
+   "word": "clicks",
+   "start": 16.84,
+   "end": 17.22
+  },
+  {
+   "word": "into",
+   "start": 17.22,
+   "end": 17.48
+  },
+  {
+   "word": "the",
+   "start": 17.48,
+   "end": 17.68
+  },
+  {
+   "word": "next",
+   "start": 17.68,
+   "end": 17.96
+  },
+  {
+   "word": "hollow.",
+   "start": 17.96,
+   "end": 18.32
+  },
+  {
+   "word": "Pull",
+   "start": 18.64,
+   "end": 18.86
+  },
+  {
+   "word": "down",
+   "start": 18.86,
+   "end": 19.2
+  },
+  {
+   "word": "and",
+   "start": 19.2,
+   "end": 19.68
+  },
+  {
+   "word": "a",
+   "start": 19.68,
+   "end": 19.78
+  },
+  {
+   "word": "little",
+   "start": 19.78,
+   "end": 20.02
+  },
+  {
+   "word": "wedge",
+   "start": 20.02,
+   "end": 20.32
+  },
+  {
+   "word": "in",
+   "start": 20.32,
+   "end": 20.54
+  },
+  {
+   "word": "the",
+   "start": 20.54,
+   "end": 20.66
+  },
+  {
+   "word": "middle",
+   "start": 20.66,
+   "end": 20.98
+  },
+  {
+   "word": "pushes",
+   "start": 20.98,
+   "end": 21.3
+  },
+  {
+   "word": "them",
+   "start": 21.3,
+   "end": 21.58
+  },
+  {
+   "word": "apart",
+   "start": 21.58,
+   "end": 21.9
+  },
+  {
+   "word": "again.",
+   "start": 21.9,
+   "end": 22.28
+  },
+  {
+   "word": "But",
+   "start": 22.6,
+   "end": 22.68
+  },
+  {
+   "word": "why",
+   "start": 22.68,
+   "end": 22.92
+  },
+  {
+   "word": "doesn't",
+   "start": 22.92,
+   "end": 23.2
+  },
+  {
+   "word": "a",
+   "start": 23.2,
+   "end": 23.38
+  },
+  {
+   "word": "zip",
+   "start": 23.38,
+   "end": 23.56
+  },
+  {
+   "word": "slide",
+   "start": 23.56,
+   "end": 23.96
+  },
+  {
+   "word": "open",
+   "start": 23.96,
+   "end": 24.22
+  },
+  {
+   "word": "on",
+   "start": 24.22,
+   "end": 24.38
+  },
+  {
+   "word": "its",
+   "start": 24.38,
+   "end": 24.56
+  },
+  {
+   "word": "own?",
+   "start": 24.56,
+   "end": 24.88
+  },
+  {
+   "word": "Many",
+   "start": 25.2,
+   "end": 25.5
+  },
+  {
+   "word": "sliders",
+   "start": 25.5,
+   "end": 26.0
+  },
+  {
+   "word": "hide",
+   "start": 26.0,
+   "end": 26.32
+  },
+  {
+   "word": "a",
+   "start": 26.32,
+   "end": 26.54
+  },
+  {
+   "word": "tiny",
+   "start": 26.54,
+   "end": 26.9
+  },
+  {
+   "word": "spring",
+   "start": 26.9,
+   "end": 27.3
+  },
+  {
+   "word": "-loaded",
+   "start": 27.3,
+   "end": 27.68
+  },
+  {
+   "word": "prong.",
+   "start": 27.68,
+   "end": 28.2
+  },
+  {
+   "word": "It",
+   "start": 28.46,
+   "end": 28.58
+  },
+  {
+   "word": "drops",
+   "start": 28.58,
+   "end": 28.86
+  },
+  {
+   "word": "between",
+   "start": 28.86,
+   "end": 29.3
+  },
+  {
+   "word": "the",
+   "start": 29.3,
+   "end": 29.5
+  },
+  {
+   "word": "teeth",
+   "start": 29.5,
+   "end": 29.76
+  },
+  {
+   "word": "and",
+   "start": 29.76,
+   "end": 30.06
+  },
+  {
+   "word": "locks",
+   "start": 30.06,
+   "end": 30.28
+  },
+  {
+   "word": "them,",
+   "start": 30.28,
+   "end": 30.6
+  },
+  {
+   "word": "and",
+   "start": 30.86,
+   "end": 30.98
+  },
+  {
+   "word": "only",
+   "start": 30.98,
+   "end": 31.34
+  },
+  {
+   "word": "lifts",
+   "start": 31.34,
+   "end": 31.68
+  },
+  {
+   "word": "when",
+   "start": 31.68,
+   "end": 32.0
+  },
+  {
+   "word": "you",
+   "start": 32.0,
+   "end": 32.12
+  },
+  {
+   "word": "pull",
+   "start": 32.12,
+   "end": 32.3
+  },
+  {
+   "word": "the",
+   "start": 32.3,
+   "end": 32.5
+  },
+  {
+   "word": "tab.",
+   "start": 32.5,
+   "end": 32.8
+  }
+ ]
+}
